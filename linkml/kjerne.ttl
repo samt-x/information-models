@@ -30,6 +30,18 @@ kjerne:JuridiskEnhet a owl:Class ;
     dcterms:title "juridisk enhet" ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:minCardinality 0 ;
+            owl:onProperty kjerne:naringskode ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:organisasjonsform ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom kjerne:Begrep ;
+            owl:onProperty kjerne:naringskode ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom kjerne:Identifikator ;
+            owl:onProperty kjerne:juridiskIdentifikator ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
             owl:onProperty kjerne:juridiskNavn ],
         [ a owl:Restriction ;
             owl:allValuesFrom kjerne:Any ;
@@ -39,19 +51,7 @@ kjerne:JuridiskEnhet a owl:Class ;
             owl:onProperty kjerne:juridiskIdentifikator ],
         [ a owl:Restriction ;
             owl:allValuesFrom kjerne:Begrep ;
-            owl:onProperty kjerne:organisasjonsform ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom kjerne:Identifikator ;
-            owl:onProperty kjerne:juridiskIdentifikator ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:naringskode ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:organisasjonsform ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom kjerne:Begrep ;
-            owl:onProperty kjerne:naringskode ] ;
+            owl:onProperty kjerne:organisasjonsform ] ;
     skos:definition "En selvstendig næringsdrivende, et selskap eller en organisasjon som har juridiske rettigheter og plikter." ;
     skos:exactMatch legal:LegalEntity ;
     skos:inScheme <https://modell.samt-bu.no/kjerne> ;
@@ -68,11 +68,11 @@ kjerne:Virksomhet a owl:Class ;
             owl:allValuesFrom kjerne:Any ;
             owl:onProperty kjerne:navn ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:navn ],
-        [ a owl:Restriction ;
             owl:allValuesFrom kjerne:Any ;
             owl:onProperty kjerne:organisasjonsnummer ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:navn ],
         kjerne:Aktor ;
     skos:altLabel "virksomhet" ;
     skos:definition "En samling mennesker organisert i et fellesskap eller en annen sosial, kommersiell eller politisk struktur. Gruppen har et felles formål eller en grunn til å eksistere som går ut over de enkelte medlemmene, og den kan opptre som en aktør." ;
@@ -90,17 +90,17 @@ kjerne:Foresatt a owl:Class ;
     rdfs:label "Foresatt" ;
     dcterms:title "foresatt" ;
     rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom kjerne:FysiskPerson ;
+            owl:onProperty kjerne:erRolleFor ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:erRolleFor ],
+        [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty kjerne:erForesattFor ],
         [ a owl:Restriction ;
             owl:allValuesFrom kjerne:FysiskPerson ;
-            owl:onProperty kjerne:erRolleFor ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom kjerne:FysiskPerson ;
             owl:onProperty kjerne:erForesattFor ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:erRolleFor ],
         kjerne:Rolle ;
     skos:definition "Rolle som en fysisk person har når den har ansvar for et barn." ;
     skos:exactMatch kjerne:Foresatt ;
@@ -124,32 +124,65 @@ kjerne:FysiskPerson a owl:Class ;
     rdfs:label "FysiskPerson" ;
     dcterms:title "fysisk person" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom kjerne:Any ;
-            owl:onProperty kjerne:etternavn ],
-        [ a owl:Restriction ;
             owl:allValuesFrom kjerne:Sted ;
-            owl:onProperty kjerne:dodssted ],
+            owl:onProperty kjerne:fodested ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty kjerne:sivilstand ],
+            owl:onProperty kjerne:fornavn ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty kjerne:kontaktpunkt ],
+            owl:onProperty kjerne:identifikasjonsnummer ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:bostedsadresse ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom kjerne:Jurisdiksjon ;
+            owl:onProperty kjerne:statsborgerskap ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom kjerne:Begrep ;
+            owl:onProperty kjerne:biologiskKjonn ],
         [ a owl:Restriction ;
             owl:allValuesFrom kjerne:Any ;
             owl:onProperty kjerne:mellomnavn ],
         [ a owl:Restriction ;
-            owl:allValuesFrom kjerne:Kontaktpunkt ;
-            owl:onProperty kjerne:kontaktpunkt ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom kjerne:Begrep ;
-            owl:onProperty kjerne:juridiskKjonn ],
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:folkeregistrertAdresse ],
         [ a owl:Restriction ;
             owl:allValuesFrom kjerne:Any ;
-            owl:onProperty kjerne:fornavn ],
+            owl:onProperty kjerne:dodsdato ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty kjerne:opprinneligNavn ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:mellomnavn ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom kjerne:Identifikator ;
+            owl:onProperty kjerne:identifikasjonsnummer ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:opprinneligNavn ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:etternavn ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty kjerne:fodselsdato ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:fulltNavn ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom kjerne:Any ;
+            owl:onProperty kjerne:fulltNavn ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:fodested ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:kontaktpunkt ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:biologiskKjonn ],
         [ a owl:Restriction ;
             owl:allValuesFrom kjerne:Adresse ;
             owl:onProperty kjerne:bostedsadresse ],
@@ -158,73 +191,40 @@ kjerne:FysiskPerson a owl:Class ;
             owl:onProperty kjerne:sivilstand ],
         [ a owl:Restriction ;
             owl:allValuesFrom kjerne:Any ;
-            owl:onProperty kjerne:fulltNavn ],
+            owl:onProperty kjerne:etternavn ],
         [ a owl:Restriction ;
-            owl:allValuesFrom kjerne:Jurisdiksjon ;
-            owl:onProperty kjerne:statsborgerskap ],
+            owl:allValuesFrom kjerne:Begrep ;
+            owl:onProperty kjerne:juridiskKjonn ],
         [ a owl:Restriction ;
-            owl:allValuesFrom kjerne:Any ;
-            owl:onProperty kjerne:dodsdato ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:statsborgerskap ],
+            owl:allValuesFrom kjerne:Sted ;
+            owl:onProperty kjerne:dodssted ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty kjerne:dodssted ],
         [ a owl:Restriction ;
-            owl:allValuesFrom kjerne:Sted ;
-            owl:onProperty kjerne:fodested ],
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:sivilstand ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom kjerne:Any ;
+            owl:onProperty kjerne:fodselsdato ],
         [ a owl:Restriction ;
             owl:allValuesFrom kjerne:Jurisdiksjon ;
             owl:onProperty kjerne:folkeregistrertAdresse ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom kjerne:Identifikator ;
-            owl:onProperty kjerne:identifikasjonsnummer ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty kjerne:juridiskKjonn ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty kjerne:fodested ],
+            owl:onProperty kjerne:dodsdato ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:folkeregistrertAdresse ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:string ;
-            owl:onProperty kjerne:opprinneligNavn ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:fulltNavn ],
+            owl:allValuesFrom kjerne:Kontaktpunkt ;
+            owl:onProperty kjerne:kontaktpunkt ],
         [ a owl:Restriction ;
             owl:allValuesFrom kjerne:Any ;
-            owl:onProperty kjerne:fodselsdato ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom kjerne:Begrep ;
-            owl:onProperty kjerne:biologiskKjonn ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
             owl:onProperty kjerne:fornavn ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty kjerne:biologiskKjonn ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:etternavn ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:mellomnavn ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:identifikasjonsnummer ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:bostedsadresse ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:dodsdato ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:opprinneligNavn ],
+            owl:onProperty kjerne:statsborgerskap ],
         kjerne:Aktor ;
     skos:definition "Et enkeltmenneske som kan være levende eller død, men ikke oppdiktet." ;
     skos:exactMatch person:Person ;
@@ -246,14 +246,14 @@ kjerne:Rolle a owl:Class ;
     rdfs:label "Rolle" ;
     dcterms:title "rolle" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:periode ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:erRolleFor ],
-        [ a owl:Restriction ;
             owl:allValuesFrom kjerne:Aktor ;
             owl:onProperty kjerne:erRolleFor ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:erRolleFor ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:periode ],
         [ a owl:Restriction ;
             owl:allValuesFrom kjerne:Tidsperiode ;
             owl:onProperty kjerne:periode ] ;
@@ -548,13 +548,13 @@ kjerne:erRolleFor a owl:ObjectProperty ;
 kjerne:Begrep a owl:Class ;
     rdfs:label "Begrep" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom xsd:anyURI ;
-            owl:onProperty kjerne:iri ],
-        [ a owl:Restriction ;
             owl:minCardinality 1 ;
             owl:onProperty kjerne:iri ],
         [ a owl:Restriction ;
             owl:maxCardinality 1 ;
+            owl:onProperty kjerne:iri ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:anyURI ;
             owl:onProperty kjerne:iri ] ;
     skos:exactMatch skos:Concept ;
     skos:inScheme <https://modell.samt-bu.no/kjerne> .

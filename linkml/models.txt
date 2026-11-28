@@ -1,0 +1,2 @@
+kjerne.ttl
+opplaring.ttl
