@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="./favicon.ico" sizes="48x48"/>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml"/>
+    <title>LinkML Visual Schema Editor</title>
+    <style>body { margin: 0; font-family: var(--font-family-ui, system-ui, sans-serif); }</style>
+    <!-- FOUC prevention: set data-theme before React mounts -->
+    <script>
+      (function () {
+        var stored = localStorage.getItem('linkml-editor-theme');
+        var resolved = stored === 'light' ? 'light'
+          : stored === 'dark' ? 'dark'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', resolved);
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-Vdt6l5Yy.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-RJKoEcQp.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

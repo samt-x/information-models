@@ -1,0 +1,555 @@
+{
+  "schemaVersion": 1,
+  "id": "external/samt-bu/model-opplaring",
+  "ontology": {
+    "name": "opplaring",
+    "description": "",
+    "entityTypes": [
+      {
+        "id": "ansatt",
+        "name": "Ansatt",
+        "description": "Rolle som en fysisk person har i kraft av et ansettelsesforhold.",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      },
+      {
+        "id": "stotteOgHjelpevirksomhet",
+        "name": "StotteOgHjelpevirksomhet",
+        "description": "Virksomhet som gir støtte til oppvekstvirksomheter eller deltakere uten selv å tilby pedagogiske tilbud.",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      },
+      {
+        "id": "adresse",
+        "name": "Adresse",
+        "description": "",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      },
+      {
+        "id": "organisasjonsmedlemskap",
+        "name": "Organisasjonsmedlemskap",
+        "description": "",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      },
+      {
+        "id": "foresatt",
+        "name": "Foresatt",
+        "description": "Rolle som en fysisk person har når den har ansvar for et barn.",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      },
+      {
+        "id": "aktor",
+        "name": "Aktor",
+        "description": "Entitet som kan utføre handlinger.",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      },
+      {
+        "id": "virksomhet",
+        "name": "Virksomhet",
+        "description": "En samling mennesker organisert i et fellesskap eller en annen sosial, kommersiell eller politisk struktur. Gruppen har et felles formål eller en grunn til å eksistere som går ut over de enkelte medlemmene, og den kan opptre som en aktør.",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      },
+      {
+        "id": "any",
+        "name": "Any",
+        "description": "Åpent verdiområde der strukturformen ikke angir klasse eller datatype.",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      },
+      {
+        "id": "deltaker",
+        "name": "Deltaker",
+        "description": "Rolle som en fysisk person har når den deltar i et pedagogisk tilbud.",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      },
+      {
+        "id": "fysiskPerson",
+        "name": "FysiskPerson",
+        "description": "Et enkeltmenneske som kan være levende eller død, men ikke oppdiktet.",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": [
+          {
+            "name": "opprinnelig navn",
+            "type": "string",
+            "description": "Navn før navneendring av ulike årsaker, for eksempel pikenavn."
+          }
+        ]
+      },
+      {
+        "id": "dokumentasjon",
+        "name": "Dokumentasjon",
+        "description": "Dokument eller registrering som viser et resultat for en deltaker.",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      },
+      {
+        "id": "identifikator",
+        "name": "Identifikator",
+        "description": "",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      },
+      {
+        "id": "resultat",
+        "name": "Resultat",
+        "description": "Det en deltaker oppnår gjennom et pedagogisk tilbud.",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      },
+      {
+        "id": "kontaktpunkt",
+        "name": "Kontaktpunkt",
+        "description": "",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      },
+      {
+        "id": "rolle",
+        "name": "Rolle",
+        "description": "Funksjon som en aktør har i en bestemt sammenheng i en avgrenset periode.",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      },
+      {
+        "id": "juridiskEnhet",
+        "name": "JuridiskEnhet",
+        "description": "En selvstendig næringsdrivende, et selskap eller en organisasjon som har juridiske rettigheter og plikter.",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      },
+      {
+        "id": "pedagogiskTilbud",
+        "name": "PedagogiskTilbud",
+        "description": "Konkret tilbud om opplæring eller annen pedagogisk aktivitet som en oppvekstvirksomhet gir på et bestemt sted i en bestemt periode.",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      },
+      {
+        "id": "oppvekstvirksomhet",
+        "name": "Oppvekstvirksomhet",
+        "description": "Virksomhet som tilbyr pedagogiske tilbud til barn, unge eller voksne.",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      },
+      {
+        "id": "begrep",
+        "name": "Begrep",
+        "description": "",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": [
+          {
+            "name": "iri",
+            "type": "string"
+          }
+        ]
+      },
+      {
+        "id": "jurisdiksjon",
+        "name": "Jurisdiksjon",
+        "description": "",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      },
+      {
+        "id": "sted",
+        "name": "Sted",
+        "description": "",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      },
+      {
+        "id": "tidsperiode",
+        "name": "Tidsperiode",
+        "description": "",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      }
+    ],
+    "relationships": [
+      {
+        "id": "652ab656c1cafa691f973c15b111e243fb8792873dac2405acce64e2b5c0f53e",
+        "name": "fødselsdato",
+        "from": "fysiskPerson",
+        "to": "any",
+        "cardinality": "many-to-many",
+        "description": "Tidspunktet da personen ble født."
+      },
+      {
+        "id": "f365cd583dc00cf67f60428db9e2547f64630bd95ef1cec8302f0fd8ee9c0027",
+        "name": "periode",
+        "from": "rolle",
+        "to": "tidsperiode",
+        "cardinality": "many-to-many",
+        "description": "Perioden rollen gjelder for."
+      },
+      {
+        "id": "95fcbb7fb525240f7080e28e3a99902dab8697d7e3b72baf600d3a806685cc39",
+        "name": "gjelder",
+        "from": "resultat",
+        "to": "pedagogiskTilbud",
+        "cardinality": "many-to-many"
+      },
+      {
+        "id": "ef4c67d8d37d6c6aad2fd99cb946608fe3a0c27e5c19187e7879af9a9915df5f",
+        "name": "fullt navn",
+        "from": "fysiskPerson",
+        "to": "any",
+        "cardinality": "many-to-many",
+        "description": "Det fullstendige navnet til personen som én tekststreng."
+      },
+      {
+        "id": "8d333753025e28d3a1677e582cf6cab29bc2fb2e76bb7d05d0db5a026c53792e",
+        "name": "statsborgerskap",
+        "from": "fysiskPerson",
+        "to": "jurisdiksjon",
+        "cardinality": "many-to-many",
+        "description": "Jurisdiksjonen som har gitt personen statsborgerrettigheter, som stemmerett, rett til vern fra fellesskapet eller utstedelse av pass."
+      },
+      {
+        "id": "37b02def0a6480780d0131b9d9a6a87a1ad9c372cb4ef2e4e4e6dec931711ebe",
+        "name": "arbeidsgiver",
+        "from": "ansatt",
+        "to": "virksomhet",
+        "cardinality": "many-to-many",
+        "description": "Organisasjonen den ansatte er ansatt i."
+      },
+      {
+        "id": "2ee6f3c5a65e45dee0f2364c71a049b2c165b23fd466183ed89c2929924e8de1",
+        "name": "dødssted",
+        "from": "fysiskPerson",
+        "to": "sted",
+        "cardinality": "many-to-many",
+        "description": "Stedet der personen døde."
+      },
+      {
+        "id": "14c9c2c0b541b011bb65b98f3327b607c02bbf41f3d980f3b72220142178f1fb",
+        "name": "kontaktpunkt",
+        "from": "fysiskPerson",
+        "to": "kontaktpunkt",
+        "cardinality": "many-to-many",
+        "description": "Den viktigste kontaktinformasjonen for ressursen."
+      },
+      {
+        "id": "e984865e9618a6e76cafe0dd18cfe7ee39272e7eafbf9b4b2589f3f08461665d",
+        "name": "er rolle for",
+        "from": "deltaker",
+        "to": "fysiskPerson",
+        "cardinality": "many-to-many",
+        "description": "Angir aktøren som har rollen."
+      },
+      {
+        "id": "271d06fffac03abffc647c4ff13c8979e504d5bd59964cd7a6f6d6c3caaf3591",
+        "name": "oppnår",
+        "from": "deltaker",
+        "to": "resultat",
+        "cardinality": "many-to-many",
+        "description": "Angir et resultat som en deltaker har oppnådd."
+      },
+      {
+        "id": "0205c2572cdd761ca8a14f6682f2ba74c926071e593bf2f6ea4cccc03eaf6684",
+        "name": "organisasjonsnummer",
+        "from": "virksomhet",
+        "to": "any",
+        "cardinality": "many-to-many",
+        "description": "En identifikator for organisasjonen, for eksempel et organisasjonsnummer."
+      },
+      {
+        "id": "20d132e2b48af6bfd87674e2abda78d08a85bff4a668eda250344f2b83c1594d",
+        "name": "utfører",
+        "from": "ansatt",
+        "to": "pedagogiskTilbud",
+        "cardinality": "many-to-many",
+        "description": "Angir et pedagogisk tilbud som en ansatt gjennomfører."
+      },
+      {
+        "id": "82931a4b0e9502ea4b2832e223f7e567e1fe999b432326d83034dfb92630bd7d",
+        "name": "organisasjonsform",
+        "from": "juridiskEnhet",
+        "to": "begrep",
+        "cardinality": "many-to-many",
+        "description": "Klassifiseringen av den juridiske enheten som medlem av en bestemt gruppe i forbindelse med rettslig registrering."
+      },
+      {
+        "id": "8aa3928938d6ee407e535a32148911207138142d7147fae32e3d2375e9a6f6fb",
+        "name": "bostedsadresse",
+        "from": "fysiskPerson",
+        "to": "adresse",
+        "cardinality": "many-to-many",
+        "description": "Stedet personen regner som sitt faste hjem."
+      },
+      {
+        "id": "3b2780e97b37400f3d4b0f013397cfce76d3fc8573a6ed1cd7a487c7db5357bb",
+        "name": "organisasjonsnummer",
+        "from": "juridiskEnhet",
+        "to": "identifikator",
+        "cardinality": "many-to-many",
+        "description": "Den entydige, strukturerte referansen som myndigheten som registrerte den juridiske enheten, har tildelt den."
+      },
+      {
+        "id": "82dbd792d7dc40aa9e4cf205776341ae6afe6e5a9706b79c7c071587582b1424",
+        "name": "tilbys av",
+        "from": "pedagogiskTilbud",
+        "to": "oppvekstvirksomhet",
+        "cardinality": "many-to-many",
+        "description": "Angir virksomheten som gir et pedagogisk tilbud."
+      },
+      {
+        "id": "2c34d31a5bc7a184f4b6ffde9e56693751da355e2101ba329e82015cfb77cd2a",
+        "name": "biologisk kjønn",
+        "from": "fysiskPerson",
+        "to": "begrep",
+        "cardinality": "many-to-many",
+        "description": "Organismens biologiske kjønn."
+      },
+      {
+        "id": "2fd33b29c82ea66fb5c49232ce2743e2ac519d5323841487fbd21266dae756eb",
+        "name": "navn",
+        "from": "juridiskEnhet",
+        "to": "any",
+        "cardinality": "many-to-many",
+        "description": "Navnet den juridiske enheten er rettslig registrert under."
+      },
+      {
+        "id": "7174b28fdf4c880de827c2001e0008c47ebb3f7285fd46017e8a4b19e874c10c",
+        "name": "juridisk kjønn",
+        "from": "fysiskPerson",
+        "to": "begrep",
+        "cardinality": "many-to-many",
+        "description": "Personens identiteter, uttrykk og samfunnsroller."
+      },
+      {
+        "id": "6e78c9f696d2f9d7f9ab60606f0b6996d548fe3621433ab7ef61eea22f690b54",
+        "name": "er foresatt for",
+        "from": "foresatt",
+        "to": "fysiskPerson",
+        "cardinality": "many-to-many",
+        "description": "Angir barnet som rollen gjelder."
+      },
+      {
+        "id": "16fc939eff7a3033e6a35f2b15f22a114b1c6ca7dd904da61a00eee3f5b3b9c1",
+        "name": "er rolle for",
+        "from": "ansatt",
+        "to": "fysiskPerson",
+        "cardinality": "many-to-many",
+        "description": "Angir aktøren som har rollen."
+      },
+      {
+        "id": "b6b6114e2ad602c4bc5a9a5272f787519ee40eaff924d42d0f2e44393a56fdde",
+        "name": "næringskode",
+        "from": "juridiskEnhet",
+        "to": "begrep",
+        "cardinality": "many-to-many",
+        "description": "Arbeidsområdet den juridiske enheten driver innenfor."
+      },
+      {
+        "id": "c2d3ded030854279489daf9040b7f31ce7dc25ba386a28b8ccae15cdd72b63d4",
+        "name": "identifikasjonsnummer",
+        "from": "fysiskPerson",
+        "to": "identifikator",
+        "cardinality": "many-to-many",
+        "description": "Den entydige, strukturerte referansen til personen."
+      },
+      {
+        "id": "14027aa0ef0f7dcb9ed1f408ae72a56236abbd6dd2e1f9b92078e7a0cc5f7374",
+        "name": "fornavn",
+        "from": "fysiskPerson",
+        "to": "any",
+        "cardinality": "many-to-many",
+        "description": "Navnet eller navnene som identifiserer personen innenfor en familie med felles etternavn."
+      },
+      {
+        "id": "b09bdf5d70dffbdfdff452e651c18ab143dfe34f93484a5653695451b39b74f7",
+        "name": "er rolle for",
+        "from": "foresatt",
+        "to": "fysiskPerson",
+        "cardinality": "many-to-many",
+        "description": "Angir aktøren som har rollen."
+      },
+      {
+        "id": "8058047740a08b979782f4966a6d91fcc589e8d2ff59ad66b49c5957d246d83f",
+        "name": "dokumenteres gjennom",
+        "from": "resultat",
+        "to": "dokumentasjon",
+        "cardinality": "many-to-many",
+        "description": "Angir dokumentasjon som viser et resultat."
+      },
+      {
+        "id": "48eedfa14bb9f9bee89ea1232916bd37f9385cfc84608466e1abb19c59d53857",
+        "name": "fødested",
+        "from": "fysiskPerson",
+        "to": "sted",
+        "cardinality": "many-to-many",
+        "description": "Stedet der personen ble født."
+      },
+      {
+        "id": "bd9dd1d91aeb422d75bd7853d5ecd1377bd340179659b05f65f1a6d3ba0b1304",
+        "name": "etternavn",
+        "from": "fysiskPerson",
+        "to": "any",
+        "cardinality": "many-to-many",
+        "description": "Det arvelige etternavnet til en familie."
+      },
+      {
+        "id": "d541289b84462d17baa7249b9e114694fc58728c7346d35452f7df77c14e1c18",
+        "name": "påmeldt",
+        "from": "deltaker",
+        "to": "pedagogiskTilbud",
+        "cardinality": "many-to-many",
+        "description": "Angir et pedagogisk tilbud som en deltaker er meldt på."
+      },
+      {
+        "id": "7df71d63e50f62ecf6bbd5f5c6b90d33154209a1d443a38a0aa73563f0e56baa",
+        "name": "dødsdato",
+        "from": "fysiskPerson",
+        "to": "any",
+        "cardinality": "many-to-many",
+        "description": "Tidspunktet da personen døde."
+      },
+      {
+        "id": "047f7dbc62f5dd47c69ac5cedaaecb9ed16714d24a2e2e5874f92e24afa4fbb3",
+        "name": "mellomnavn",
+        "from": "fysiskPerson",
+        "to": "any",
+        "cardinality": "many-to-many",
+        "description": "Ethvert navn personen er kjent under, bortsett fra det fulle navnet."
+      },
+      {
+        "id": "6003f957c1df873af83da7aed9012658f269be2e122e3c4cf03bd755f700ec81",
+        "name": "er rolle for",
+        "from": "rolle",
+        "to": "aktor",
+        "cardinality": "many-to-many",
+        "description": "Angir aktøren som har rollen."
+      },
+      {
+        "id": "aa4f27126afd062e0492ac1026b594602fca9f215c39c8c0b9337c03a954ebf2",
+        "name": "sivilstand",
+        "from": "fysiskPerson",
+        "to": "begrep",
+        "cardinality": "many-to-many",
+        "description": "Personens stilling i forhold til ekteskap eller partnerskap."
+      },
+      {
+        "id": "860734c3afc5073360176a34eee4ddccbecadd48958e59ff9648918336e0c34d",
+        "name": "navn",
+        "from": "virksomhet",
+        "to": "any",
+        "cardinality": "many-to-many",
+        "description": "Organisasjonens hovednavn."
+      },
+      {
+        "id": "59e5e50047b46a7b0dbbce08aee2f438a845c77136d978cff129b33ceb096b38",
+        "name": "tilbyr",
+        "from": "oppvekstvirksomhet",
+        "to": "pedagogiskTilbud",
+        "cardinality": "many-to-many",
+        "description": "Angir et pedagogisk tilbud som en virksomhet gir."
+      },
+      {
+        "id": "88fe862c14e82bad5cf7e8db0e3d9835f5a22fab710da6536d83becc454f72d8",
+        "name": "folkeregistrert adresse",
+        "from": "fysiskPerson",
+        "to": "jurisdiksjon",
+        "cardinality": "many-to-many",
+        "description": "Jurisdiksjonen der personen har sin bolig."
+      },
+      {
+        "id": "15ecff3ba4a1f16f072b5c62e755a788ea2e62be22014d707b909ac010bbbb1f",
+        "name": "gjelder",
+        "from": "dokumentasjon",
+        "to": "deltaker",
+        "cardinality": "many-to-many"
+      },
+      {
+        "id": "ansatt-subClassOf-organisasjonsmedlemskap",
+        "name": "subClassOf",
+        "from": "ansatt",
+        "to": "organisasjonsmedlemskap",
+        "cardinality": "many-to-one",
+        "kind": "subclass"
+      },
+      {
+        "id": "ansatt-subClassOf-rolle",
+        "name": "subClassOf",
+        "from": "ansatt",
+        "to": "rolle",
+        "cardinality": "many-to-one",
+        "kind": "subclass"
+      },
+      {
+        "id": "foresatt-subClassOf-rolle",
+        "name": "subClassOf",
+        "from": "foresatt",
+        "to": "rolle",
+        "cardinality": "many-to-one",
+        "kind": "subclass"
+      },
+      {
+        "id": "virksomhet-subClassOf-aktor",
+        "name": "subClassOf",
+        "from": "virksomhet",
+        "to": "aktor",
+        "cardinality": "many-to-one",
+        "kind": "subclass"
+      },
+      {
+        "id": "deltaker-subClassOf-rolle",
+        "name": "subClassOf",
+        "from": "deltaker",
+        "to": "rolle",
+        "cardinality": "many-to-one",
+        "kind": "subclass"
+      },
+      {
+        "id": "fysiskPerson-subClassOf-aktor",
+        "name": "subClassOf",
+        "from": "fysiskPerson",
+        "to": "aktor",
+        "cardinality": "many-to-one",
+        "kind": "subclass"
+      },
+      {
+        "id": "oppvekstvirksomhet-subClassOf-virksomhet",
+        "name": "subClassOf",
+        "from": "oppvekstvirksomhet",
+        "to": "virksomhet",
+        "cardinality": "many-to-one",
+        "kind": "subclass"
+      }
+    ],
+    "rdfMetadata": {
+      "ontologyIri": "urn:samt-bu:playground:model",
+      "imports": [],
+      "preservedSourceFeatures": []
+    }
+  },
+  "bindings": []
+}

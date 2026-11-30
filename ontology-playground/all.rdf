@@ -1,0 +1,1559 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:kjerne="https://modell.samt-bu.no/kjerne/"
+   xmlns:opplaring="https://modell.samt-bu.no/opplaring/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:pav="http://purl.org/pav/"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/bostedsadresse">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>bostedsadresse</rdfs:label>
+    <dcterms:title>bostedsadresse</dcterms:title>
+    <skos:definition>Stedet personen regner som sitt faste hjem.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>The place that the Person treats as permanent home.</kjerne:description_en>
+    <kjerne:description_nn>Staden personen reknar som den faste heimen sin.</kjerne:description_nn>
+    <kjerne:title_en>domicile</kjerne:title_en>
+    <kjerne:title_nn>bustadadresse</kjerne:title_nn>
+    <opplaring:description_en>The place that the Person treats as permanent home.</opplaring:description_en>
+    <opplaring:description_nn>Staden personen reknar som den faste heimen sin.</opplaring:description_nn>
+    <opplaring:title_en>domicile</opplaring:title_en>
+    <opplaring:title_nn>bustadadresse</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/folkeregistrertAdresse">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>folkeregistrertAdresse</rdfs:label>
+    <dcterms:title>folkeregistrert adresse</dcterms:title>
+    <skos:definition>Jurisdiksjonen der personen har sin bolig.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>Jurisdiction where the Person has their dwelling.</kjerne:description_en>
+    <kjerne:description_nn>Jurisdiksjonen der personen har bustaden sin.</kjerne:description_nn>
+    <kjerne:title_en>residency</kjerne:title_en>
+    <kjerne:title_nn>folkeregistrert adresse</kjerne:title_nn>
+    <opplaring:description_en>Jurisdiction where the Person has their dwelling.</opplaring:description_en>
+    <opplaring:description_nn>Jurisdiksjonen der personen har bustaden sin.</opplaring:description_nn>
+    <opplaring:title_en>residency</opplaring:title_en>
+    <opplaring:title_nn>folkeregistrert adresse</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/fulltNavn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>fulltNavn</rdfs:label>
+    <dcterms:title>fullt navn</dcterms:title>
+    <skos:definition>Det fullstendige navnet til personen som én tekststreng.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>The complete name of the Person as one string.</kjerne:description_en>
+    <kjerne:description_nn>Det fullstendige namnet til personen som éin tekststreng.</kjerne:description_nn>
+    <kjerne:title_en>full name</kjerne:title_en>
+    <kjerne:title_nn>fullt namn</kjerne:title_nn>
+    <opplaring:description_en>The complete name of the Person as one string.</opplaring:description_en>
+    <opplaring:description_nn>Det fullstendige namnet til personen som éin tekststreng.</opplaring:description_nn>
+    <opplaring:title_en>full name</opplaring:title_en>
+    <opplaring:title_nn>fullt namn</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b64">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Identifikator"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/identifikasjonsnummer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/opplaring/Ansatt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Ansatt</rdfs:label>
+    <dcterms:title>ansatt</dcterms:title>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b13"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b14"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b15"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b16"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b17"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b18"/>
+    <rdfs:subClassOf rdf:resource="https://modell.samt-bu.no/kjerne/Rolle"/>
+    <rdfs:subClassOf rdf:resource="https://modell.samt-bu.no/opplaring/Organisasjonsmedlemskap"/>
+    <skos:definition>Rolle som en fysisk person har i kraft av et ansettelsesforhold.</skos:definition>
+    <skos:exactMatch rdf:resource="https://modell.samt-bu.no/opplaring/Ansatt"/>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/opplaring"/>
+    <opplaring:description_en>Role that a natural person holds by virtue of an employment relationship.</opplaring:description_en>
+    <opplaring:description_nn>Rolle som ein fysisk person har i kraft av eit tilsetjingsforhold.</opplaring:description_nn>
+    <opplaring:title_en>employee</opplaring:title_en>
+    <opplaring:title_nn>tilsett</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/etternavn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>etternavn</rdfs:label>
+    <dcterms:title>etternavn</dcterms:title>
+    <skos:definition>Det arvelige etternavnet til en familie.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>The hereditary surname of a family.</kjerne:description_en>
+    <kjerne:description_nn>Det arvelege etternamnet til ein familie.</kjerne:description_nn>
+    <kjerne:title_en>family name</kjerne:title_en>
+    <kjerne:title_nn>etternamn</kjerne:title_nn>
+    <opplaring:description_en>The hereditary surname of a family.</opplaring:description_en>
+    <opplaring:description_nn>Det arvelege etternamnet til ein familie.</opplaring:description_nn>
+    <opplaring:title_en>family name</opplaring:title_en>
+    <opplaring:title_nn>etternamn</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/opplaring/Dokumentasjon">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Dokumentasjon</rdfs:label>
+    <dcterms:title>dokumentasjon</dcterms:title>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b29"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b30"/>
+    <skos:definition>Dokument eller registrering som viser et resultat for en deltaker.</skos:definition>
+    <skos:exactMatch rdf:resource="https://modell.samt-bu.no/opplaring/Dokumentasjon"/>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/opplaring"/>
+    <opplaring:description_en>Document or record that shows a result for a participant.</opplaring:description_en>
+    <opplaring:description_nn>Dokument eller registrering som viser eit resultat for ein deltakar.</opplaring:description_nn>
+    <opplaring:title_en>documentation</opplaring:title_en>
+    <opplaring:title_nn>dokumentasjon</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Begrep"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/organisasjonsform"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b69">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/statsborgerskap"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/opplaring/Deltaker">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Deltaker</rdfs:label>
+    <dcterms:title>deltaker</dcterms:title>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b23"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b24"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b25"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b26"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b27"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b28"/>
+    <rdfs:subClassOf rdf:resource="https://modell.samt-bu.no/kjerne/Rolle"/>
+    <skos:closeMatch rdf:resource="http://data.europa.eu/snb/model/elm/LearningActivity"/>
+    <skos:definition>Rolle som en fysisk person har når den deltar i et pedagogisk tilbud.</skos:definition>
+    <skos:exactMatch rdf:resource="https://modell.samt-bu.no/opplaring/Deltaker"/>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/opplaring"/>
+    <opplaring:description_en>Role that a natural person holds when participating in an educational offering.</opplaring:description_en>
+    <opplaring:description_nn>Rolle som ein fysisk person har når han eller ho deltek i eit pedagogisk tilbod.</opplaring:description_nn>
+    <opplaring:title_en>participant</opplaring:title_en>
+    <opplaring:title_nn>deltakar</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/erForesattFor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>erForesattFor</rdfs:label>
+    <dcterms:title>er foresatt for</dcterms:title>
+    <skos:definition>Angir barnet som rollen gjelder.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>Indicates the child to whom the role applies.</kjerne:description_en>
+    <kjerne:description_nn>Angir barnet som rolla gjeld.</kjerne:description_nn>
+    <kjerne:title_en>is guardian of</kjerne:title_en>
+    <kjerne:title_nn>er føresett for</kjerne:title_nn>
+    <opplaring:description_en>Indicates the child to whom the role applies.</opplaring:description_en>
+    <opplaring:description_nn>Angir barnet som rolla gjeld.</opplaring:description_nn>
+    <opplaring:title_en>is guardian of</opplaring:title_en>
+    <opplaring:title_nn>er føresett for</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/opplaring/tilbysAv">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>tilbysAv</rdfs:label>
+    <dcterms:title>tilbys av</dcterms:title>
+    <skos:definition>Angir virksomheten som gir et pedagogisk tilbud.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/opplaring"/>
+    <opplaring:description_en>Indicates the organisation that provides an educational offering.</opplaring:description_en>
+    <opplaring:description_nn>Angir verksemda som gir eit pedagogisk tilbod.</opplaring:description_nn>
+    <opplaring:title_en>is offered by</opplaring:title_en>
+    <opplaring:title_nn>vert tilbode av</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b31">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/opplaring/PedagogiskTilbud"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/opplaring/tilbyr"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b17">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/sivilstand"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/juridiskNavn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>juridiskNavn</rdfs:label>
+    <dcterms:title>navn</dcterms:title>
+    <skos:definition>Navnet den juridiske enheten er rettslig registrert under.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>The name under which the Legal Entity is legally registered.</kjerne:description_en>
+    <kjerne:description_nn>Namnet den juridiske eininga er rettsleg registrert under.</kjerne:description_nn>
+    <kjerne:title_en>legal name</kjerne:title_en>
+    <kjerne:title_nn>namn</kjerne:title_nn>
+    <opplaring:description_en>The name under which the Legal Entity is legally registered.</opplaring:description_en>
+    <opplaring:description_nn>Namnet den juridiske eininga er rettsleg registrert under.</opplaring:description_nn>
+    <opplaring:title_en>legal name</opplaring:title_en>
+    <opplaring:title_nn>namn</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/juridiskKjonn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>juridiskKjonn</rdfs:label>
+    <dcterms:title>juridisk kjønn</dcterms:title>
+    <skos:definition>Personens identiteter, uttrykk og samfunnsroller.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>The identities, expressions and societal roles of the Person.</kjerne:description_en>
+    <kjerne:description_nn>Identitetane, uttrykka og samfunnsrollene til personen.</kjerne:description_nn>
+    <kjerne:title_en>gender</kjerne:title_en>
+    <kjerne:title_nn>juridisk kjønn</kjerne:title_nn>
+    <opplaring:description_en>The identities, expressions and societal roles of the Person.</opplaring:description_en>
+    <opplaring:description_nn>Identitetane, uttrykka og samfunnsrollene til personen.</opplaring:description_nn>
+    <opplaring:title_en>gender</opplaring:title_en>
+    <opplaring:title_nn>juridisk kjønn</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b15">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/erForesattFor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/fornavn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>fornavn</rdfs:label>
+    <dcterms:title>fornavn</dcterms:title>
+    <skos:definition>Navnet eller navnene som identifiserer personen innenfor en familie med felles etternavn.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>The name(s) that identify the Person within a family with a common surname.</kjerne:description_en>
+    <kjerne:description_nn>Namnet eller namna som identifiserer personen innanfor ein familie med felles etternamn.</kjerne:description_nn>
+    <kjerne:title_en>given name</kjerne:title_en>
+    <kjerne:title_nn>førenamn</kjerne:title_nn>
+    <opplaring:description_en>The name(s) that identify the Person within a family with a common surname.</opplaring:description_en>
+    <opplaring:description_nn>Namnet eller namna som identifiserer personen innanfor ein familie med felles etternamn.</opplaring:description_nn>
+    <opplaring:title_en>given name</opplaring:title_en>
+    <opplaring:title_nn>førenamn</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b38">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Sted"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/fodested"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/organisasjonsform">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>organisasjonsform</rdfs:label>
+    <dcterms:title>organisasjonsform</dcterms:title>
+    <skos:definition>Klassifiseringen av den juridiske enheten som medlem av en bestemt gruppe i forbindelse med rettslig registrering.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>The classification of the Legal Entity as a member of a particular group in the context of legal registration.</kjerne:description_en>
+    <kjerne:description_nn>Klassifiseringa av den juridiske eininga som medlem av ei bestemd gruppe i samband med rettsleg registrering.</kjerne:description_nn>
+    <kjerne:title_en>legal form type</kjerne:title_en>
+    <kjerne:title_nn>organisasjonsform</kjerne:title_nn>
+    <opplaring:description_en>The classification of the Legal Entity as a member of a particular group in the context of legal registration.</opplaring:description_en>
+    <opplaring:description_nn>Klassifiseringa av den juridiske eininga som medlem av ei bestemd gruppe i samband med rettsleg registrering.</opplaring:description_nn>
+    <opplaring:title_en>legal form type</opplaring:title_en>
+    <opplaring:title_nn>organisasjonsform</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/FysiskPerson">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>FysiskPerson</rdfs:label>
+    <dcterms:title>fysisk person</dcterms:title>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b17"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b18"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b19"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b20"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b21"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b22"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b23"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b24"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b25"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b26"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b27"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b28"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b29"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b30"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b31"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b32"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b33"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b34"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b35"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b36"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b37"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b38"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b39"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b40"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b41"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b42"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b43"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b44"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b45"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b46"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b47"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b48"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b49"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b50"/>
+    <rdfs:subClassOf rdf:resource="https://modell.samt-bu.no/kjerne/Aktor"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b37"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b38"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b39"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b40"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b41"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b42"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b43"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b44"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b45"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b46"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b47"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b48"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b49"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b50"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b51"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b52"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b53"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b54"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b55"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b56"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b57"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b58"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b59"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b60"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b61"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b62"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b63"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b64"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b65"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b66"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b67"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b68"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b69"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b70"/>
+    <skos:definition>Et enkeltmenneske som kan være levende eller død, men ikke oppdiktet.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/person#Person"/>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_nn>Eit enkeltmenneske som kan vere levande eller død, men ikkje oppdikta.</kjerne:description_nn>
+    <kjerne:title_nn>fysisk person</kjerne:title_nn>
+    <opplaring:description_nn>Eit enkeltmenneske som kan vere levande eller død, men ikkje oppdikta.</opplaring:description_nn>
+    <opplaring:title_nn>fysisk person</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b12">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/erForesattFor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b25">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/etternavn"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/opplaring/PedagogiskTilbud">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>PedagogiskTilbud</rdfs:label>
+    <dcterms:title>pedagogisk tilbud</dcterms:title>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b78"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b79"/>
+    <skos:closeMatch rdf:resource="http://data.europa.eu/snb/model/elm/LearningOpportunity"/>
+    <skos:definition>Konkret tilbud om opplæring eller annen pedagogisk aktivitet som en oppvekstvirksomhet gir på et bestemt sted i en bestemt periode.</skos:definition>
+    <skos:exactMatch rdf:resource="https://modell.samt-bu.no/opplaring/PedagogiskTilbud"/>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/opplaring"/>
+    <opplaring:description_en>Concrete offer of education or other pedagogical activity that an organisation in the childhood and youth sector provides at a specific place for a specific period.</opplaring:description_en>
+    <opplaring:description_nn>Konkret tilbod om opplæring eller anna pedagogisk aktivitet som ei oppvekstverksemd gir på ein bestemd stad i ein bestemd periode.</opplaring:description_nn>
+    <opplaring:title_en>educational offering</opplaring:title_en>
+    <opplaring:title_nn>pedagogisk tilbod</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/erRolleFor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>erRolleFor</rdfs:label>
+    <dcterms:title>er rolle for</dcterms:title>
+    <skos:definition>Angir aktøren som har rollen.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>Indicates the agent that holds the role.</kjerne:description_en>
+    <kjerne:description_nn>Angir aktøren som har rolla.</kjerne:description_nn>
+    <kjerne:title_en>is role of</kjerne:title_en>
+    <kjerne:title_nn>er rolle for</kjerne:title_nn>
+    <opplaring:description_en>Indicates the agent that holds the role.</opplaring:description_en>
+    <opplaring:description_nn>Angir aktøren som har rolla.</opplaring:description_nn>
+    <opplaring:title_en>is role of</opplaring:title_en>
+    <opplaring:title_nn>er rolle for</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b13">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/FysiskPerson"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/erForesattFor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/opplaring/Resultat">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Resultat</rdfs:label>
+    <dcterms:title>resultat</dcterms:title>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b33"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b34"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b35"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b36"/>
+    <skos:closeMatch rdf:resource="http://data.europa.eu/snb/model/elm/Claim"/>
+    <skos:definition>Det en deltaker oppnår gjennom et pedagogisk tilbud.</skos:definition>
+    <skos:exactMatch rdf:resource="https://modell.samt-bu.no/opplaring/Resultat"/>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/opplaring"/>
+    <opplaring:description_en>What a participant achieves through an educational offering.</opplaring:description_en>
+    <opplaring:description_nn>Det ein deltakar oppnår gjennom eit pedagogisk tilbod.</opplaring:description_nn>
+    <opplaring:title_en>result</opplaring:title_en>
+    <opplaring:title_nn>resultat</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b24">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/dodsdato"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b47">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/identifikasjonsnummer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/Identifikator">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Identifikator</rdfs:label>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/adms#Identifier"/>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/organisasjonsnummer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>organisasjonsnummer</rdfs:label>
+    <dcterms:title>organisasjonsnummer</dcterms:title>
+    <skos:definition>En identifikator for organisasjonen, for eksempel et organisasjonsnummer.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>Gives an identifier, such as a company registration number, that can be used to uniquely identify the organization.</kjerne:description_en>
+    <kjerne:description_nn>Ein identifikator for organisasjonen, til dømes eit organisasjonsnummer.</kjerne:description_nn>
+    <kjerne:title_en>identifier</kjerne:title_en>
+    <kjerne:title_nn>organisasjonsnummer</kjerne:title_nn>
+    <opplaring:description_en>Gives an identifier, such as a company registration number, that can be used to uniquely identify the organization.</opplaring:description_en>
+    <opplaring:description_nn>Ein identifikator for organisasjonen, til dømes eit organisasjonsnummer.</opplaring:description_nn>
+    <opplaring:title_en>identifier</opplaring:title_en>
+    <opplaring:title_nn>organisasjonsnummer</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b36">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/opplaring/Dokumentasjon"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/opplaring/dokumenteresGjennom"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b32">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/opplaring/tilbyr"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b55">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Jurisdiksjon"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/folkeregistrertAdresse"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b52">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/opprinneligNavn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b35">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Sted"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/fodested"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b19">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/juridiskKjonn"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/opplaring/oppnar">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>oppnar</rdfs:label>
+    <dcterms:title>oppnår</dcterms:title>
+    <skos:definition>Angir et resultat som en deltaker har oppnådd.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/opplaring"/>
+    <opplaring:description_en>Indicates a result that a participant has achieved.</opplaring:description_en>
+    <opplaring:description_nn>Angir eit resultat som ein deltakar har oppnådd.</opplaring:description_nn>
+    <opplaring:title_en>achieves</opplaring:title_en>
+    <opplaring:title_nn>oppnår</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/Rolle">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Rolle</rdfs:label>
+    <dcterms:title>rolle</dcterms:title>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b51"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b52"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b53"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b54"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b71"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b72"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b73"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b74"/>
+    <skos:closeMatch rdf:resource="http://www.w3.org/ns/org#Membership"/>
+    <skos:definition>Funksjon som en aktør har i en bestemt sammenheng i en avgrenset periode.</skos:definition>
+    <skos:exactMatch rdf:resource="https://modell.samt-bu.no/kjerne/Rolle"/>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>Function that an agent holds in a particular context for a limited period.</kjerne:description_en>
+    <kjerne:description_nn>Funksjon som ein aktør har i ein bestemd samanheng i ein avgrensa periode.</kjerne:description_nn>
+    <kjerne:title_en>role</kjerne:title_en>
+    <kjerne:title_nn>rolle</kjerne:title_nn>
+    <opplaring:description_en>Function that an agent holds in a particular context for a limited period.</opplaring:description_en>
+    <opplaring:description_nn>Funksjon som ein aktør har i ein bestemd samanheng i ein avgrensa periode.</opplaring:description_nn>
+    <opplaring:title_en>role</opplaring:title_en>
+    <opplaring:title_nn>rolle</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/organisasjonsform"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/identifikasjonsnummer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>identifikasjonsnummer</rdfs:label>
+    <dcterms:title>identifikasjonsnummer</dcterms:title>
+    <skos:definition>Den entydige, strukturerte referansen til personen.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>The unambiguous structured reference to the Person.</kjerne:description_en>
+    <kjerne:description_nn>Den eintydige, strukturerte referansen til personen.</kjerne:description_nn>
+    <kjerne:title_en>identifier</kjerne:title_en>
+    <kjerne:title_nn>identifikasjonsnummer</kjerne:title_nn>
+    <opplaring:description_en>The unambiguous structured reference to the Person.</opplaring:description_en>
+    <opplaring:description_nn>Den eintydige, strukturerte referansen til personen.</opplaring:description_nn>
+    <opplaring:title_en>identifier</opplaring:title_en>
+    <opplaring:title_nn>identifikasjonsnummer</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b66">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/sivilstand"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/opplaring/Organisasjonsmedlemskap">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Organisasjonsmedlemskap</rdfs:label>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/org#Membership"/>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/opplaring"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/Virksomhet">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Virksomhet</rdfs:label>
+    <dcterms:title>organisasjon</dcterms:title>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b9"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b10"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b11"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b12"/>
+    <rdfs:subClassOf rdf:resource="https://modell.samt-bu.no/kjerne/Aktor"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b19"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b20"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b21"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b22"/>
+    <skos:altLabel>virksomhet</skos:altLabel>
+    <skos:definition>En samling mennesker organisert i et fellesskap eller en annen sosial, kommersiell eller politisk struktur. Gruppen har et felles formål eller en grunn til å eksistere som går ut over de enkelte medlemmene, og den kan opptre som en aktør.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/org#Organization"/>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_nn>Ei samling menneske organisert i eit fellesskap eller ein annan sosial, kommersiell eller politisk struktur. Gruppa har eit felles føremål eller ein grunn til å eksistere som går ut over dei einskilde medlemene, og ho kan opptre som ein aktør.</kjerne:description_nn>
+    <kjerne:title_nn>organisasjon</kjerne:title_nn>
+    <opplaring:description_nn>Ei samling menneske organisert i eit fellesskap eller ein annan sosial, kommersiell eller politisk struktur. Gruppa har eit felles føremål eller ein grunn til å eksistere som går ut over dei einskilde medlemene, og ho kan opptre som ein aktør.</opplaring:description_nn>
+    <opplaring:title_nn>organisasjon</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b26">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/opplaring/oppnar"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/opplaring/Oppvekstvirksomhet">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Oppvekstvirksomhet</rdfs:label>
+    <dcterms:title>oppvekstvirksomhet</dcterms:title>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b31"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b32"/>
+    <rdfs:subClassOf rdf:resource="https://modell.samt-bu.no/kjerne/Virksomhet"/>
+    <skos:definition>Virksomhet som tilbyr pedagogiske tilbud til barn, unge eller voksne.</skos:definition>
+    <skos:exactMatch rdf:resource="https://modell.samt-bu.no/opplaring/Oppvekstvirksomhet"/>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/opplaring"/>
+    <opplaring:description_en>Organisation that provides educational offerings to children, young people or adults.</opplaring:description_en>
+    <opplaring:description_nn>Verksemd som tilbyr pedagogiske tilbod til born, unge eller vaksne.</opplaring:description_nn>
+    <opplaring:title_en>childhood and youth organisation</opplaring:title_en>
+    <opplaring:title_nn>oppvekstverksemd</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b23">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Adresse"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/bostedsadresse"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b17">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/opplaring/arbeidsgiver"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/biologiskKjonn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>biologiskKjonn</rdfs:label>
+    <dcterms:title>biologisk kjønn</dcterms:title>
+    <skos:definition>Organismens biologiske kjønn.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>The organism's biological sex.</kjerne:description_en>
+    <kjerne:description_nn>Det biologiske kjønnet til organismen.</kjerne:description_nn>
+    <kjerne:title_en>sex</kjerne:title_en>
+    <kjerne:title_nn>biologisk kjønn</kjerne:title_nn>
+    <opplaring:description_en>The organism's biological sex.</opplaring:description_en>
+    <opplaring:description_nn>Det biologiske kjønnet til organismen.</opplaring:description_nn>
+    <opplaring:title_en>sex</opplaring:title_en>
+    <opplaring:title_nn>biologisk kjønn</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/Begrep">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Begrep</rdfs:label>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b55"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b56"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b57"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b75"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b76"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b77"/>
+    <skos:exactMatch rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/fodselsdato">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>fodselsdato</rdfs:label>
+    <dcterms:title>fødselsdato</dcterms:title>
+    <skos:definition>Tidspunktet da personen ble født.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>The point in time on which the Person was born.</kjerne:description_en>
+    <kjerne:description_nn>Tidspunktet då personen vart fødd.</kjerne:description_nn>
+    <kjerne:title_en>date of birth</kjerne:title_en>
+    <kjerne:title_nn>fødselsdato</kjerne:title_nn>
+    <opplaring:description_en>The point in time on which the Person was born.</opplaring:description_en>
+    <opplaring:description_nn>Tidspunktet då personen vart fødd.</opplaring:description_nn>
+    <opplaring:title_en>date of birth</opplaring:title_en>
+    <opplaring:title_nn>fødselsdato</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b68">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Any"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/dodsdato"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/juridiskIdentifikator">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>juridiskIdentifikator</rdfs:label>
+    <dcterms:title>organisasjonsnummer</dcterms:title>
+    <skos:definition>Den entydige, strukturerte referansen som myndigheten som registrerte den juridiske enheten, har tildelt den.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>The unambiguous structured reference assigned to the Legal Entity by the legal authority that registered it.</kjerne:description_en>
+    <kjerne:description_nn>Den eintydige, strukturerte referansen som styresmakta som registrerte den juridiske eininga, har tildelt henne.</kjerne:description_nn>
+    <kjerne:title_en>legal identifier</kjerne:title_en>
+    <kjerne:title_nn>organisasjonsnummer</kjerne:title_nn>
+    <opplaring:description_en>The unambiguous structured reference assigned to the Legal Entity by the legal authority that registered it.</opplaring:description_en>
+    <opplaring:description_nn>Den eintydige, strukturerte referansen som styresmakta som registrerte den juridiske eininga, har tildelt henne.</opplaring:description_nn>
+    <opplaring:title_en>legal identifier</opplaring:title_en>
+    <opplaring:title_nn>organisasjonsnummer</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/dodssted">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>dodssted</rdfs:label>
+    <dcterms:title>dødssted</dcterms:title>
+    <skos:definition>Stedet der personen døde.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>The Location where the Person died.</kjerne:description_en>
+    <kjerne:description_nn>Staden der personen døydde.</kjerne:description_nn>
+    <kjerne:title_en>place of death</kjerne:title_en>
+    <kjerne:title_nn>dødsstad</kjerne:title_nn>
+    <opplaring:description_en>The Location where the Person died.</opplaring:description_en>
+    <opplaring:description_nn>Staden der personen døydde.</opplaring:description_nn>
+    <opplaring:title_en>place of death</opplaring:title_en>
+    <opplaring:title_nn>dødsstad</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/Jurisdiksjon">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Jurisdiksjon</rdfs:label>
+    <skos:exactMatch rdf:resource="http://purl.org/dc/terms/Jurisdiction"/>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b57">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Any"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/fodselsdato"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b74">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Tidsperiode"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/periode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b42">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Any"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/fornavn"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/Foresatt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Foresatt</rdfs:label>
+    <dcterms:title>foresatt</dcterms:title>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b13"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b14"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b15"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b16"/>
+    <rdfs:subClassOf rdf:resource="https://modell.samt-bu.no/kjerne/Rolle"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b9"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b10"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b11"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b12"/>
+    <skos:definition>Rolle som en fysisk person har når den har ansvar for et barn.</skos:definition>
+    <skos:exactMatch rdf:resource="https://modell.samt-bu.no/kjerne/Foresatt"/>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>Role that a natural person holds when responsible for a child.</kjerne:description_en>
+    <kjerne:description_nn>Rolle som ein fysisk person har når han eller ho har ansvar for eit barn.</kjerne:description_nn>
+    <kjerne:title_en>guardian</kjerne:title_en>
+    <kjerne:title_nn>føresett</kjerne:title_nn>
+    <opplaring:description_en>Role that a natural person holds when responsible for a child.</opplaring:description_en>
+    <opplaring:description_nn>Rolle som ein fysisk person har når han eller ho har ansvar for eit barn.</opplaring:description_nn>
+    <opplaring:title_en>guardian</opplaring:title_en>
+    <opplaring:title_nn>føresett</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/Kontaktpunkt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Kontaktpunkt</rdfs:label>
+    <skos:exactMatch rdf:resource="http://data.europa.eu/m8g/ContactPoint"/>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/navn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>navn</rdfs:label>
+    <dcterms:title>navn</dcterms:title>
+    <skos:definition>Organisasjonens hovednavn.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>The primary name of the organization.</kjerne:description_en>
+    <kjerne:description_nn>Hovudnamnet til organisasjonen.</kjerne:description_nn>
+    <kjerne:title_en>name</kjerne:title_en>
+    <kjerne:title_nn>namn</kjerne:title_nn>
+    <opplaring:description_en>The primary name of the organization.</opplaring:description_en>
+    <opplaring:description_nn>Hovudnamnet til organisasjonen.</opplaring:description_nn>
+    <opplaring:title_en>name</opplaring:title_en>
+    <opplaring:title_nn>namn</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b47">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Begrep"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/sivilstand"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b48">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/juridiskKjonn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b13">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/FysiskPerson"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/erRolleFor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b54">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/periode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/periode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>periode</rdfs:label>
+    <dcterms:title>periode</dcterms:title>
+    <skos:definition>Perioden rollen gjelder for.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>The period for which the role applies.</kjerne:description_en>
+    <kjerne:description_nn>Perioden rolla gjeld for.</kjerne:description_nn>
+    <kjerne:title_en>period</kjerne:title_en>
+    <kjerne:title_nn>periode</kjerne:title_nn>
+    <opplaring:description_en>The period for which the role applies.</opplaring:description_en>
+    <opplaring:description_nn>Perioden rolla gjeld for.</opplaring:description_nn>
+    <opplaring:title_en>period</opplaring:title_en>
+    <opplaring:title_nn>periode</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/opplaring.owl.ttl">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label>opplaring</rdfs:label>
+    <dcterms:license>http://publications.europa.eu/resource/authority/licence/CC_BY_4_0</dcterms:license>
+    <dcterms:title>Domenemodul for opplæring</dcterms:title>
+    <pav:version>0.5.0</pav:version>
+    <skos:definition>Klasser og relasjoner for opplæringsområdet i oppvekstsektoren.</skos:definition>
+    <opplaring:description_en>Classes and relations for education in the childhood and youth sector.</opplaring:description_en>
+    <opplaring:description_nn>Klassar og relasjonar for opplæringsområdet i oppvekstsektoren.</opplaring:description_nn>
+    <opplaring:title_en>Domain module for education</opplaring:title_en>
+    <opplaring:title_nn>Domenemodul for opplæring</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/fodested">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>fodested</rdfs:label>
+    <dcterms:title>fødested</dcterms:title>
+    <skos:definition>Stedet der personen ble født.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>The Location where the Person was born.</kjerne:description_en>
+    <kjerne:description_nn>Staden der personen vart fødd.</kjerne:description_nn>
+    <kjerne:title_en>place of birth</kjerne:title_en>
+    <kjerne:title_nn>fødestad</kjerne:title_nn>
+    <opplaring:description_en>The Location where the Person was born.</opplaring:description_en>
+    <opplaring:description_nn>Staden der personen vart fødd.</opplaring:description_nn>
+    <opplaring:title_en>place of birth</opplaring:title_en>
+    <opplaring:title_nn>fødestad</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/naringskode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>naringskode</rdfs:label>
+    <dcterms:title>næringskode</dcterms:title>
+    <skos:definition>Arbeidsområdet den juridiske enheten driver innenfor.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>The area of work in which the Legal Entity is engaged.</kjerne:description_en>
+    <kjerne:description_nn>Arbeidsområdet den juridiske eininga driv innanfor.</kjerne:description_nn>
+    <kjerne:title_en>legal entity activity</kjerne:title_en>
+    <kjerne:title_nn>næringskode</kjerne:title_nn>
+    <opplaring:description_en>The area of work in which the Legal Entity is engaged.</opplaring:description_en>
+    <opplaring:description_nn>Arbeidsområdet den juridiske eininga driv innanfor.</opplaring:description_nn>
+    <opplaring:title_en>legal entity activity</opplaring:title_en>
+    <opplaring:title_nn>næringskode</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/opplaring/StotteOgHjelpevirksomhet">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>StotteOgHjelpevirksomhet</rdfs:label>
+    <dcterms:title>støtte- og hjelpevirksomhet</dcterms:title>
+    <skos:definition>Virksomhet som gir støtte til oppvekstvirksomheter eller deltakere uten selv å tilby pedagogiske tilbud.</skos:definition>
+    <skos:exactMatch rdf:resource="https://modell.samt-bu.no/opplaring/StotteOgHjelpevirksomhet"/>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/opplaring"/>
+    <opplaring:description_en>Organisation that supports childhood and youth organisations or participants without itself providing educational offerings.</opplaring:description_en>
+    <opplaring:description_nn>Verksemd som gir støtte til oppvekstverksemder eller deltakarar utan sjølv å tilby pedagogiske tilbod.</opplaring:description_nn>
+    <opplaring:title_en>support organisation</opplaring:title_en>
+    <opplaring:title_nn>støtte- og hjelpeverksemd</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b32">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Begrep"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/biologiskKjonn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b37">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Jurisdiksjon"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/folkeregistrertAdresse"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Any"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/juridiskNavn"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/opplaring/utforer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>utforer</rdfs:label>
+    <dcterms:title>utfører</dcterms:title>
+    <skos:definition>Angir et pedagogisk tilbud som en ansatt gjennomfører.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/opplaring"/>
+    <opplaring:description_en>Indicates an educational offering that an employee carries out.</opplaring:description_en>
+    <opplaring:description_nn>Angir eit pedagogisk tilbod som ein tilsett gjennomfører.</opplaring:description_nn>
+    <opplaring:title_en>performs</opplaring:title_en>
+    <opplaring:title_nn>utfører</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/dodsdato">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>dodsdato</rdfs:label>
+    <dcterms:title>dødsdato</dcterms:title>
+    <skos:definition>Tidspunktet da personen døde.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>The point in time on which the Person died.</kjerne:description_en>
+    <kjerne:description_nn>Tidspunktet då personen døydde.</kjerne:description_nn>
+    <kjerne:title_en>date of death</kjerne:title_en>
+    <kjerne:title_nn>dødsdato</kjerne:title_nn>
+    <opplaring:description_en>The point in time on which the Person died.</opplaring:description_en>
+    <opplaring:description_nn>Tidspunktet då personen døydde.</opplaring:description_nn>
+    <opplaring:title_en>date of death</opplaring:title_en>
+    <opplaring:title_nn>dødsdato</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/JuridiskEnhet">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>JuridiskEnhet</rdfs:label>
+    <dcterms:title>juridisk enhet</dcterms:title>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b1"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b2"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b3"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b4"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b5"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b6"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b7"/>
+    <rdfs:subClassOf rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b8"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b1"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b2"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b3"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b4"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b5"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b6"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b7"/>
+    <rdfs:subClassOf rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b8"/>
+    <skos:definition>En selvstendig næringsdrivende, et selskap eller en organisasjon som har juridiske rettigheter og plikter.</skos:definition>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/legal#LegalEntity"/>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_nn>Ein sjølvstendig næringsdrivande, eit selskap eller ein organisasjon som har juridiske rettar og plikter.</kjerne:description_nn>
+    <kjerne:title_nn>juridisk eining</kjerne:title_nn>
+    <opplaring:description_nn>Ein sjølvstendig næringsdrivande, eit selskap eller ein organisasjon som har juridiske rettar og plikter.</opplaring:description_nn>
+    <opplaring:title_nn>juridisk eining</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b40">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/fornavn"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/opprinneligNavn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label>opprinneligNavn</rdfs:label>
+    <dcterms:title>opprinnelig navn</dcterms:title>
+    <skos:closeMatch rdf:resource="http://www.w3.org/ns/person#birthName"/>
+    <skos:definition>Navn før navneendring av ulike årsaker, for eksempel pikenavn.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>Name before a change of name for various reasons, for example maiden name.</kjerne:description_en>
+    <kjerne:description_nn>Namn før namneendring av ulike årsaker, til dømes jentenamn.</kjerne:description_nn>
+    <kjerne:title_en>original name</kjerne:title_en>
+    <kjerne:title_nn>opphavleg namn</kjerne:title_nn>
+    <opplaring:description_en>Name before a change of name for various reasons, for example maiden name.</opplaring:description_en>
+    <opplaring:description_nn>Namn før namneendring av ulike årsaker, til dømes jentenamn.</opplaring:description_nn>
+    <opplaring:title_en>original name</opplaring:title_en>
+    <opplaring:title_nn>opphavleg namn</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b38">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/opprinneligNavn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b34">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/opplaring/gjelder"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b11">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/navn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b48">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/dodssted"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b65">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Kontaktpunkt"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/kontaktpunkt"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/sivilstand">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>sivilstand</rdfs:label>
+    <dcterms:title>sivilstand</dcterms:title>
+    <skos:definition>Personens stilling i forhold til ekteskap eller partnerskap.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>The person's status in relation to marriage or partnership.</kjerne:description_en>
+    <kjerne:description_nn>Stillinga til personen i høve til ekteskap eller partnarskap.</kjerne:description_nn>
+    <kjerne:title_en>marital status</kjerne:title_en>
+    <kjerne:title_nn>sivilstand</kjerne:title_nn>
+    <opplaring:description_en>The person's status in relation to marriage or partnership.</opplaring:description_en>
+    <opplaring:description_nn>Stillinga til personen i høve til ekteskap eller partnarskap.</opplaring:description_nn>
+    <opplaring:title_en>marital status</opplaring:title_en>
+    <opplaring:title_nn>sivilstand</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/kontaktpunkt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>kontaktpunkt</rdfs:label>
+    <dcterms:title>kontaktpunkt</dcterms:title>
+    <skos:definition>Den viktigste kontaktinformasjonen for ressursen.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>The main contact information of the resource.</kjerne:description_en>
+    <kjerne:description_nn>Den viktigaste kontaktinformasjonen for ressursen.</kjerne:description_nn>
+    <kjerne:title_en>contact point</kjerne:title_en>
+    <kjerne:title_nn>kontaktpunkt</kjerne:title_nn>
+    <opplaring:description_en>The main contact information of the resource.</opplaring:description_en>
+    <opplaring:description_nn>Den viktigaste kontaktinformasjonen for ressursen.</opplaring:description_nn>
+    <opplaring:title_en>contact point</opplaring:title_en>
+    <opplaring:title_nn>kontaktpunkt</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b54">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Any"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/fulltNavn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b35">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/opplaring/PedagogiskTilbud"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/opplaring/gjelder"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b10">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/FysiskPerson"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/erForesattFor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Identifikator"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/juridiskIdentifikator"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b29">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/opplaring/Deltaker"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/opplaring/gjelder"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/mellomnavn">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>mellomnavn</rdfs:label>
+    <dcterms:title>mellomnavn</dcterms:title>
+    <skos:definition>Ethvert navn personen er kjent under, bortsett fra det fulle navnet.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>Any name by which a Person is known, other than their full name.</kjerne:description_en>
+    <kjerne:description_nn>Kva som helst namn personen er kjend under, bortsett frå det fulle namnet.</kjerne:description_nn>
+    <kjerne:title_en>middle name</kjerne:title_en>
+    <kjerne:title_nn>mellomnamn</kjerne:title_nn>
+    <opplaring:description_en>Any name by which a Person is known, other than their full name.</opplaring:description_en>
+    <opplaring:description_nn>Kva som helst namn personen er kjend under, bortsett frå det fulle namnet.</opplaring:description_nn>
+    <opplaring:title_en>middle name</opplaring:title_en>
+    <opplaring:title_nn>mellomnamn</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b41">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Identifikator"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/identifikasjonsnummer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne.owl.ttl">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <rdfs:label>kjerne</rdfs:label>
+    <dcterms:license>http://publications.europa.eu/resource/authority/licence/CC_BY_4_0</dcterms:license>
+    <dcterms:title>Kjernemodul for aktører</dcterms:title>
+    <pav:version>0.5.0</pav:version>
+    <skos:definition>Felles klasser og egenskaper for aktører i offentlig sektor. Erstatter Felles informasjonsmodell for Person og Enhet.</skos:definition>
+    <kjerne:description_en>Shared classes and properties for agents in the Norwegian public sector. Replaces the common information model for Person and Entity.</kjerne:description_en>
+    <kjerne:description_nn>Felles klassar og eigenskapar for aktørar i offentleg sektor. Erstattar Felles informasjonsmodell for Person og Enhet.</kjerne:description_nn>
+    <kjerne:title_en>Core module for agents</kjerne:title_en>
+    <kjerne:title_nn>Kjernemodul for aktørar</kjerne:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/Adresse">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Adresse</rdfs:label>
+    <skos:exactMatch rdf:resource="http://www.w3.org/ns/locn#Address"/>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b27">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Any"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/fodselsdato"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b40">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/fodselsdato"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b49">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Any"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/fulltNavn"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/Aktor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Aktor</rdfs:label>
+    <dcterms:title>aktør</dcterms:title>
+    <skos:definition>Entitet som kan utføre handlinger.</skos:definition>
+    <skos:exactMatch rdf:resource="http://xmlns.com/foaf/0.1/Agent"/>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_nn>Entitet som kan utføre handlingar.</kjerne:description_nn>
+    <kjerne:title_nn>aktør</kjerne:title_nn>
+    <opplaring:description_nn>Entitet som kan utføre handlingar.</opplaring:description_nn>
+    <opplaring:title_nn>aktør</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b26">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/statsborgerskap"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b11">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/FysiskPerson"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/erRolleFor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b18">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Virksomhet"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/opplaring/arbeidsgiver"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/Sted">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Sted</rdfs:label>
+    <skos:exactMatch rdf:resource="http://purl.org/dc/terms/Location"/>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/erRolleFor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b60">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Begrep"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/juridiskKjonn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b61">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/opprinneligNavn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b46">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Jurisdiksjon"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/statsborgerskap"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b55">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/iri"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/statsborgerskap">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>statsborgerskap</rdfs:label>
+    <dcterms:title>statsborgerskap</dcterms:title>
+    <skos:definition>Jurisdiksjonen som har gitt personen statsborgerrettigheter, som stemmerett, rett til vern fra fellesskapet eller utstedelse av pass.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+    <kjerne:description_en>The Jurisdiction that has conferred citizenship rights on the Person such as the right to vote, to receive certain protection from the community or the issuance of a passport.</kjerne:description_en>
+    <kjerne:description_nn>Jurisdiksjonen som har gitt personen statsborgarrettar, som røysterett, rett til vern frå fellesskapen eller utferding av pass.</kjerne:description_nn>
+    <kjerne:title_en>citizenship</kjerne:title_en>
+    <kjerne:title_nn>statsborgarskap</kjerne:title_nn>
+    <opplaring:description_en>The Jurisdiction that has conferred citizenship rights on the Person such as the right to vote, to receive certain protection from the community or the issuance of a passport.</opplaring:description_en>
+    <opplaring:description_nn>Jurisdiksjonen som har gitt personen statsborgarrettar, som røysterett, rett til vern frå fellesskapen eller utferding av pass.</opplaring:description_nn>
+    <opplaring:title_en>citizenship</opplaring:title_en>
+    <opplaring:title_nn>statsborgarskap</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Begrep"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/naringskode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/organisasjonsform"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b56">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/iri"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/opplaring/tilbyr">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>tilbyr</rdfs:label>
+    <dcterms:title>tilbyr</dcterms:title>
+    <skos:definition>Angir et pedagogisk tilbud som en virksomhet gir.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/opplaring"/>
+    <opplaring:description_en>Indicates an educational offering that an organisation provides.</opplaring:description_en>
+    <opplaring:description_nn>Angir eit pedagogisk tilbod som ei verksemd gir.</opplaring:description_nn>
+    <opplaring:title_en>offers</opplaring:title_en>
+    <opplaring:title_nn>tilbyr</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b76">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/iri"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b56">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/kontaktpunkt"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Any"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/juridiskNavn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b44">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/folkeregistrertAdresse"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/opplaring/pameldt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>pameldt</rdfs:label>
+    <dcterms:title>påmeldt</dcterms:title>
+    <skos:definition>Angir et pedagogisk tilbud som en deltaker er meldt på.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/opplaring"/>
+    <opplaring:description_en>Indicates an educational offering in which a participant is enrolled.</opplaring:description_en>
+    <opplaring:description_nn>Angir eit pedagogisk tilbod som ein deltakar er meld på.</opplaring:description_nn>
+    <opplaring:title_en>enrolled in</opplaring:title_en>
+    <opplaring:title_nn>påmeld</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b78">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/opplaring/Oppvekstvirksomhet"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/opplaring/tilbysAv"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b31">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/kontaktpunkt"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b30">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/opplaring/gjelder"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b72">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/erRolleFor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Any"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/navn"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/opplaring/dokumenteresGjennom">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>dokumenteresGjennom</rdfs:label>
+    <dcterms:title>dokumenteres gjennom</dcterms:title>
+    <skos:definition>Angir dokumentasjon som viser et resultat.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/opplaring"/>
+    <opplaring:description_en>Indicates documentation that shows a result.</opplaring:description_en>
+    <opplaring:description_nn>Angir dokumentasjon som viser eit resultat.</opplaring:description_nn>
+    <opplaring:title_en>is documented through</opplaring:title_en>
+    <opplaring:title_nn>vert dokumentert gjennom</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b50">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/opprinneligNavn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b22">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/navn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b42">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/etternavn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b53">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/erRolleFor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b70">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Any"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/etternavn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b16">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/erRolleFor"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/opplaring/arbeidsgiver">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:label>arbeidsgiver</rdfs:label>
+    <dcterms:title>arbeidsgiver</dcterms:title>
+    <skos:definition>Organisasjonen den ansatte er ansatt i.</skos:definition>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/opplaring"/>
+    <opplaring:description_en>The organisation in which the employee is employed.</opplaring:description_en>
+    <opplaring:description_nn>Organisasjonen den tilsette er tilsett i.</opplaring:description_nn>
+    <opplaring:title_en>employer</opplaring:title_en>
+    <opplaring:title_nn>arbeidsgjevar</opplaring:title_nn>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b62">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/mellomnavn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Begrep"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/organisasjonsform"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b45">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Begrep"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/juridiskKjonn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Identifikator"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/juridiskIdentifikator"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b45">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/folkeregistrertAdresse"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b33">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/opplaring/dokumenteresGjennom"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b36">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Any"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/mellomnavn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b53">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Jurisdiksjon"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/statsborgerskap"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b25">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/erRolleFor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b21">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/identifikasjonsnummer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b22">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Sted"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/dodssted"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b77">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#anyURI"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/iri"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b43">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/fodested"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b51">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/fodselsdato"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/iri">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:label>iri</rdfs:label>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/naringskode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b63">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/biologiskKjonn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b39">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Adresse"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/bostedsadresse"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Begrep"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/naringskode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b20">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Any"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/etternavn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b30">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/mellomnavn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b75">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/iri"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b57">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:maxCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</owl:maxCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/iri"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b67">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Any"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/mellomnavn"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/opplaring/gjelder">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b79">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/opplaring/tilbysAv"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/juridiskIdentifikator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/Tidsperiode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Tidsperiode</rdfs:label>
+    <skos:exactMatch rdf:resource="http://purl.org/dc/terms/PeriodOfTime"/>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b33">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Kontaktpunkt"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/kontaktpunkt"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b24">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/opplaring/Resultat"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/opplaring/oppnar"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b59">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/dodssted"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b28">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/opplaring/pameldt"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b73">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/periode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/juridiskIdentifikator"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b41">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Sted"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/dodssted"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b44">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/fodested"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b37">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/dodsdato"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b29">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/fornavn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b15">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/opplaring/PedagogiskTilbud"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/opplaring/utforer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b49">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Any"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/fornavn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/juridiskNavn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b28">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/bostedsadresse"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b39">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Any"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/dodsdato"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b34">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/fulltNavn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b43">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Begrep"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/biologiskKjonn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b10">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/organisasjonsnummer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b12">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Any"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/organisasjonsnummer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b27">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/opplaring/PedagogiskTilbud"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/opplaring/pameldt"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b52">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Tidsperiode"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/periode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b20">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Any"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/navn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b14">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/erRolleFor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b21">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Any"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/organisasjonsnummer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://modell.samt-bu.no/kjerne/Any">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Any</rdfs:label>
+    <skos:definition>Åpent verdiområde der strukturformen ikke angir klasse eller datatype.</skos:definition>
+    <skos:exactMatch rdf:resource="https://w3id.org/linkml/Any"/>
+    <skos:inScheme rdf:resource="https://modell.samt-bu.no/kjerne"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b46">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Begrep"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/sivilstand"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b51">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Aktor"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/erRolleFor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/naringskode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b71">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/Aktor"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/erRolleFor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b19">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/organisasjonsnummer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b58">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/fulltNavn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b16">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/FysiskPerson"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/erRolleFor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b18">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/biologiskKjonn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b23">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:allValuesFrom rdf:resource="https://modell.samt-bu.no/kjerne/FysiskPerson"/>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/erRolleFor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n9f72d2f577df42c4b16114c250965f01b7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/juridiskNavn"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b14">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/opplaring/utforer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="n988d3642ad7e4c26a78008ed2306fcc6b50">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:minCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">0</owl:minCardinality>
+    <owl:onProperty rdf:resource="https://modell.samt-bu.no/kjerne/bostedsadresse"/>
+  </rdf:Description>
+</rdf:RDF>
