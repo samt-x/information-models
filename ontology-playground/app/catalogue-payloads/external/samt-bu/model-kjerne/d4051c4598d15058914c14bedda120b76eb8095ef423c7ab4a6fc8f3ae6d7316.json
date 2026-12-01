@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 1,
+  "id": "external/samt-bu/model-kjerne",
+  "ontology": {
+    "name": "kjerne",
+    "description": "",
+    "entityTypes": [
+      {
+        "id": "sted",
+        "name": "Sted",
+        "description": "",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      },
+      {
+        "id": "identifikator",
+        "name": "Identifikator",
+        "description": "Identifikator med type, utsteder og gyldighet (ADMS).",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      },
+      {
+        "id": "juridiskEnhet",
+        "name": "JuridiskEnhet",
+        "description": "En selvstendig næringsdrivende, et selskap eller en organisasjon som har juridiske rettigheter og plikter.",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": [
+          {
+            "name": "navn",
+            "type": "string",
+            "description": "Navnet den juridiske enheten er rettslig registrert under."
+          }
+        ]
+      },
+      {
+        "id": "foresatt",
+        "name": "Foresatt",
+        "description": "Rolle som en fysisk person har når den har ansvar for et barn.",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      },
+      {
+        "id": "adresse",
+        "name": "Adresse",
+        "description": "",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      },
+      {
+        "id": "fysiskPerson",
+        "name": "FysiskPerson",
+        "description": "Et enkeltmenneske som kan være levende eller død, men ikke oppdiktet.",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": [
+          {
+            "name": "dødsdato",
+            "type": "string",
+            "description": "Tidspunktet da personen døde."
+          },
+          {
+            "name": "fødselsdato",
+            "type": "string",
+            "description": "Tidspunktet da personen ble født."
+          },
+          {
+            "name": "fullt navn",
+            "type": "string",
+            "description": "Det fullstendige navnet til personen som én tekststreng."
+          },
+          {
+            "name": "opprinnelig navn",
+            "type": "string",
+            "description": "Navn før navneendring av ulike årsaker, for eksempel pikenavn."
+          },
+          {
+            "name": "mellomnavn",
+            "type": "string",
+            "description": "Ethvert navn personen er kjent under, bortsett fra det fulle navnet."
+          },
+          {
+            "name": "etternavn",
+            "type": "string",
+            "description": "Det arvelige etternavnet til en familie."
+          },
+          {
+            "name": "fornavn",
+            "type": "string",
+            "description": "Navnet eller navnene som identifiserer personen innenfor en familie med felles etternavn."
+          }
+        ]
+      },
+      {
+        "id": "kontaktpunkt",
+        "name": "Kontaktpunkt",
+        "description": "",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      },
+      {
+        "id": "virksomhet",
+        "name": "Virksomhet",
+        "description": "En samling mennesker organisert i et fellesskap eller en annen sosial, kommersiell eller politisk struktur. Gruppen har et felles formål eller en grunn til å eksistere som går ut over de enkelte medlemmene, og den kan opptre som en aktør.",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": [
+          {
+            "name": "organisasjonsnummer",
+            "type": "string",
+            "description": "En identifikator for organisasjonen, for eksempel et organisasjonsnummer."
+          },
+          {
+            "name": "navn",
+            "type": "string",
+            "description": "Organisasjonens hovednavn."
+          }
+        ]
+      },
+      {
+        "id": "begrep",
+        "name": "Begrep",
+        "description": "Begrep fra en kontrollert kodeliste.",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": [
+          {
+            "name": "iri",
+            "type": "string",
+            "description": "Begrepets IRI."
+          }
+        ]
+      },
+      {
+        "id": "jurisdiksjon",
+        "name": "Jurisdiksjon",
+        "description": "",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      },
+      {
+        "id": "rolle",
+        "name": "Rolle",
+        "description": "Funksjon som en aktør har i en bestemt sammenheng i en avgrenset periode.",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      },
+      {
+        "id": "periode",
+        "name": "Periode",
+        "description": "",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      },
+      {
+        "id": "aktør",
+        "name": "Aktør",
+        "description": "Entitet som kan utføre handlinger.",
+        "icon": "📦",
+        "color": "#0078D4",
+        "properties": []
+      }
+    ],
+    "relationships": [
+      {
+        "id": "ead535ea126d16bafb572c585d8bea142ba38d4086e8e52158ca7c9dd5157703",
+        "name": "er rolle for",
+        "from": "foresatt",
+        "to": "fysiskPerson",
+        "cardinality": "many-to-many",
+        "description": "Angir aktøren som har rollen."
+      },
+      {
+        "id": "1b9feb2fd00e6bf99ae9629b296ac1e27c9a227c288543cf6dbf9f35f2027ca9",
+        "name": "biologisk kjønn",
+        "from": "fysiskPerson",
+        "to": "begrep",
+        "cardinality": "many-to-many",
+        "description": "Organismens biologiske kjønn."
+      },
+      {
+        "id": "101e56d53ae9f9ba1fd904ce7aa4b45fcf6a2c06e67ac7dee8c02b70444061a7",
+        "name": "statsborgerskap",
+        "from": "fysiskPerson",
+        "to": "jurisdiksjon",
+        "cardinality": "many-to-many",
+        "description": "Jurisdiksjonen som har gitt personen statsborgerrettigheter, som stemmerett, rett til vern fra fellesskapet eller utstedelse av pass."
+      },
+      {
+        "id": "b0c4ab3bea49b7e42afddfbc32215aca81cf018e64dfcd3c39755f89fe50a008",
+        "name": "er foresatt for",
+        "from": "foresatt",
+        "to": "fysiskPerson",
+        "cardinality": "many-to-many",
+        "description": "Angir barnet som rollen gjelder."
+      },
+      {
+        "id": "0b834765c4560fecba46bc5c9f65dd94156f854cc9aaf1f3197ad1bebb3bba5a",
+        "name": "organisasjonsnummer",
+        "from": "juridiskEnhet",
+        "to": "identifikator",
+        "cardinality": "many-to-many",
+        "description": "Den entydige, strukturerte referansen som myndigheten som registrerte den juridiske enheten, har tildelt den."
+      },
+      {
+        "id": "b9ca70a258a42cbd925e6cdc7a885e9c5659c81d3dabe6e88d0707e44228868b",
+        "name": "bostedsadresse",
+        "from": "fysiskPerson",
+        "to": "adresse",
+        "cardinality": "many-to-many",
+        "description": "Stedet personen regner som sitt faste hjem."
+      },
+      {
+        "id": "8e05946fef1d75226ec563a81fc14c9ac264a007071eed51ff312b3a60f465ac",
+        "name": "organisasjonsform",
+        "from": "juridiskEnhet",
+        "to": "begrep",
+        "cardinality": "many-to-many",
+        "description": "Klassifiseringen av den juridiske enheten som medlem av en bestemt gruppe i forbindelse med rettslig registrering."
+      },
+      {
+        "id": "eeeca1cc1651b8b3b9492cc7dc611d1d2f51d8b28e2464fd0f38e20597a83b5d",
+        "name": "identifikasjonsnummer",
+        "from": "fysiskPerson",
+        "to": "identifikator",
+        "cardinality": "many-to-many",
+        "description": "Den entydige, strukturerte referansen til personen."
+      },
+      {
+        "id": "f78097a85ae63eff5054210f4c07c85d3248e3094c32198fe3a9ea0e01320f89",
+        "name": "sivilstand",
+        "from": "fysiskPerson",
+        "to": "begrep",
+        "cardinality": "many-to-many",
+        "description": "Personens stilling i forhold til ekteskap eller partnerskap."
+      },
+      {
+        "id": "4676e0d9465eaa6c3e523ad7d1ccd01a367eebdcab7eaeb709dfd20fea254c82",
+        "name": "kontaktpunkt",
+        "from": "fysiskPerson",
+        "to": "kontaktpunkt",
+        "cardinality": "many-to-many",
+        "description": "Den viktigste kontaktinformasjonen for ressursen."
+      },
+      {
+        "id": "89c91c319337aff5d18dcad4e9626f323861a84b28ec487e6c736634a64bb16e",
+        "name": "er rolle for",
+        "from": "rolle",
+        "to": "aktør",
+        "cardinality": "many-to-many",
+        "description": "Angir aktøren som har rollen."
+      },
+      {
+        "id": "8b86e67c17dc3e5d4abb3a5e2da251af3475dbb9654937baaa041ca99b94e04d",
+        "name": "periode",
+        "from": "rolle",
+        "to": "periode",
+        "cardinality": "many-to-many",
+        "description": "Perioden rollen gjelder for."
+      },
+      {
+        "id": "c36d295d18e496a67665a93bf0fe619410525ce3b7aca0a0b44ad8edca60ace4",
+        "name": "dødssted",
+        "from": "fysiskPerson",
+        "to": "sted",
+        "cardinality": "many-to-many",
+        "description": "Stedet der personen døde."
+      },
+      {
+        "id": "47a2c224360857568e3337d4353959deae6999d84c986efd247b60902a7342c7",
+        "name": "folkeregistrert adresse",
+        "from": "fysiskPerson",
+        "to": "jurisdiksjon",
+        "cardinality": "many-to-many",
+        "description": "Jurisdiksjonen der personen har sin bolig."
+      },
+      {
+        "id": "234a3f2039682fe2839fe1227e05f953b1c3b7927438c3140e645f767c797b2a",
+        "name": "fødested",
+        "from": "fysiskPerson",
+        "to": "sted",
+        "cardinality": "many-to-many",
+        "description": "Stedet der personen ble født."
+      },
+      {
+        "id": "23520acfeac7c6abcceac6e5d2a9ee2f80a3dff906d8c66765efec2679015645",
+        "name": "juridisk kjønn",
+        "from": "fysiskPerson",
+        "to": "begrep",
+        "cardinality": "many-to-many",
+        "description": "Personens identiteter, uttrykk og samfunnsroller."
+      },
+      {
+        "id": "04b10967462ebb9bfbf16048d1de1a34fe2fbf51e40a178f7278944923cbe12b",
+        "name": "næringskode",
+        "from": "juridiskEnhet",
+        "to": "begrep",
+        "cardinality": "many-to-many",
+        "description": "Arbeidsområdet den juridiske enheten driver innenfor."
+      },
+      {
+        "id": "foresatt-subClassOf-rolle",
+        "name": "subClassOf",
+        "from": "foresatt",
+        "to": "rolle",
+        "cardinality": "many-to-one",
+        "kind": "subclass"
+      },
+      {
+        "id": "fysiskPerson-subClassOf-aktør",
+        "name": "subClassOf",
+        "from": "fysiskPerson",
+        "to": "aktør",
+        "cardinality": "many-to-one",
+        "kind": "subclass"
+      },
+      {
+        "id": "virksomhet-subClassOf-aktør",
+        "name": "subClassOf",
+        "from": "virksomhet",
+        "to": "aktør",
+        "cardinality": "many-to-one",
+        "kind": "subclass"
+      }
+    ],
+    "rdfMetadata": {
+      "ontologyIri": "urn:samt-bu:playground:model",
+      "imports": [],
+      "preservedSourceFeatures": []
+    }
+  },
+  "bindings": []
+}
