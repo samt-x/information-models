@@ -2390,15 +2390,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#todos" class="md-nav__link">
-    <span class="md-ellipsis">
-      TODOs
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#identifier-and-mapping-information" class="md-nav__link">
     <span class="md-ellipsis">
       Identifier and Mapping Information
@@ -4060,15 +4051,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#todos" class="md-nav__link">
-    <span class="md-ellipsis">
-      TODOs
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#identifier-and-mapping-information" class="md-nav__link">
     <span class="md-ellipsis">
       Identifier and Mapping Information
@@ -4152,7 +4134,7 @@
 
 <h1 id="class-resultat-resultat">Class: resultat (Resultat)</h1>
 <p><em>Det en deltaker oppnår gjennom et pedagogisk tilbud.</em></p>
-<p>URI: <a href="https://example.com/opplaering/class/Resultat">opplaering:class/Resultat</a></p>
+<p>URI: <a href="https://samt-bu.no/models/opplaering/class/Resultat">opplaering:class/Resultat</a></p>
 <pre class="mermaid"><code> classDiagram
     class Resultat
     click Resultat href "../../classes/Resultat/"
@@ -4193,15 +4175,15 @@
 </thead>
 <tbody>
 <tr>
-<td><a href="../../slots/dokumenteresGjennom/">dokumenteresGjennom</a></td>
-<td>* <br/> <a href="../Dokumentasjon/">Dokumentasjon</a></td>
-<td>Angir dokumentasjon som viser et resultat</td>
-<td>direct</td>
-</tr>
-<tr>
 <td><a href="../../slots/gjelder/">gjelder</a></td>
 <td>* <br/> <a href="../PedagogiskTilbud/">PedagogiskTilbud</a></td>
 <td>Angir hvem eller hva noe handler om</td>
+<td>direct</td>
+</tr>
+<tr>
+<td><a href="../../slots/dokumenteresGjennom/">dokumenteresGjennom</a></td>
+<td>* <br/> <a href="../Dokumentasjon/">Dokumentasjon</a></td>
+<td>Angir dokumentasjon som viser et resultat</td>
 <td>direct</td>
 </tr>
 </tbody>
@@ -4227,17 +4209,16 @@
 </table>
 <h2 id="comments">Comments</h2>
 <ul>
-<li>Paraplyklasse. Underdomenene legger til subklasser, for eksempel karakter (vurdering), oppnådd kompetanse eller rettighet som studiekompetanse. Hver subklasse kobles til én av ELMs Claim-klasser.</li>
-<li>Paraplyklasse. Underdomena legg til subklassar, til dømes karakter (vurdering), oppnådd kompetanse eller rett som studiekompetanse. Kvar subklasse vert kopla til éin av Claim-klassane i ELM.</li>
-</ul>
-<h2 id="todos">TODOs</h2>
-<ul>
-<li>Åpen beslutning fra gul lapp i skissen: «Resultat har et grunnlag». Alternativ B (egen klasse for vurdering som grunnlag) holdes åpent; jf. elm:used.</li>
+<li>ELMs subklasser av elm:Claim (LearningAchievement, LearningAssessment, LearningEntitlement, LearningActivity) er gjensidig utelukkende. En subklasse av Resultat kan derfor bare kobles til én av dem.
+Revurderes før produksjon: Resultat kan muligens være subklasse av elm:Claim i stedet for closeMatch, men det krever at modulen importerer ELM.
+Åpen beslutning fra gul lapp i skissen: «Resultat har et grunnlag». Alternativ B (egen klasse for vurdering som grunnlag) holdes åpent; jf. elm:used.
+Paraplyklasse. Underdomenene legger til subklasser, for eksempel karakter (vurdering), oppnådd kompetanse eller rettighet som studiekompetanse. Hver subklasse kobles til én av ELMs Claim-klasser.
+Paraplyklasse. Underdomena legg til subklassar, til dømes karakter (vurdering), oppnådd kompetanse eller rett som studiekompetanse. Kvar subklasse vert kopla til éin av Claim-klassane i ELM.</li>
 </ul>
 <h2 id="identifier-and-mapping-information">Identifier and Mapping Information</h2>
 <h3 id="schema-source">Schema Source</h3>
 <ul>
-<li>from schema: https://example.com/opplaering</li>
+<li>from schema: https://samt-bu.no/models/opplaering</li>
 </ul>
 <h2 id="mappings">Mappings</h2>
 <table>
@@ -4277,23 +4258,25 @@
 <span class="w">    </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
 <span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">What a participant achieves through an educational offering.</span>
 <span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">resultat</span>
-<span class="nt">todos</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">gul</span><span class="nv"> </span><span class="s">lapp</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">skissen:</span><span class="nv"> </span><span class="s">«Resultat</span><span class="nv"> </span><span class="s">har</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">grunnlag».</span><span class="nv"> </span><span class="s">Alternativ</span>
-<span class="w">  </span><span class="s">B</span><span class="nv"> </span><span class="s">(egen</span><span class="nv"> </span><span class="s">klasse</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">vurdering</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">grunnlag)</span><span class="nv"> </span><span class="s">holdes</span><span class="nv"> </span><span class="s">åpent;</span><span class="nv"> </span><span class="s">jf.</span><span class="nv"> </span><span class="s">elm:used.'</span>
-<span class="nt">notes</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ELMs subklasser av elm:Claim (LearningAchievement, LearningAssessment, LearningEntitlement,</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">LearningActivity) er gjensidig utelukkende. En subklasse av Resultat kan derfor</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">bare kobles til én av dem.</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Revurderes</span><span class="nv"> </span><span class="s">før</span><span class="nv"> </span><span class="s">produksjon:</span><span class="nv"> </span><span class="s">Resultat</span><span class="nv"> </span><span class="s">kan</span><span class="nv"> </span><span class="s">muligens</span><span class="nv"> </span><span class="s">være</span><span class="nv"> </span><span class="s">subklasse</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">elm:Claim</span><span class="nv"> </span><span class="s">i</span>
-<span class="w">  </span><span class="s">stedet</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">closeMatch,</span><span class="nv"> </span><span class="s">men</span><span class="nv"> </span><span class="s">det</span><span class="nv"> </span><span class="s">krever</span><span class="nv"> </span><span class="s">at</span><span class="nv"> </span><span class="s">modulen</span><span class="nv"> </span><span class="s">importerer</span><span class="nv"> </span><span class="s">ELM.'</span>
 <span class="nt">comments</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Paraplyklasse. Underdomenene legger til subklasser, for eksempel karakter (vurdering),</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">oppnådd kompetanse eller rettighet som studiekompetanse. Hver subklasse kobles til</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">én av ELMs Claim-klasser.</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Paraplyklasse. Underdomena legg til subklassar, til dømes karakter (vurdering),</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">oppnådd kompetanse eller rett som studiekompetanse. Kvar subklasse vert kopla til</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">éin av Claim-klassane i ELM.</span>
-<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/opplaering</span>
+<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'ELMs</span><span class="nv"> </span><span class="s">subklasser</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">elm:Claim</span><span class="nv"> </span><span class="s">(LearningAchievement,</span><span class="nv"> </span><span class="s">LearningAssessment,</span><span class="nv"> </span><span class="s">LearningEntitlement,</span>
+<span class="w">  </span><span class="s">LearningActivity)</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">gjensidig</span><span class="nv"> </span><span class="s">utelukkende.</span><span class="nv"> </span><span class="s">En</span><span class="nv"> </span><span class="s">subklasse</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">Resultat</span><span class="nv"> </span><span class="s">kan</span><span class="nv"> </span><span class="s">derfor</span>
+<span class="w">  </span><span class="s">bare</span><span class="nv"> </span><span class="s">kobles</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">én</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">dem.</span>
+
+<span class="w">  </span><span class="s">Revurderes</span><span class="nv"> </span><span class="s">før</span><span class="nv"> </span><span class="s">produksjon:</span><span class="nv"> </span><span class="s">Resultat</span><span class="nv"> </span><span class="s">kan</span><span class="nv"> </span><span class="s">muligens</span><span class="nv"> </span><span class="s">være</span><span class="nv"> </span><span class="s">subklasse</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">elm:Claim</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">stedet</span>
+<span class="w">  </span><span class="s">for</span><span class="nv"> </span><span class="s">closeMatch,</span><span class="nv"> </span><span class="s">men</span><span class="nv"> </span><span class="s">det</span><span class="nv"> </span><span class="s">krever</span><span class="nv"> </span><span class="s">at</span><span class="nv"> </span><span class="s">modulen</span><span class="nv"> </span><span class="s">importerer</span><span class="nv"> </span><span class="s">ELM.</span>
+
+<span class="w">  </span><span class="s">Åpen</span><span class="nv"> </span><span class="s">beslutning</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">gul</span><span class="nv"> </span><span class="s">lapp</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">skissen:</span><span class="nv"> </span><span class="s">«Resultat</span><span class="nv"> </span><span class="s">har</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">grunnlag».</span><span class="nv"> </span><span class="s">Alternativ</span><span class="nv"> </span><span class="s">B</span>
+<span class="w">  </span><span class="s">(egen</span><span class="nv"> </span><span class="s">klasse</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">vurdering</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">grunnlag)</span><span class="nv"> </span><span class="s">holdes</span><span class="nv"> </span><span class="s">åpent;</span><span class="nv"> </span><span class="s">jf.</span><span class="nv"> </span><span class="s">elm:used.</span>
+
+<span class="w">  </span><span class="s">Paraplyklasse.</span><span class="nv"> </span><span class="s">Underdomenene</span><span class="nv"> </span><span class="s">legger</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">subklasser,</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">eksempel</span><span class="nv"> </span><span class="s">karakter</span><span class="nv"> </span><span class="s">(vurdering),</span>
+<span class="w">  </span><span class="s">oppnådd</span><span class="nv"> </span><span class="s">kompetanse</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">rettighet</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">studiekompetanse.</span><span class="nv"> </span><span class="s">Hver</span><span class="nv"> </span><span class="s">subklasse</span><span class="nv"> </span><span class="s">kobles</span><span class="nv"> </span><span class="s">til</span>
+<span class="w">  </span><span class="s">én</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">ELMs</span><span class="nv"> </span><span class="s">Claim-klasser.</span>
+
+<span class="w">  </span><span class="s">Paraplyklasse.</span><span class="nv"> </span><span class="s">Underdomena</span><span class="nv"> </span><span class="s">legg</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">subklassar,</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">dømes</span><span class="nv"> </span><span class="s">karakter</span><span class="nv"> </span><span class="s">(vurdering),</span>
+<span class="w">  </span><span class="s">oppnådd</span><span class="nv"> </span><span class="s">kompetanse</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">rett</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">studiekompetanse.</span><span class="nv"> </span><span class="s">Kvar</span><span class="nv"> </span><span class="s">subklasse</span><span class="nv"> </span><span class="s">vert</span><span class="nv"> </span><span class="s">kopla</span><span class="nv"> </span><span class="s">til</span>
+<span class="w">  </span><span class="s">éin</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">Claim-klassane</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">ELM.'</span>
+<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/opplaering</span>
 <span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://europa.eu/europass/elm-browser/documentation/3-2-0/rdf/ontology/documentation/index-en.html</span>
 <span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">resultat</span><span class="p">:</span>
@@ -4307,12 +4290,38 @@
 <span class="nt">close_mappings</span><span class="p">:</span>
 <span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">elm:Claim</span>
 <span class="nt">slots</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">dokumenteresGjennom</span>
 <span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">gjelder</span>
 <span class="nt">slot_usage</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">gjelder</span><span class="p">:</span>
 <span class="w">    </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">gjelder</span>
 <span class="w">    </span><span class="nt">range</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">PedagogiskTilbud</span>
+<span class="nt">attributes</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">dokumenteresGjennom</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">dokumenteresGjennom</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Angir dokumentasjon som viser et resultat.</span>
+<span class="w">    </span><span class="nt">alt_descriptions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">nn</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Angir dokumentasjon som viser eit resultat.</span>
+<span class="w">      </span><span class="nt">en</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Indicates documentation that shows a result.</span>
+<span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">dokumenteres gjennom</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/opplaering</span>
+<span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">vert dokumentert gjennom</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vert dokumentert gjennom</span>
+<span class="w">        </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">        </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">      </span><span class="nt">is documented through</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">is documented through</span>
+<span class="w">        </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">        </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="w">    </span><span class="nt">rank</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">1000</span>
+<span class="w">    </span><span class="nt">domain_of</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Resultat</span>
+<span class="w">    </span><span class="nt">range</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Dokumentasjon</span>
+<span class="w">    </span><span class="nt">multivalued</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
 </code></pre></div>
 </details>
 
@@ -4328,23 +4337,25 @@
 <span class="w">    </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
 <span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">What a participant achieves through an educational offering.</span>
 <span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">resultat</span>
-<span class="nt">todos</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">gul</span><span class="nv"> </span><span class="s">lapp</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">skissen:</span><span class="nv"> </span><span class="s">«Resultat</span><span class="nv"> </span><span class="s">har</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">grunnlag».</span><span class="nv"> </span><span class="s">Alternativ</span>
-<span class="w">  </span><span class="s">B</span><span class="nv"> </span><span class="s">(egen</span><span class="nv"> </span><span class="s">klasse</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">vurdering</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">grunnlag)</span><span class="nv"> </span><span class="s">holdes</span><span class="nv"> </span><span class="s">åpent;</span><span class="nv"> </span><span class="s">jf.</span><span class="nv"> </span><span class="s">elm:used.'</span>
-<span class="nt">notes</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ELMs subklasser av elm:Claim (LearningAchievement, LearningAssessment, LearningEntitlement,</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">LearningActivity) er gjensidig utelukkende. En subklasse av Resultat kan derfor</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">bare kobles til én av dem.</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Revurderes</span><span class="nv"> </span><span class="s">før</span><span class="nv"> </span><span class="s">produksjon:</span><span class="nv"> </span><span class="s">Resultat</span><span class="nv"> </span><span class="s">kan</span><span class="nv"> </span><span class="s">muligens</span><span class="nv"> </span><span class="s">være</span><span class="nv"> </span><span class="s">subklasse</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">elm:Claim</span><span class="nv"> </span><span class="s">i</span>
-<span class="w">  </span><span class="s">stedet</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">closeMatch,</span><span class="nv"> </span><span class="s">men</span><span class="nv"> </span><span class="s">det</span><span class="nv"> </span><span class="s">krever</span><span class="nv"> </span><span class="s">at</span><span class="nv"> </span><span class="s">modulen</span><span class="nv"> </span><span class="s">importerer</span><span class="nv"> </span><span class="s">ELM.'</span>
 <span class="nt">comments</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Paraplyklasse. Underdomenene legger til subklasser, for eksempel karakter (vurdering),</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">oppnådd kompetanse eller rettighet som studiekompetanse. Hver subklasse kobles til</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">én av ELMs Claim-klasser.</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Paraplyklasse. Underdomena legg til subklassar, til dømes karakter (vurdering),</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">oppnådd kompetanse eller rett som studiekompetanse. Kvar subklasse vert kopla til</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">éin av Claim-klassane i ELM.</span>
-<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/opplaering</span>
+<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'ELMs</span><span class="nv"> </span><span class="s">subklasser</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">elm:Claim</span><span class="nv"> </span><span class="s">(LearningAchievement,</span><span class="nv"> </span><span class="s">LearningAssessment,</span><span class="nv"> </span><span class="s">LearningEntitlement,</span>
+<span class="w">  </span><span class="s">LearningActivity)</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">gjensidig</span><span class="nv"> </span><span class="s">utelukkende.</span><span class="nv"> </span><span class="s">En</span><span class="nv"> </span><span class="s">subklasse</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">Resultat</span><span class="nv"> </span><span class="s">kan</span><span class="nv"> </span><span class="s">derfor</span>
+<span class="w">  </span><span class="s">bare</span><span class="nv"> </span><span class="s">kobles</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">én</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">dem.</span>
+
+<span class="w">  </span><span class="s">Revurderes</span><span class="nv"> </span><span class="s">før</span><span class="nv"> </span><span class="s">produksjon:</span><span class="nv"> </span><span class="s">Resultat</span><span class="nv"> </span><span class="s">kan</span><span class="nv"> </span><span class="s">muligens</span><span class="nv"> </span><span class="s">være</span><span class="nv"> </span><span class="s">subklasse</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">elm:Claim</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">stedet</span>
+<span class="w">  </span><span class="s">for</span><span class="nv"> </span><span class="s">closeMatch,</span><span class="nv"> </span><span class="s">men</span><span class="nv"> </span><span class="s">det</span><span class="nv"> </span><span class="s">krever</span><span class="nv"> </span><span class="s">at</span><span class="nv"> </span><span class="s">modulen</span><span class="nv"> </span><span class="s">importerer</span><span class="nv"> </span><span class="s">ELM.</span>
+
+<span class="w">  </span><span class="s">Åpen</span><span class="nv"> </span><span class="s">beslutning</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">gul</span><span class="nv"> </span><span class="s">lapp</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">skissen:</span><span class="nv"> </span><span class="s">«Resultat</span><span class="nv"> </span><span class="s">har</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">grunnlag».</span><span class="nv"> </span><span class="s">Alternativ</span><span class="nv"> </span><span class="s">B</span>
+<span class="w">  </span><span class="s">(egen</span><span class="nv"> </span><span class="s">klasse</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">vurdering</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">grunnlag)</span><span class="nv"> </span><span class="s">holdes</span><span class="nv"> </span><span class="s">åpent;</span><span class="nv"> </span><span class="s">jf.</span><span class="nv"> </span><span class="s">elm:used.</span>
+
+<span class="w">  </span><span class="s">Paraplyklasse.</span><span class="nv"> </span><span class="s">Underdomenene</span><span class="nv"> </span><span class="s">legger</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">subklasser,</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">eksempel</span><span class="nv"> </span><span class="s">karakter</span><span class="nv"> </span><span class="s">(vurdering),</span>
+<span class="w">  </span><span class="s">oppnådd</span><span class="nv"> </span><span class="s">kompetanse</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">rettighet</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">studiekompetanse.</span><span class="nv"> </span><span class="s">Hver</span><span class="nv"> </span><span class="s">subklasse</span><span class="nv"> </span><span class="s">kobles</span><span class="nv"> </span><span class="s">til</span>
+<span class="w">  </span><span class="s">én</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">ELMs</span><span class="nv"> </span><span class="s">Claim-klasser.</span>
+
+<span class="w">  </span><span class="s">Paraplyklasse.</span><span class="nv"> </span><span class="s">Underdomena</span><span class="nv"> </span><span class="s">legg</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">subklassar,</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">dømes</span><span class="nv"> </span><span class="s">karakter</span><span class="nv"> </span><span class="s">(vurdering),</span>
+<span class="w">  </span><span class="s">oppnådd</span><span class="nv"> </span><span class="s">kompetanse</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">rett</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">studiekompetanse.</span><span class="nv"> </span><span class="s">Kvar</span><span class="nv"> </span><span class="s">subklasse</span><span class="nv"> </span><span class="s">vert</span><span class="nv"> </span><span class="s">kopla</span><span class="nv"> </span><span class="s">til</span>
+<span class="w">  </span><span class="s">éin</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">Claim-klassane</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">ELM.'</span>
+<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/opplaering</span>
 <span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://europa.eu/europass/elm-browser/documentation/3-2-0/rdf/ontology/documentation/index-en.html</span>
 <span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">resultat</span><span class="p">:</span>
@@ -4373,7 +4384,7 @@
 <span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
 <span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Indicates documentation that shows a result.</span>
 <span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">dokumenteres gjennom</span>
-<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/opplaering</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/opplaering</span>
 <span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">      </span><span class="nt">vert dokumentert gjennom</span><span class="p">:</span>
 <span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vert dokumentert gjennom</span>
@@ -4401,13 +4412,13 @@
 <span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
 <span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Indicates whom or what something is about.</span>
 <span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">gjelder</span>
-<span class="w">    </span><span class="nt">todos</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Bør</span><span class="nv"> </span><span class="s">relasjonen</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">opplaering:dokumentasjon</span><span class="nv"> </span><span class="s">peke</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">kjerne:person</span>
-<span class="w">      </span><span class="s">i</span><span class="nv"> </span><span class="s">stedet</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">deltaker?'</span>
-<span class="w">    </span><span class="nt">notes</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
 <span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'FORSLAG:</span><span class="nv"> </span><span class="s">Én</span><span class="nv"> </span><span class="s">generell</span><span class="nv"> </span><span class="s">egenskap</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">begge</span><span class="nv"> </span><span class="s">forekomstene</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">skissen;</span><span class="nv"> </span><span class="s">hvilke</span><span class="nv"> </span><span class="s">klasser</span>
-<span class="w">      </span><span class="s">den</span><span class="nv"> </span><span class="s">kobler,</span><span class="nv"> </span><span class="s">står</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">formene.'</span>
-<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/opplaering</span>
+<span class="w">      </span><span class="s">den</span><span class="nv"> </span><span class="s">kobler,</span><span class="nv"> </span><span class="s">står</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">formene.</span>
+
+<span class="w">      </span><span class="s">Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Bør</span><span class="nv"> </span><span class="s">relasjonen</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">opplaering:dokumentasjon</span><span class="nv"> </span><span class="s">peke</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">kjerne:person</span>
+<span class="w">      </span><span class="s">i</span><span class="nv"> </span><span class="s">stedet</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">deltaker?'</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/opplaering</span>
 <span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">      </span><span class="nt">gjeld</span><span class="p">:</span>
 <span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">gjeld</span>

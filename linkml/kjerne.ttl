@@ -2,7 +2,7 @@
 @prefix cv: <http://data.europa.eu/m8g/> .
 @prefix dcterms: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
-@prefix kjerne: <https://example.com/kjerne/> .
+@prefix kjerne: <https://samt-bu.no/models/kjerne/> .
 @prefix legal: <http://www.w3.org/ns/legal#> .
 @prefix locn: <http://www.w3.org/ns/locn#> .
 @prefix ns1: <http://schema.org/> .
@@ -14,7 +14,7 @@
 @prefix skos: <http://www.w3.org/2004/02/skos/core#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 
-<https://example.com/kjerne.owl.ttl> a owl:Ontology ;
+<https://samt-bu.no/models/kjerne.owl.ttl> a owl:Ontology ;
     rdfs:label "kjerne" ;
     dcterms:license "http://publications.europa.eu/resource/authority/licence/CC_BY_4_0" ;
     dcterms:publisher "https://organization-catalogue.fellesdatakatalog.digdir.no/organizations/991825827" ;
@@ -22,73 +22,73 @@
     pav:lastUpdatedOn "2026-12-01T00:00:00+00:00" ;
     pav:version "0.7.1" ;
     ns1:inLanguage "nb" ;
-    skos:definition "Felles klasser og egenskaper for aktører i offentlig sektor. Erstatter Felles informasjonsmodell for Person og Enhet." ;
-    skos:editorialNote "Digdir er midlertidig eier (dcterms:publisher). Mulige fremtidige eiere er Skatteetaten (Folkeregisteret) for personbegrepene og Brønnøysundregistrene (Enhetsregisteret) for virksomhetsbegrepene, dersom modulen deles. Eierskap kan flyttes uten at IRI-er endres.",
-        "FORSLAG: CC BY 4.0 eller CC0 som lisens.",
-        "FORSLAG: Core Business (legal:), FOAF og W3C ORG importeres ikke formelt i v0.1 fordi ontologi-IRI-ene deres ikke er verifisert. Gjenbrukte termer er verifisert mot Core Person 2.1.2 og Core Business 2.3.0.",
-        "Norske etiketter på gjenbrukte klasser er tro oversettelser. Ingen norske oversettelser av SEMIC Core Vocabularies ble funnet hos Digdir (søk 2026-11-24). Bytt til offisielle oversettelser hvis de kommer." .
+    skos:definition "Felles klasser og egenskaper for aktører i offentlig sektor." ;
+    skos:editorialNote """Digdir er midlertidig eier (dcterms:publisher). Mulige fremtidige eiere er Skatteetaten (Folkeregisteret) for personbegrepene og Brønnøysundregistrene (Enhetsregisteret) for virksomhetsbegrepene, dersom modulen deles. Eierskap kan flyttes uten at IRI-er endres.
+FORSLAG: CC BY 4.0 eller CC0 som lisens.
+FORSLAG: Core Business (legal:), FOAF og W3C ORG importeres ikke formelt i denne versjonen fordi ontologi-IRI-ene deres ikke er verifisert. Gjenbrukte termer er verifisert mot Core Person 2.1.2 og Core Business 2.3.0.
+Norske etiketter på gjenbrukte klasser er tro oversettelser. Ingen norske oversettelser av SEMIC Core Vocabularies ble funnet hos Digdir (søk 2026-11-24). Bytt til offisielle oversettelser hvis de kommer.""" .
 
 kjerne:Foresatt a owl:Class ;
     rdfs:label "Foresatt" ;
     dcterms:title "foresatt" ;
     rdfs:subClassOf [ a owl:Restriction ;
             owl:allValuesFrom kjerne:FysiskPerson ;
-            owl:onProperty kjerne:erRolleFor ],
+            owl:onProperty kjerne:erForesattFor ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty kjerne:erForesattFor ],
         [ a owl:Restriction ;
             owl:allValuesFrom kjerne:FysiskPerson ;
-            owl:onProperty kjerne:erForesattFor ],
+            owl:onProperty kjerne:erRolleFor ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty kjerne:erRolleFor ],
         kjerne:Rolle ;
     skos:definition "Rolle som en fysisk person har når den har ansvar for et barn." ;
-    skos:editorialNote "Beslutning 34. Perioden arves fra formen for rolle.",
-        "FORSLAG: Definisjonen er Claudes forslag.",
-        "KILDE: utsnitt_av_modell.png (stiplet relasjon «er foresatt for» mellom fysiske personer). Beslutning 34: modelleres som rolle i kjernen fordi rollen har egne opplysninger, som perioden." ;
-    skos:inScheme <https://example.com/kjerne> ;
-    skos:note "Personen som er foresatt, angis med «er rolle for», og barnet med «er foresatt for». Perioden personen var foresatt for barnet, angis med dcterms:temporal.",
-        "Personen som er føresett, vert gitt med «er rolle for», og barnet med «er føresett for». Perioden personen var føresett for barnet, vert gitt med dcterms:temporal." .
+    skos:inScheme <https://samt-bu.no/models/kjerne> ;
+    skos:note """Beslutning 34: modelleres som rolle i kjernen fordi rollen har egne opplysninger, som perioden. Perioden arves fra formen for rolle.
+Åpen beslutning: Hva skal rollen hete? «Foresatt» er brukt foreløpig.
+Åpen beslutning: Hvordan skal verge, biologisk forelder, forelder med foreldreansvar og lignende modelleres sammen med denne rollen? Alternativer: egne subklasser av Foresatt, en rolletype fra en kodeliste, eller egne roller ved siden av Foresatt. Henger sammen med den røde boksen Omsorgsrolle i skissen og den gule lappen «Hva med verge?».
+Personen som er foresatt, angis med «er rolle for», og barnet med «er foresatt for». Perioden personen var foresatt for barnet, angis med dcterms:temporal.
+Åpen beslutning: hvordan håndterer vi verge og andre omsorgsroller personer eller virksomheter kan ha for barn eller personer?
+Åpent spørsmål: kan organisasjon også være foresatt for et barn?""" .
 
 kjerne:JuridiskEnhet a owl:Class ;
     rdfs:label "JuridiskEnhet" ;
     dcterms:source <https://semiceu.github.io/Core-Business-Vocabulary/releases/2.3.0/> ;
     dcterms:title "juridisk enhet" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom kjerne:Identifikator ;
-            owl:onProperty kjerne:registrertOrganisasjonsnummer ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:organisasjonsform ],
-        [ a owl:Restriction ;
             owl:allValuesFrom kjerne:Begrep ;
-            owl:onProperty kjerne:organisasjonsform ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:registrertOrganisasjonsnummer ],
+            owl:onProperty kjerne:næringskode ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty kjerne:registrertNavn ],
         [ a owl:Restriction ;
+            owl:allValuesFrom kjerne:Begrep ;
+            owl:onProperty kjerne:organisasjonsform ],
+        [ a owl:Restriction ;
             owl:minCardinality 0 ;
-            owl:onProperty kjerne:registrertNavn ],
+            owl:onProperty kjerne:organisasjonsform ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty kjerne:næringskode ],
         [ a owl:Restriction ;
-            owl:allValuesFrom kjerne:Begrep ;
-            owl:onProperty kjerne:næringskode ] ;
+            owl:allValuesFrom kjerne:Identifikator ;
+            owl:onProperty kjerne:registrertOrganisasjonsnummer ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:registrertNavn ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:registrertOrganisasjonsnummer ] ;
     skos:definition "En selvstendig næringsdrivende, et selskap eller en organisasjon som har juridiske rettigheter og plikter." ;
-    skos:editorialNote "Avvik: definisjonen omfatter selvstendig næringsdrivende, men et enkeltpersonforetak er ikke eget rettssubjekt i norsk rett. Klassen er derfor litt bredere enn «juridisk person», og etiketten er «juridisk enhet». En egen subklasse kjerne:JuridiskPerson kan legges til hvis det blir behov for å skille ut enkeltpersonforetak.",
-        "Gjenbruksvalget skal revurderes før første produksjonsbruk.",
-        "KILDE: Domene_utdanning_-_Egenskaper_per_klasse.xlsx (Legal Entity → legal:LegalEntity; IRI rettet fra legal:legalEntity, beslutning 19). EKSTERNT: Core Business 2.3.0. Rolle avklart i beslutning 32.",
-        "KILDE: Domene_utdanning_-_Egenskaper_per_klasse.xlsx (arket Organisasjon). Står fortsatt på juridisk enhet; plasseringen er et åpent spørsmål (beslutning 32). EKSTERNT: egenskapene er verifisert mot Core Business 2.3.0; legal:companyActivity er rettet fra legal:companyActivty (beslutning 19)." ;
     skos:exactMatch legal:LegalEntity ;
-    skos:inScheme <https://example.com/kjerne> ;
-    skos:note "Brukes om juridiske enheter som eier eller driver virksomheter, for eksempel kommune, fylkeskommune, aksjeselskap eller stiftelse. Samme enhet kan også være en virksomhet (org:Organization).",
-        "Vert brukt om juridiske einingar som eig eller driv verksemder, til dømes kommune, fylkeskommune, aksjeselskap eller stifting. Same eining kan òg vere ei verksemd (org:Organization)." .
+    skos:inScheme <https://samt-bu.no/models/kjerne> ;
+    skos:note """Avvik: definisjonen omfatter selvstendig næringsdrivende, men et enkeltpersonforetak er ikke eget rettssubjekt i norsk rett. Klassen er derfor litt bredere enn «juridisk person», og etiketten er «juridisk enhet». En egen subklasse kjerne:JuridiskPerson kan legges til hvis det blir behov for å skille ut enkeltpersonforetak. Gjenbruksvalget skal revurderes før første produksjonsbruk.
+KILDE: Domene_utdanning_-_Egenskaper_per_klasse.xlsx (Legal Entity → legal:LegalEntity; IRI rettet fra legal:legalEntity, beslutning 19). EKSTERNT: Core Business 2.3.0. Rolle avklart i beslutning 32.
+egenskapene er verifisert mot Core Business 2.3.0; legal:companyActivity er rettet fra legal:companyActivty (beslutning 19).
+Brukes om juridiske enheter som eier eller driver virksomheter, for eksempel kommune, fylkeskommune, aksjeselskap eller stiftelse. Samme enhet kan også være en virksomhet (org:Organization).
+Vert brukt om juridiske einingar som eig eller driv verksemder, til dømes kommune, fylkeskommune, aksjeselskap eller stifting. Same eining kan òg vere ei verksemd (org:Organization).""" .
 
 kjerne:Virksomhet a owl:Class ;
     rdfs:label "Virksomhet" ;
@@ -96,193 +96,327 @@ kjerne:Virksomhet a owl:Class ;
     dcterms:subject "https://data.norge.no/concepts/db4682a1-6b4f-374e-9834-bd13b3295294" ;
     dcterms:title "organisasjon" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:organisasjonsnummer ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:navn ],
-        [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty kjerne:navn ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:string ;
             owl:onProperty kjerne:organisasjonsnummer ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:organisasjonsnummer ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:navn ],
         kjerne:Aktør ;
     skos:altLabel "virksomhet" ;
     skos:definition "En samling mennesker organisert i et fellesskap eller en annen sosial, kommersiell eller politisk struktur. Gruppen har et felles formål eller en grunn til å eksistere som går ut over de enkelte medlemmene, og den kan opptre som en aktør." ;
-    skos:editorialNote "Avvik: org:Organization er «en samling mennesker», mens Brregs «aktør» trolig også omfatter enkeltpersonforetak.",
-        "Beslutning 39: rdfs:subClassOf foaf:Agent gjentar det kildevokabularene allerede sier, slik at kjernen er nok til å validere at en virksomhet er en aktør. Endrer ikke klassens betydning.",
-        "FORSLAG (beslutning 32): Organisasjonsnummer og navn gjelder også underenheter og står derfor her i tillegg til på juridisk enhet. Hvor organisasjonsform og næringskode skal stå, er et åpent spørsmål.",
-        "Gjenbruksvalget skal revurderes før første produksjonsbruk.",
-        "KILDE: utsnitt_av_modell.png (Virksomhet) og Domene_utdanning_-_Egenskaper_per_klasse.xlsx (arket Organisasjon, definisjonen av Organization). Brønnøysundregistrenes definisjon av virksomhet er oppgitt av brukeren 2026-11-24. EKSTERNT: W3C ORG; definisjonen er oversatt derfra. Beslutning 32.",
-        "Valgt fremfor legal:LegalEntity fordi Brreg-definisjonen ikke krever juridisk person, og Oppvekstvirksomhet omfatter kommunale skoler som er underenheter.",
-        "Vurder alternativ B: egen klasse kjerne:Virksomhet med Brregs definisjon, koblet med skos:closeMatch org:Organization og skos:narrowMatch legal:LegalEntity, og med dcterms:subject til begrepet i Felles begrepskatalog. Gir uendret norsk definisjon fra autoritativ kilde, men én egen klasse mer å forvalte." ;
     skos:exactMatch org:Organization ;
-    skos:inScheme <https://example.com/kjerne> ;
-    skos:note "Brukes om virksomheter i Brønnøysundregistrenes betydning: aktør som har et formål og opptrer som en enhet. Omfatter både juridiske enheter og underenheter, for eksempel en kommunal skole.",
-        "Vert brukt om verksemder i tydinga til Brønnøysundregistra: aktør som har eit føremål og opptrer som ei eining. Omfattar både juridiske einingar og undereiningar, til dømes ein kommunal skule." .
+    skos:inScheme <https://samt-bu.no/models/kjerne> ;
+    skos:note """Avvik fra Brreg sin definisjon: org:Organization er «en samling mennesker», mens Brregs «aktør» trolig også omfatter enkeltpersonforetak.
+Beslutning 39: rdfs:subClassOf foaf:Agent gjentar det kildevokabularene allerede sier, slik at kjernen er nok til å validere at en virksomhet er en aktør. Endrer ikke klassens betydning. Gjenbruksvalget skal revurderes før første produksjonsbruk.
+W3C ORG; definisjonen er oversatt derfra. Beslutning 32.
+Valgt fremfor legal:LegalEntity fordi Brreg-definisjonen ikke krever juridisk person, og Oppvekstvirksomhet omfatter kommunale skoler som er underenheter.
+Vurder alternativ B: egen klasse kjerne:Virksomhet med Brregs definisjon, koblet med skos:closeMatch org:Organization og skos:narrowMatch legal:LegalEntity, og med dcterms:subject til begrepet i Felles begrepskatalog. Gir uendret norsk definisjon fra autoritativ kilde, men én egen klasse mer å forvalte.
+FORSLAG (beslutning 32): Organisasjonsnummer og navn gjelder også underenheter og står derfor her i tillegg til på juridisk enhet. Hvor organisasjonsform og næringskode skal stå, er et åpent spørsmål.
+Åpen beslutning: Hvordan skal relasjonen mellom en virksomhet og den juridiske enheten som eier eller driver den, modelleres? Eksempel: en kommunal skole (virksomhet) og kommunen (juridisk enhet). Ikke vurdert ennå.
+Brukes om virksomheter i Brønnøysundregistrenes betydning: aktør som har et formål og opptrer som en enhet. Omfatter både juridiske enheter og underenheter, for eksempel en kommunal skole.""" .
+
+kjerne:Adresse a owl:Class ;
+    rdfs:label "Adresse" ;
+    dcterms:source <https://semiceu.github.io/Core-Person-Vocabulary/releases/2.1.2/> ;
+    dcterms:title "adresse" ;
+    skos:definition "Et romlig objekt som på en menneskelesbar måte identifiserer et fast sted." ;
+    skos:exactMatch locn:Address ;
+    skos:inScheme <https://samt-bu.no/models/kjerne> .
+
+kjerne:Kontaktpunkt a owl:Class ;
+    rdfs:label "Kontaktpunkt" ;
+    dcterms:source <https://semiceu.github.io/Core-Person-Vocabulary/releases/2.1.2/> ;
+    dcterms:title "kontaktpunkt" ;
+    skos:definition "Informasjon (f.eks. e-postadresse, telefonnummer) om en person eller avdeling som brukeren kan komme i kontakt med." ;
+    skos:exactMatch cv:ContactPoint ;
+    skos:inScheme <https://samt-bu.no/models/kjerne> .
+
+kjerne:Periode a owl:Class ;
+    rdfs:label "Periode" ;
+    dcterms:source <https://www.dublincore.org/specifications/dublin-core/dcmi-terms/> ;
+    dcterms:title "periode" ;
+    skos:definition "Et tidsintervall som er navngitt eller definert av start- og sluttdato." ;
+    skos:exactMatch dcterms:PeriodOfTime ;
+    skos:inScheme <https://samt-bu.no/models/kjerne> .
 
 kjerne:Rolle a owl:Class ;
     rdfs:label "Rolle" ;
     dcterms:source <https://www.w3.org/TR/vocab-org/> ;
     dcterms:title "rolle" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom kjerne:Aktør ;
-            owl:onProperty kjerne:erRolleFor ],
-        [ a owl:Restriction ;
             owl:allValuesFrom kjerne:Periode ;
+            owl:onProperty kjerne:periode ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
             owl:onProperty kjerne:periode ],
         [ a owl:Restriction ;
             owl:minCardinality 0 ;
             owl:onProperty kjerne:erRolleFor ],
         [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:periode ] ;
+            owl:allValuesFrom kjerne:Aktør ;
+            owl:onProperty kjerne:erRolleFor ] ;
     skos:closeMatch org:Membership ;
     skos:definition "Funksjon som en aktør har i en bestemt sammenheng i en avgrenset periode." ;
-    skos:editorialNote "FORSLAG: Definisjonen er Claudes forslag. Egen klasse fordi org:Membership krever en organisasjon som motpart, mens en deltakerrolle gjelder et pedagogisk tilbud. Derfor closeMatch, ikke subClassOf.",
-        "Gjenbruksvalget skal revurderes før første produksjonsbruk.",
-        "KILDE: utsnitt_av_modell.png (boksen Rolle, blått område) og beslutning 18 (roller som egen ressurs).",
-        "Konflikt: Domene_utdanning_-_Egenskaper_per_klasse.xlsx peker på org:Role. I W3C ORG er org:Role en rolletype (f.eks. «rektor»), ikke en rolle en bestemt person har. org:Role kan brukes senere som kodeliste for rolletyper." ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> ;
+    skos:note """FORSLAG: Egen klasse fordi org:Membership krever en organisasjon som motpart, mens en deltakerrolle gjelder et pedagogisk tilbud. Derfor closeMatch, ikke subClassOf. Gjenbruksvalget skal revurderes før første produksjonsbruk
+I W3C ORG er org:Role en rolletype (f.eks. «rektor»), ikke en rolle en bestemt person har. org:Role kan brukes senere som kodeliste for rolletyper.""" .
 
-kjerne:Adresse a owl:Class ;
-    rdfs:label "Adresse" ;
-    dcterms:title "adresse" ;
-    skos:exactMatch locn:Address ;
-    skos:inScheme <https://example.com/kjerne> .
+kjerne:FysiskPerson a owl:Class ;
+    rdfs:label "FysiskPerson" ;
+    dcterms:source <https://semiceu.github.io/Core-Person-Vocabulary/releases/2.1.2/> ;
+    dcterms:title "fysisk person" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:allValuesFrom kjerne:Begrep ;
+            owl:onProperty kjerne:sivilstand ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom kjerne:Identifikator ;
+            owl:onProperty kjerne:identifikator ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty kjerne:fornavn ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom kjerne:Jurisdiksjon ;
+            owl:onProperty kjerne:statsborgerskap ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:sivilstand ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty kjerne:fulltNavn ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty kjerne:mellomnavn ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:mellomnavn ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom kjerne:Sted ;
+            owl:onProperty kjerne:fødested ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:etternavn ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:fulltNavn ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:folkeregistrertAdresse ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:juridiskKjønn ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty kjerne:etternavn ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom kjerne:Adresse ;
+            owl:onProperty kjerne:bostedsadresse ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom kjerne:Begrep ;
+            owl:onProperty kjerne:juridiskKjønn ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:biologiskKjønn ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty kjerne:dødsdato ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom kjerne:Jurisdiksjon ;
+            owl:onProperty kjerne:folkeregistrertAdresse ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:kontaktpunkt ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:statsborgerskap ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom kjerne:Sted ;
+            owl:onProperty kjerne:dødssted ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:fødselsdato ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom kjerne:Begrep ;
+            owl:onProperty kjerne:biologiskKjønn ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:opprinneligNavn ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:dødsdato ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:fornavn ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:identifikator ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty kjerne:opprinneligNavn ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:bostedsadresse ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom kjerne:Kontaktpunkt ;
+            owl:onProperty kjerne:kontaktpunkt ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:fødested ],
+        [ a owl:Restriction ;
+            owl:allValuesFrom xsd:string ;
+            owl:onProperty kjerne:fødselsdato ],
+        [ a owl:Restriction ;
+            owl:minCardinality 0 ;
+            owl:onProperty kjerne:dødssted ],
+        kjerne:Aktør ;
+    skos:definition "Et enkeltmenneske som kan være levende eller død, men ikke oppdiktet." ;
+    skos:exactMatch person:Person ;
+    skos:inScheme <https://samt-bu.no/models/kjerne> ;
+    skos:note """Beslutning 39: rdfs:subClassOf foaf:Agent gjentar det kildevokabularene allerede sier, slik at kjernen er nok til å validere at en person er en aktør. Endrer ikke klassens betydning. Gjenbruksvalget skal revurderes før første produksjonsbruk.
+egenskapene er verifisert mot Core Person 2.1.2.""" .
 
-kjerne:Kontaktpunkt a owl:Class ;
-    rdfs:label "Kontaktpunkt" ;
-    dcterms:title "kontaktpunkt" ;
-    skos:exactMatch cv:ContactPoint ;
-    skos:inScheme <https://example.com/kjerne> .
+kjerne:Identifikator a owl:Class ;
+    rdfs:label "Identifikator" ;
+    dcterms:title "identifikator" ;
+    skos:definition "Identifikator med type, utsteder og gyldighet (ADMS)." ;
+    skos:exactMatch adms:Identifier ;
+    skos:inScheme <https://samt-bu.no/models/kjerne> .
 
-kjerne:Periode a owl:Class ;
-    rdfs:label "Periode" ;
-    dcterms:title "periode" ;
-    skos:exactMatch dcterms:PeriodOfTime ;
-    skos:inScheme <https://example.com/kjerne> .
+kjerne:Jurisdiksjon a owl:Class ;
+    rdfs:label "Jurisdiksjon" ;
+    dcterms:source <https://semiceu.github.io/Core-Person-Vocabulary/releases/2.1.2/> ;
+    dcterms:title "jurisdiksjon" ;
+    skos:definition "Grensene for eller området der myndighet kan utøves." ;
+    skos:exactMatch dcterms:Jurisdiction ;
+    skos:inScheme <https://samt-bu.no/models/kjerne> ;
+    skos:note "Omfanget av dømande, rettshandhevande eller anna styresmakt.",
+        "Omfanget av dømmende, rettshåndhevende eller annen myndighet." .
+
+kjerne:Sted a owl:Class ;
+    rdfs:label "Sted" ;
+    dcterms:source <https://semiceu.github.io/Core-Person-Vocabulary/releases/2.1.2/> ;
+    dcterms:title "sted" ;
+    skos:definition "Et identifiserbart geografisk sted eller et navngitt sted." ;
+    skos:exactMatch dcterms:Location ;
+    skos:inScheme <https://samt-bu.no/models/kjerne> .
 
 kjerne:biologiskKjønn a owl:ObjectProperty ;
     rdfs:label "biologiskKjønn" ;
     dcterms:title "biologisk kjønn" ;
-    rdfs:range kjerne:Begrep ;
     skos:definition "Organismens biologiske kjønn." ;
-    skos:editorialNote "Beslutning 33: Verdien skal være et begrep (IRI) fra en kontrollert kodeliste. Hvilken kodeliste, bestemmes i profiler." ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> ;
+    skos:note "Beslutning 33: Verdien skal være et begrep (IRI) fra en kontrollert kodeliste. Hvilken kodeliste, bestemmes i profiler." .
 
 kjerne:bostedsadresse a owl:ObjectProperty ;
     rdfs:label "bostedsadresse" ;
     dcterms:title "bostedsadresse" ;
-    rdfs:range kjerne:Adresse ;
     skos:definition "Stedet personen regner som sitt faste hjem." ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> .
 
 kjerne:dødsdato a owl:DatatypeProperty ;
     rdfs:label "dødsdato" ;
     dcterms:title "dødsdato" ;
     skos:definition "Tidspunktet da personen døde." ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> .
 
 kjerne:dødssted a owl:ObjectProperty ;
     rdfs:label "dødssted" ;
     dcterms:title "dødssted" ;
-    rdfs:range kjerne:Sted ;
     skos:definition "Stedet der personen døde." ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> .
 
 kjerne:erForesattFor a owl:ObjectProperty ;
     rdfs:label "erForesattFor" ;
     dcterms:title "er foresatt for" ;
-    rdfs:range kjerne:FysiskPerson ;
     skos:definition "Angir barnet som rollen gjelder." ;
-    skos:editorialNote "KILDE: utsnitt_av_modell.png (relasjonen «er foresatt for»). Beslutning 34. FORSLAG: Definisjonen er Claudes forslag." ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> ;
+    skos:note "KILDE: utsnitt_av_modell.png (relasjonen «er foresatt for»). Beslutning 34. FORSLAG: Definisjonen er Claudes forslag." .
 
 kjerne:etternavn a owl:DatatypeProperty ;
     rdfs:label "etternavn" ;
     dcterms:title "etternavn" ;
     skos:definition "Det arvelige etternavnet til en familie." ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> .
 
 kjerne:folkeregistrertAdresse a owl:ObjectProperty ;
     rdfs:label "folkeregistrertAdresse" ;
     dcterms:title "folkeregistrert adresse" ;
-    rdfs:range kjerne:Jurisdiksjon ;
     skos:definition "Jurisdiksjonen der personen har sin bolig." ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> .
 
 kjerne:fornavn a owl:DatatypeProperty ;
     rdfs:label "fornavn" ;
     dcterms:title "fornavn" ;
     skos:definition "Navnet eller navnene som identifiserer personen innenfor en familie med felles etternavn." ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> .
 
 kjerne:fulltNavn a owl:DatatypeProperty ;
     rdfs:label "fulltNavn" ;
     dcterms:title "fullt navn" ;
     skos:definition "Det fullstendige navnet til personen som én tekststreng." ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> .
 
 kjerne:fødested a owl:ObjectProperty ;
     rdfs:label "fødested" ;
     dcterms:title "fødested" ;
-    rdfs:range kjerne:Sted ;
     skos:definition "Stedet der personen ble født." ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> .
 
 kjerne:fødselsdato a owl:DatatypeProperty ;
     rdfs:label "fødselsdato" ;
     dcterms:title "fødselsdato" ;
     skos:definition "Tidspunktet da personen ble født." ;
-    skos:editorialNote "KILDE: Excel-skjemaet angir formatet date, gYearMonth eller gYear. Formatkrav legges i profiler." ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> ;
+    skos:note "Excel-skjemaet angir formatet date, gYearMonth eller gYear. Formatkrav legges i profiler." .
 
 kjerne:identifikator a owl:ObjectProperty ;
     rdfs:label "identifikator" ;
     dcterms:title "identifikasjonsnummer" ;
-    rdfs:range kjerne:Identifikator ;
     skos:definition "Den entydige, strukturerte referansen til personen." ;
     skos:editorialNote "Beslutning 39: Skal på sikt kobles til Aktør.",
         "EKSTERNT: Core Person 2.1.2 bruker dct:identifier med verdi av klassen adms:Identifier, ikke en tekstverdi. Det gir plass til type, utsteder, utstedelsesdato og tidligere identifikatorer." ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> .
 
 kjerne:juridiskKjønn a owl:ObjectProperty ;
     rdfs:label "juridiskKjønn" ;
     dcterms:title "juridisk kjønn" ;
-    rdfs:range kjerne:Begrep ;
     skos:definition "Personens identiteter, uttrykk og samfunnsroller." ;
-    skos:editorialNote "Beslutning 33: Verdien skal være et begrep (IRI) fra en kontrollert kodeliste. Hvilken kodeliste, bestemmes i profiler." ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> ;
+    skos:note """Beslutning 33: Verdien skal være et begrep (IRI) fra en kontrollert kodeliste. Hvilken kodeliste, bestemmes i profiler.
+Åpen beslutning: Excel-skjemaet kaller denne juridisk kjønn, men Core Person-definisjonen handler om identitet og sosiale roller, ikke registrert juridisk kjønn. Alternativer: egen egenskap for juridisk kjønn, eller en annen europeisk egenskap hvis en finnes.""" .
 
 kjerne:kontaktpunkt a owl:ObjectProperty ;
     rdfs:label "kontaktpunkt" ;
     dcterms:title "kontaktpunkt" ;
-    rdfs:range kjerne:Kontaktpunkt ;
     skos:definition "Den viktigste kontaktinformasjonen for ressursen." ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> .
 
 kjerne:mellomnavn a owl:DatatypeProperty ;
     rdfs:label "mellomnavn" ;
     dcterms:title "mellomnavn" ;
     skos:definition "Ethvert navn personen er kjent under, bortsett fra det fulle navnet." ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> ;
+    skos:note "Åpen beslutning: Excel-skjemaet kobler mellomnavn til dct:alternative (alternativt navn), men det er et annet begrep. Alternativ: egen egenskap for mellomnavn." .
 
 kjerne:navn a owl:DatatypeProperty ;
     rdfs:label "navn" ;
     dcterms:title "navn" ;
     skos:definition "Organisasjonens hovednavn." ;
-    skos:editorialNote "EKSTERNT: W3C ORG anbefaler skos:prefLabel for organisasjonens navn." ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> ;
+    skos:note "W3C ORG anbefaler skos:prefLabel for organisasjonens navn." .
 
 kjerne:næringskode a owl:ObjectProperty ;
     rdfs:label "næringskode" ;
     dcterms:title "næringskode" ;
-    rdfs:range kjerne:Begrep ;
     skos:definition "Arbeidsområdet den juridiske enheten driver innenfor." ;
-    skos:editorialNote "Beslutning 33: Verdien skal være et begrep (IRI) fra en kontrollert kodeliste. Hvilken kodeliste, bestemmes i profiler." ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> ;
+    skos:note """Beslutning 33: Verdien skal være et begrep (IRI) fra en kontrollert kodeliste. Hvilken kodeliste, bestemmes i profiler.
+Åpen beslutning: Skal egenskapen stå på virksomhet (org:Organization), juridisk enhet (legal:LegalEntity) eller begge?""" .
 
 kjerne:opprinneligNavn a owl:DatatypeProperty ;
     rdfs:label "opprinneligNavn" ;
@@ -290,242 +424,98 @@ kjerne:opprinneligNavn a owl:DatatypeProperty ;
     dcterms:title "opprinnelig navn" ;
     skos:closeMatch person:birthName ;
     skos:definition "Navn før navneendring av ulike årsaker, for eksempel pikenavn." ;
-    skos:editorialNote "EKSTERNT: Core Person 2.1.2 har person:birthName (fullt navn ved fødsel). Opprinnelig navn er bredere (navn før en hvilken som helst navneendring), derfor closeMatch.",
-        "FORSLAG: nn- og en-definisjonene er Claudes oversettelser.",
-        "KILDE: Person_og_Enhet___felles_informasjonsmodell___Digdir_20-10-2026_pdf.pdf (4.12, definisjon på bokmål). Domene_utdanning_-_Egenskaper_per_klasse.xlsx: ikke del av europeisk modell." ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> ;
+    skos:note """Core Person 2.1.2 har person:birthName (fullt navn ved fødsel). Opprinnelig navn er bredere (navn før en hvilken som helst navneendring), derfor closeMatch.
+ikke del av europeisk modell.""" .
 
 kjerne:organisasjonsform a owl:ObjectProperty ;
     rdfs:label "organisasjonsform" ;
     dcterms:title "organisasjonsform" ;
-    rdfs:range kjerne:Begrep ;
     skos:definition "Klassifiseringen av den juridiske enheten som medlem av en bestemt gruppe i forbindelse med rettslig registrering." ;
-    skos:editorialNote "Beslutning 33: Verdien skal være et begrep (IRI) fra en kontrollert kodeliste. Hvilken kodeliste, bestemmes i profiler." ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> ;
+    skos:note """Beslutning 33: Verdien skal være et begrep (IRI) fra en kontrollert kodeliste. Hvilken kodeliste, bestemmes i profiler.
+Åpen beslutning: Skal egenskapen stå på virksomhet (org:Organization), juridisk enhet (legal:LegalEntity) eller begge?""" .
 
 kjerne:organisasjonsnummer a owl:DatatypeProperty ;
     rdfs:label "organisasjonsnummer" ;
     dcterms:title "organisasjonsnummer" ;
     skos:definition "En identifikator for organisasjonen, for eksempel et organisasjonsnummer." ;
-    skos:editorialNote "EKSTERNT: W3C ORG. org:identifier har en tekstverdi; for personer bruker vi dcterms:identifier med adms:Identifier." ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> ;
+    skos:note """W3C ORG. org:identifier har en tekstverdi; for personer bruker vi dcterms:identifier med adms:Identifier.
+Åpen beslutning: Skal organisasjonsnummer for virksomheter følge W3C ORG (org:identifier, tekst) eller samme mønster som for personer (dcterms:identifier med adms:Identifier)?""" .
 
 kjerne:periode a owl:ObjectProperty ;
     rdfs:label "periode" ;
     dcterms:title "periode" ;
-    rdfs:range kjerne:Periode ;
     skos:definition "Perioden rollen gjelder for." ;
-    skos:editorialNote "FORSLAG: Gjenbruk av dcterms:temporal for rollens periode (beslutning 18: roller har perioder)." ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> ;
+    skos:note "FORSLAG: Gjenbruk av dcterms:temporal for rollens periode (beslutning 18: roller har perioder)." .
 
 kjerne:registrertNavn a owl:DatatypeProperty ;
     rdfs:label "registrertNavn" ;
     dcterms:title "navn" ;
     skos:definition "Navnet den juridiske enheten er rettslig registrert under." ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> .
 
 kjerne:registrertOrganisasjonsnummer a owl:ObjectProperty ;
     rdfs:label "registrertOrganisasjonsnummer" ;
     dcterms:title "organisasjonsnummer" ;
-    rdfs:range kjerne:Identifikator ;
     skos:definition "Den entydige, strukturerte referansen som myndigheten som registrerte den juridiske enheten, har tildelt den." ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> .
 
 kjerne:sivilstand a owl:ObjectProperty ;
     rdfs:label "sivilstand" ;
     dcterms:source <https://www.digdir.no/informasjonsforvaltning/felles-informasjonsmodell-person-og-enhet/2018> ;
     dcterms:title "sivilstand" ;
-    rdfs:range kjerne:Begrep ;
     skos:definition "Personens stilling i forhold til ekteskap eller partnerskap." ;
-    skos:editorialNote "Beslutning 33: Verdien skal være et begrep (IRI) fra en kontrollert kodeliste. Hvilken kodeliste, bestemmes i profiler.",
-        "Beslutning 33: Verdien skal være et begrep fra en kontrollert kodeliste; hvilken kodeliste, bestemmes i profiler.",
-        "FORSLAG: nn- og en-definisjonene er Claudes oversettelser.",
-        "KILDE: Person_og_Enhet___felles_informasjonsmodell___Digdir_20-10-2026_pdf.pdf (4.11, definisjon på bokmål). Domene_utdanning_-_Egenskaper_per_klasse.xlsx: ikke del av europeisk modell." ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> ;
+    skos:note """Beslutning 33: Verdien skal være et begrep fra en kontrollert kodeliste; hvilken kodeliste, bestemmes i profiler.
+ikke del av europeisk modell.""" .
 
 kjerne:statsborgerskap a owl:ObjectProperty ;
     rdfs:label "statsborgerskap" ;
     dcterms:title "statsborgerskap" ;
-    rdfs:range kjerne:Jurisdiksjon ;
     skos:definition "Jurisdiksjonen som har gitt personen statsborgerrettigheter, som stemmerett, rett til vern fra fellesskapet eller utstedelse av pass." ;
-    skos:inScheme <https://example.com/kjerne> .
-
-kjerne:FysiskPerson a owl:Class ;
-    rdfs:label "FysiskPerson" ;
-    dcterms:source <https://semiceu.github.io/Core-Person-Vocabulary/releases/2.1.2/> ;
-    dcterms:title "fysisk person" ;
-    rdfs:subClassOf [ a owl:Restriction ;
-            owl:allValuesFrom kjerne:Kontaktpunkt ;
-            owl:onProperty kjerne:kontaktpunkt ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:fornavn ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:dødssted ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom kjerne:Begrep ;
-            owl:onProperty kjerne:sivilstand ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:string ;
-            owl:onProperty kjerne:fulltNavn ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom kjerne:Jurisdiksjon ;
-            owl:onProperty kjerne:folkeregistrertAdresse ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:bostedsadresse ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:string ;
-            owl:onProperty kjerne:opprinneligNavn ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:mellomnavn ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:juridiskKjønn ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:string ;
-            owl:onProperty kjerne:dødsdato ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom kjerne:Adresse ;
-            owl:onProperty kjerne:bostedsadresse ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:sivilstand ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:opprinneligNavn ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom kjerne:Identifikator ;
-            owl:onProperty kjerne:identifikator ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom kjerne:Sted ;
-            owl:onProperty kjerne:fødested ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:kontaktpunkt ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:biologiskKjønn ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:string ;
-            owl:onProperty kjerne:etternavn ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:string ;
-            owl:onProperty kjerne:mellomnavn ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:string ;
-            owl:onProperty kjerne:fornavn ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom xsd:string ;
-            owl:onProperty kjerne:fødselsdato ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:etternavn ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:fødested ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:dødsdato ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom kjerne:Begrep ;
-            owl:onProperty kjerne:biologiskKjønn ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:fødselsdato ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:folkeregistrertAdresse ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:fulltNavn ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:identifikator ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom kjerne:Jurisdiksjon ;
-            owl:onProperty kjerne:statsborgerskap ],
-        [ a owl:Restriction ;
-            owl:minCardinality 0 ;
-            owl:onProperty kjerne:statsborgerskap ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom kjerne:Begrep ;
-            owl:onProperty kjerne:juridiskKjønn ],
-        [ a owl:Restriction ;
-            owl:allValuesFrom kjerne:Sted ;
-            owl:onProperty kjerne:dødssted ],
-        kjerne:Aktør ;
-    skos:definition "Et enkeltmenneske som kan være levende eller død, men ikke oppdiktet." ;
-    skos:editorialNote "Beslutning 39: rdfs:subClassOf foaf:Agent gjentar det kildevokabularene allerede sier, slik at kjernen er nok til å validere at en person er en aktør. Endrer ikke klassens betydning.",
-        "Gjenbruksvalget skal revurderes før første produksjonsbruk.",
-        "KILDE: Domene_utdanning_-_Egenskaper_per_klasse.xlsx (arket Person). EKSTERNT: egenskapene er verifisert mot Core Person 2.1.2.",
-        "KILDE: utsnitt_av_modell.png (Fysisk person) og Domene_utdanning_-_Egenskaper_per_klasse.xlsx (Person → person:Person; IRI rettet fra person:person, beslutning 19). EKSTERNT: Core Person 2.1.2." ;
-    skos:exactMatch person:Person ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> .
 
 kjerne:iri a owl:DatatypeProperty ;
     rdfs:label "iri" ;
     skos:definition "Begrepets IRI." ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> .
 
 kjerne:Aktør a owl:Class ;
     rdfs:label "Aktør" ;
     dcterms:source <https://semiceu.github.io/Core-Person-Vocabulary/releases/2.1.2/> ;
     dcterms:title "aktør" ;
     skos:definition "Entitet som kan utføre handlinger." ;
-    skos:editorialNote "FORSLAG: Direkte gjenbruk av foaf:Agent, fordi Core Vocabularies bruker den som felles superklasse for person og organisasjon. Skissens subClassOf fra Fysisk person og Virksomhet til Aktør er gjentatt i kjernen (beslutning 39); kildene sier det samme (person:Person ⊑ foaf:Person ⊑ foaf:Agent, og org:Organization ⊑ foaf:Agent i W3C ORG). legal:LegalEntity er ikke koblet, fordi det ikke er verifisert at Core Business sier det samme.",
-        "Gjenbruksvalget skal revurderes før første produksjonsbruk.",
-        "KILDE: utsnitt_av_modell.png (boksen Aktør). EKSTERNT: foaf:Agent slik den brukes i Core Person 2.1.2; definisjonen er oversatt derfra." ;
     skos:exactMatch foaf:Agent ;
-    skos:inScheme <https://example.com/kjerne> ;
-    skos:note "I norsk forvaltning har aktør vore brukt om «person eller eining vi samhandlar med» (Felles informasjonsmodell for Person og Enhet).",
-        "I norsk forvaltning har aktør vært brukt om «person eller enhet vi samhandler med» (Felles informasjonsmodell for Person og Enhet)." .
-
-kjerne:Identifikator a owl:Class ;
-    rdfs:label "Identifikator" ;
-    dcterms:title "identifikator" ;
-    skos:definition "Identifikator med type, utsteder og gyldighet (ADMS)." ;
-    skos:exactMatch adms:Identifier ;
-    skos:inScheme <https://example.com/kjerne> .
-
-kjerne:Jurisdiksjon a owl:Class ;
-    rdfs:label "Jurisdiksjon" ;
-    dcterms:title "jurisdiksjon" ;
-    skos:exactMatch dcterms:Jurisdiction ;
-    skos:inScheme <https://example.com/kjerne> .
-
-kjerne:Sted a owl:Class ;
-    rdfs:label "Sted" ;
-    dcterms:title "sted" ;
-    skos:exactMatch dcterms:Location ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> ;
+    skos:note """FORSLAG: Direkte gjenbruk av foaf:Agent, fordi Core Vocabularies bruker den som felles superklasse for person og organisasjon. Skissens subClassOf fra Fysisk person og Virksomhet til Aktør er gjentatt i kjernen (beslutning 39); kildene sier det samme (person:Person ⊑ foaf:Person ⊑ foaf:Agent, og org:Organization ⊑ foaf:Agent i W3C ORG). legal:LegalEntity er ikke koblet, fordi det ikke er verifisert at Core Business sier det samme. Gjenbruksvalget skal revurderes før første produksjonsbruk.
+KILDE: utsnitt_av_modell.png (boksen Aktør). EKSTERNT: foaf:Agent slik den brukes i Core Person 2.1.2; definisjonen er oversatt derfra.
+I norsk forvaltning har aktør vært brukt om «person eller enhet vi samhandler med» (Felles informasjonsmodell for Person og Enhet).""" .
 
 kjerne:erRolleFor a owl:ObjectProperty ;
     rdfs:label "erRolleFor" ;
     dcterms:title "er rolle for" ;
     rdfs:range kjerne:Aktør ;
     skos:definition "Angir aktøren som har rollen." ;
-    skos:editorialNote "Beslutning 39: Kravet fungerer når kjernen lastes inn ved validering, fordi kjernen sier at person:Person og org:Organization er underklasser av foaf:Agent.",
-        "FORSLAG: Definisjonen er Claudes forslag.",
-        "KILDE: utsnitt_av_modell.png (relasjonen «er rolle for» fra Ansatt og Deltaker til Fysisk person)." ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> ;
+    skos:note "Åpen beslutning: Hva skal relasjonen hete, «er rolle for» eller «innehas av»?" .
 
 kjerne:Begrep a owl:Class ;
     rdfs:label "Begrep" ;
     dcterms:title "begrep" ;
     rdfs:subClassOf [ a owl:Restriction ;
-            owl:maxCardinality 1 ;
-            owl:onProperty kjerne:iri ],
-        [ a owl:Restriction ;
             owl:minCardinality 1 ;
             owl:onProperty kjerne:iri ],
         [ a owl:Restriction ;
             owl:allValuesFrom xsd:anyURI ;
+            owl:onProperty kjerne:iri ],
+        [ a owl:Restriction ;
+            owl:maxCardinality 1 ;
             owl:onProperty kjerne:iri ] ;
     skos:definition "Begrep fra en kontrollert kodeliste." ;
     skos:exactMatch skos:Concept ;
-    skos:inScheme <https://example.com/kjerne> .
+    skos:inScheme <https://samt-bu.no/models/kjerne> .
 
 

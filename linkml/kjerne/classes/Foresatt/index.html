@@ -459,15 +459,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#todos" class="md-nav__link">
-    <span class="md-ellipsis">
-      TODOs
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#identifier-and-mapping-information" class="md-nav__link">
     <span class="md-ellipsis">
       Identifier and Mapping Information
@@ -4060,15 +4051,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#todos" class="md-nav__link">
-    <span class="md-ellipsis">
-      TODOs
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#identifier-and-mapping-information" class="md-nav__link">
     <span class="md-ellipsis">
       Identifier and Mapping Information
@@ -4152,7 +4134,7 @@
 
 <h1 id="class-foresatt-foresatt">Class: foresatt (Foresatt)</h1>
 <p><em>Rolle som en fysisk person har når den har ansvar for et barn.</em></p>
-<p>URI: <a href="https://example.com/kjerne/class/Foresatt">kjerne:class/Foresatt</a></p>
+<p>URI: <a href="https://samt-bu.no/models/kjerne/class/Foresatt">kjerne:class/Foresatt</a></p>
 <pre class="mermaid"><code> classDiagram
     class Foresatt
     click Foresatt href "../../classes/Foresatt/"
@@ -4233,18 +4215,17 @@
 </table>
 <h2 id="comments">Comments</h2>
 <ul>
-<li>Personen som er foresatt, angis med «er rolle for», og barnet med «er foresatt for». Perioden personen var foresatt for barnet, angis med dcterms:temporal.</li>
-<li>Personen som er føresett, vert gitt med «er rolle for», og barnet med «er føresett for». Perioden personen var føresett for barnet, vert gitt med dcterms:temporal.</li>
-</ul>
-<h2 id="todos">TODOs</h2>
-<ul>
-<li>Åpen beslutning: Hva skal rollen hete? «Foresatt» er brukt foreløpig.</li>
-<li>Åpen beslutning: Hvordan skal verge, biologisk forelder, forelder med foreldreansvar og lignende modelleres sammen med denne rollen? Alternativer: egne subklasser av Foresatt, en rolletype fra en kodeliste, eller egne roller ved siden av Foresatt. Henger sammen med den røde boksen Omsorgsrolle i skissen og den gule lappen «Hva med verge?».</li>
+<li>Beslutning 34: modelleres som rolle i kjernen fordi rollen har egne opplysninger, som perioden. Perioden arves fra formen for rolle.
+Åpen beslutning: Hva skal rollen hete? «Foresatt» er brukt foreløpig.
+Åpen beslutning: Hvordan skal verge, biologisk forelder, forelder med foreldreansvar og lignende modelleres sammen med denne rollen? Alternativer: egne subklasser av Foresatt, en rolletype fra en kodeliste, eller egne roller ved siden av Foresatt. Henger sammen med den røde boksen Omsorgsrolle i skissen og den gule lappen «Hva med verge?».
+Personen som er foresatt, angis med «er rolle for», og barnet med «er foresatt for». Perioden personen var foresatt for barnet, angis med dcterms:temporal.
+Åpen beslutning: hvordan håndterer vi verge og andre omsorgsroller personer eller virksomheter kan ha for barn eller personer?
+Åpent spørsmål: kan organisasjon også være foresatt for et barn?</li>
 </ul>
 <h2 id="identifier-and-mapping-information">Identifier and Mapping Information</h2>
 <h3 id="schema-source">Schema Source</h3>
 <ul>
-<li>from schema: https://example.com/kjerne</li>
+<li>from schema: https://samt-bu.no/models/kjerne</li>
 </ul>
 <h2 id="mappings">Mappings</h2>
 <table>
@@ -4281,25 +4262,26 @@
 <span class="w">    </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
 <span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Role that a natural person holds when responsible for a child.</span>
 <span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">foresatt</span>
-<span class="nt">todos</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Hva</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">rollen</span><span class="nv"> </span><span class="s">hete?</span><span class="nv"> </span><span class="s">«Foresatt»</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">brukt</span><span class="nv"> </span><span class="s">foreløpig.'</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Hvordan</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">verge,</span><span class="nv"> </span><span class="s">biologisk</span><span class="nv"> </span><span class="s">forelder,</span><span class="nv"> </span><span class="s">forelder</span><span class="nv"> </span><span class="s">med</span><span class="nv"> </span><span class="s">foreldreansvar</span>
+<span class="nt">comments</span><span class="p">:</span>
+<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Beslutning</span><span class="nv"> </span><span class="s">34:</span><span class="nv"> </span><span class="s">modelleres</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">rolle</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">kjernen</span><span class="nv"> </span><span class="s">fordi</span><span class="nv"> </span><span class="s">rollen</span><span class="nv"> </span><span class="s">har</span><span class="nv"> </span><span class="s">egne</span><span class="nv"> </span><span class="s">opplysninger,</span>
+<span class="w">  </span><span class="s">som</span><span class="nv"> </span><span class="s">perioden.</span><span class="nv"> </span><span class="s">Perioden</span><span class="nv"> </span><span class="s">arves</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">formen</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">rolle.</span>
+
+<span class="w">  </span><span class="s">Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Hva</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">rollen</span><span class="nv"> </span><span class="s">hete?</span><span class="nv"> </span><span class="s">«Foresatt»</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">brukt</span><span class="nv"> </span><span class="s">foreløpig.</span>
+
+<span class="w">  </span><span class="s">Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Hvordan</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">verge,</span><span class="nv"> </span><span class="s">biologisk</span><span class="nv"> </span><span class="s">forelder,</span><span class="nv"> </span><span class="s">forelder</span><span class="nv"> </span><span class="s">med</span><span class="nv"> </span><span class="s">foreldreansvar</span>
 <span class="w">  </span><span class="s">og</span><span class="nv"> </span><span class="s">lignende</span><span class="nv"> </span><span class="s">modelleres</span><span class="nv"> </span><span class="s">sammen</span><span class="nv"> </span><span class="s">med</span><span class="nv"> </span><span class="s">denne</span><span class="nv"> </span><span class="s">rollen?</span><span class="nv"> </span><span class="s">Alternativer:</span><span class="nv"> </span><span class="s">egne</span><span class="nv"> </span><span class="s">subklasser</span><span class="nv"> </span><span class="s">av</span>
 <span class="w">  </span><span class="s">Foresatt,</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">rolletype</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">kodeliste,</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">egne</span><span class="nv"> </span><span class="s">roller</span><span class="nv"> </span><span class="s">ved</span><span class="nv"> </span><span class="s">siden</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">Foresatt.</span>
 <span class="w">  </span><span class="s">Henger</span><span class="nv"> </span><span class="s">sammen</span><span class="nv"> </span><span class="s">med</span><span class="nv"> </span><span class="s">den</span><span class="nv"> </span><span class="s">røde</span><span class="nv"> </span><span class="s">boksen</span><span class="nv"> </span><span class="s">Omsorgsrolle</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">skissen</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">den</span><span class="nv"> </span><span class="s">gule</span><span class="nv"> </span><span class="s">lappen</span><span class="nv"> </span><span class="s">«Hva</span>
-<span class="w">  </span><span class="s">med</span><span class="nv"> </span><span class="s">verge?».'</span>
-<span class="nt">notes</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'FORSLAG:</span><span class="nv"> </span><span class="s">Definisjonen</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">Claudes</span><span class="nv"> </span><span class="s">forslag.'</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'KILDE:</span><span class="nv"> </span><span class="s">utsnitt_av_modell.png</span><span class="nv"> </span><span class="s">(stiplet</span><span class="nv"> </span><span class="s">relasjon</span><span class="nv"> </span><span class="s">«er</span><span class="nv"> </span><span class="s">foresatt</span><span class="nv"> </span><span class="s">for»</span><span class="nv"> </span><span class="s">mellom</span><span class="nv"> </span><span class="s">fysiske</span>
-<span class="w">  </span><span class="s">personer).</span><span class="nv"> </span><span class="s">Beslutning</span><span class="nv"> </span><span class="s">34:</span><span class="nv"> </span><span class="s">modelleres</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">rolle</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">kjernen</span><span class="nv"> </span><span class="s">fordi</span><span class="nv"> </span><span class="s">rollen</span><span class="nv"> </span><span class="s">har</span><span class="nv"> </span><span class="s">egne</span><span class="nv"> </span><span class="s">opplysninger,</span>
-<span class="w">  </span><span class="s">som</span><span class="nv"> </span><span class="s">perioden.'</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Beslutning 34. Perioden arves fra formen for rolle.</span>
-<span class="nt">comments</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Personen som er foresatt, angis med «er rolle for», og barnet med «er foresatt for».</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">Perioden personen var foresatt for barnet, angis med dcterms:temporal.</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Personen som er føresett, vert gitt med «er rolle for», og barnet med «er føresett</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">for». Perioden personen var føresett for barnet, vert gitt med dcterms:temporal.</span>
-<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/kjerne</span>
+<span class="w">  </span><span class="s">med</span><span class="nv"> </span><span class="s">verge?».</span>
+
+<span class="w">  </span><span class="s">Personen</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">foresatt,</span><span class="nv"> </span><span class="s">angis</span><span class="nv"> </span><span class="s">med</span><span class="nv"> </span><span class="s">«er</span><span class="nv"> </span><span class="s">rolle</span><span class="nv"> </span><span class="s">for»,</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">barnet</span><span class="nv"> </span><span class="s">med</span><span class="nv"> </span><span class="s">«er</span><span class="nv"> </span><span class="s">foresatt</span><span class="nv"> </span><span class="s">for».</span>
+<span class="w">  </span><span class="s">Perioden</span><span class="nv"> </span><span class="s">personen</span><span class="nv"> </span><span class="s">var</span><span class="nv"> </span><span class="s">foresatt</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">barnet,</span><span class="nv"> </span><span class="s">angis</span><span class="nv"> </span><span class="s">med</span><span class="nv"> </span><span class="s">dcterms:temporal.</span>
+
+<span class="w">  </span><span class="s">Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">hvordan</span><span class="nv"> </span><span class="s">håndterer</span><span class="nv"> </span><span class="s">vi</span><span class="nv"> </span><span class="s">verge</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">andre</span><span class="nv"> </span><span class="s">omsorgsroller</span><span class="nv"> </span><span class="s">personer</span><span class="nv"> </span><span class="s">eller</span>
+<span class="w">  </span><span class="s">virksomheter</span><span class="nv"> </span><span class="s">kan</span><span class="nv"> </span><span class="s">ha</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">barn</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">personer?</span>
+
+<span class="w">  </span><span class="s">Åpent</span><span class="nv"> </span><span class="s">spørsmål:</span><span class="nv"> </span><span class="s">kan</span><span class="nv"> </span><span class="s">organisasjon</span><span class="nv"> </span><span class="s">også</span><span class="nv"> </span><span class="s">være</span><span class="nv"> </span><span class="s">foresatt</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">barn?'</span>
+<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/kjerne</span>
 <span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">føresett</span><span class="p">:</span>
 <span class="w">    </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">føresett</span>
@@ -4310,16 +4292,40 @@
 <span class="w">    </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
 <span class="w">    </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
 <span class="nt">is_a</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Rolle</span>
-<span class="nt">slots</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">erForesattFor</span>
 <span class="nt">slot_usage</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">erRolleFor</span><span class="p">:</span>
 <span class="w">    </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">erRolleFor</span>
-<span class="w">    </span><span class="nt">todos</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">hvordan</span><span class="nv"> </span><span class="s">håndterer</span><span class="nv"> </span><span class="s">vi</span><span class="nv"> </span><span class="s">verge</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">andre</span><span class="nv"> </span><span class="s">omsorgsroller</span><span class="nv"> </span><span class="s">personer</span>
-<span class="w">      </span><span class="s">eller</span><span class="nv"> </span><span class="s">virksomheter</span><span class="nv"> </span><span class="s">kan</span><span class="nv"> </span><span class="s">ha</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">barn</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">personer?'</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'åpent</span><span class="nv"> </span><span class="s">spørsmål:</span><span class="nv"> </span><span class="s">kan</span><span class="nv"> </span><span class="s">organisasjon</span><span class="nv"> </span><span class="s">også</span><span class="nv"> </span><span class="s">være</span><span class="nv"> </span><span class="s">foresatt</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">barn?'</span>
 <span class="w">    </span><span class="nt">range</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">FysiskPerson</span>
+<span class="nt">attributes</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">erForesattFor</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">erForesattFor</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Angir barnet som rollen gjelder.</span>
+<span class="w">    </span><span class="nt">alt_descriptions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">nn</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Angir barnet som rolla gjeld.</span>
+<span class="w">      </span><span class="nt">en</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Indicates the child to whom the role applies.</span>
+<span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">er foresatt for</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'KILDE:</span><span class="nv"> </span><span class="s">utsnitt_av_modell.png</span><span class="nv"> </span><span class="s">(relasjonen</span><span class="nv"> </span><span class="s">«er</span><span class="nv"> </span><span class="s">foresatt</span><span class="nv"> </span><span class="s">for»).</span><span class="nv"> </span><span class="s">Beslutning</span><span class="nv"> </span><span class="s">34.</span>
+<span class="w">      </span><span class="s">FORSLAG:</span><span class="nv"> </span><span class="s">Definisjonen</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">Claudes</span><span class="nv"> </span><span class="s">forslag.'</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/kjerne</span>
+<span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">er føresett for</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">er føresett for</span>
+<span class="w">        </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">        </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">      </span><span class="nt">is guardian of</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">is guardian of</span>
+<span class="w">        </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">        </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="w">    </span><span class="nt">rank</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">1000</span>
+<span class="w">    </span><span class="nt">domain_of</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Foresatt</span>
+<span class="w">    </span><span class="nt">range</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">FysiskPerson</span>
+<span class="w">    </span><span class="nt">multivalued</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
 </code></pre></div>
 </details>
 
@@ -4336,25 +4342,26 @@
 <span class="w">    </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
 <span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Role that a natural person holds when responsible for a child.</span>
 <span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">foresatt</span>
-<span class="nt">todos</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Hva</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">rollen</span><span class="nv"> </span><span class="s">hete?</span><span class="nv"> </span><span class="s">«Foresatt»</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">brukt</span><span class="nv"> </span><span class="s">foreløpig.'</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Hvordan</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">verge,</span><span class="nv"> </span><span class="s">biologisk</span><span class="nv"> </span><span class="s">forelder,</span><span class="nv"> </span><span class="s">forelder</span><span class="nv"> </span><span class="s">med</span><span class="nv"> </span><span class="s">foreldreansvar</span>
+<span class="nt">comments</span><span class="p">:</span>
+<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Beslutning</span><span class="nv"> </span><span class="s">34:</span><span class="nv"> </span><span class="s">modelleres</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">rolle</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">kjernen</span><span class="nv"> </span><span class="s">fordi</span><span class="nv"> </span><span class="s">rollen</span><span class="nv"> </span><span class="s">har</span><span class="nv"> </span><span class="s">egne</span><span class="nv"> </span><span class="s">opplysninger,</span>
+<span class="w">  </span><span class="s">som</span><span class="nv"> </span><span class="s">perioden.</span><span class="nv"> </span><span class="s">Perioden</span><span class="nv"> </span><span class="s">arves</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">formen</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">rolle.</span>
+
+<span class="w">  </span><span class="s">Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Hva</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">rollen</span><span class="nv"> </span><span class="s">hete?</span><span class="nv"> </span><span class="s">«Foresatt»</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">brukt</span><span class="nv"> </span><span class="s">foreløpig.</span>
+
+<span class="w">  </span><span class="s">Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Hvordan</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">verge,</span><span class="nv"> </span><span class="s">biologisk</span><span class="nv"> </span><span class="s">forelder,</span><span class="nv"> </span><span class="s">forelder</span><span class="nv"> </span><span class="s">med</span><span class="nv"> </span><span class="s">foreldreansvar</span>
 <span class="w">  </span><span class="s">og</span><span class="nv"> </span><span class="s">lignende</span><span class="nv"> </span><span class="s">modelleres</span><span class="nv"> </span><span class="s">sammen</span><span class="nv"> </span><span class="s">med</span><span class="nv"> </span><span class="s">denne</span><span class="nv"> </span><span class="s">rollen?</span><span class="nv"> </span><span class="s">Alternativer:</span><span class="nv"> </span><span class="s">egne</span><span class="nv"> </span><span class="s">subklasser</span><span class="nv"> </span><span class="s">av</span>
 <span class="w">  </span><span class="s">Foresatt,</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">rolletype</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">kodeliste,</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">egne</span><span class="nv"> </span><span class="s">roller</span><span class="nv"> </span><span class="s">ved</span><span class="nv"> </span><span class="s">siden</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">Foresatt.</span>
 <span class="w">  </span><span class="s">Henger</span><span class="nv"> </span><span class="s">sammen</span><span class="nv"> </span><span class="s">med</span><span class="nv"> </span><span class="s">den</span><span class="nv"> </span><span class="s">røde</span><span class="nv"> </span><span class="s">boksen</span><span class="nv"> </span><span class="s">Omsorgsrolle</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">skissen</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">den</span><span class="nv"> </span><span class="s">gule</span><span class="nv"> </span><span class="s">lappen</span><span class="nv"> </span><span class="s">«Hva</span>
-<span class="w">  </span><span class="s">med</span><span class="nv"> </span><span class="s">verge?».'</span>
-<span class="nt">notes</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'FORSLAG:</span><span class="nv"> </span><span class="s">Definisjonen</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">Claudes</span><span class="nv"> </span><span class="s">forslag.'</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'KILDE:</span><span class="nv"> </span><span class="s">utsnitt_av_modell.png</span><span class="nv"> </span><span class="s">(stiplet</span><span class="nv"> </span><span class="s">relasjon</span><span class="nv"> </span><span class="s">«er</span><span class="nv"> </span><span class="s">foresatt</span><span class="nv"> </span><span class="s">for»</span><span class="nv"> </span><span class="s">mellom</span><span class="nv"> </span><span class="s">fysiske</span>
-<span class="w">  </span><span class="s">personer).</span><span class="nv"> </span><span class="s">Beslutning</span><span class="nv"> </span><span class="s">34:</span><span class="nv"> </span><span class="s">modelleres</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">rolle</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">kjernen</span><span class="nv"> </span><span class="s">fordi</span><span class="nv"> </span><span class="s">rollen</span><span class="nv"> </span><span class="s">har</span><span class="nv"> </span><span class="s">egne</span><span class="nv"> </span><span class="s">opplysninger,</span>
-<span class="w">  </span><span class="s">som</span><span class="nv"> </span><span class="s">perioden.'</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Beslutning 34. Perioden arves fra formen for rolle.</span>
-<span class="nt">comments</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Personen som er foresatt, angis med «er rolle for», og barnet med «er foresatt for».</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">Perioden personen var foresatt for barnet, angis med dcterms:temporal.</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Personen som er føresett, vert gitt med «er rolle for», og barnet med «er føresett</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">for». Perioden personen var føresett for barnet, vert gitt med dcterms:temporal.</span>
-<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/kjerne</span>
+<span class="w">  </span><span class="s">med</span><span class="nv"> </span><span class="s">verge?».</span>
+
+<span class="w">  </span><span class="s">Personen</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">foresatt,</span><span class="nv"> </span><span class="s">angis</span><span class="nv"> </span><span class="s">med</span><span class="nv"> </span><span class="s">«er</span><span class="nv"> </span><span class="s">rolle</span><span class="nv"> </span><span class="s">for»,</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">barnet</span><span class="nv"> </span><span class="s">med</span><span class="nv"> </span><span class="s">«er</span><span class="nv"> </span><span class="s">foresatt</span><span class="nv"> </span><span class="s">for».</span>
+<span class="w">  </span><span class="s">Perioden</span><span class="nv"> </span><span class="s">personen</span><span class="nv"> </span><span class="s">var</span><span class="nv"> </span><span class="s">foresatt</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">barnet,</span><span class="nv"> </span><span class="s">angis</span><span class="nv"> </span><span class="s">med</span><span class="nv"> </span><span class="s">dcterms:temporal.</span>
+
+<span class="w">  </span><span class="s">Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">hvordan</span><span class="nv"> </span><span class="s">håndterer</span><span class="nv"> </span><span class="s">vi</span><span class="nv"> </span><span class="s">verge</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">andre</span><span class="nv"> </span><span class="s">omsorgsroller</span><span class="nv"> </span><span class="s">personer</span><span class="nv"> </span><span class="s">eller</span>
+<span class="w">  </span><span class="s">virksomheter</span><span class="nv"> </span><span class="s">kan</span><span class="nv"> </span><span class="s">ha</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">barn</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">personer?</span>
+
+<span class="w">  </span><span class="s">Åpent</span><span class="nv"> </span><span class="s">spørsmål:</span><span class="nv"> </span><span class="s">kan</span><span class="nv"> </span><span class="s">organisasjon</span><span class="nv"> </span><span class="s">også</span><span class="nv"> </span><span class="s">være</span><span class="nv"> </span><span class="s">foresatt</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">barn?'</span>
+<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/kjerne</span>
 <span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">føresett</span><span class="p">:</span>
 <span class="w">    </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">føresett</span>
@@ -4368,10 +4375,6 @@
 <span class="nt">slot_usage</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">erRolleFor</span><span class="p">:</span>
 <span class="w">    </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">erRolleFor</span>
-<span class="w">    </span><span class="nt">todos</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">hvordan</span><span class="nv"> </span><span class="s">håndterer</span><span class="nv"> </span><span class="s">vi</span><span class="nv"> </span><span class="s">verge</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">andre</span><span class="nv"> </span><span class="s">omsorgsroller</span><span class="nv"> </span><span class="s">personer</span>
-<span class="w">      </span><span class="s">eller</span><span class="nv"> </span><span class="s">virksomheter</span><span class="nv"> </span><span class="s">kan</span><span class="nv"> </span><span class="s">ha</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">barn</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">personer?'</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'åpent</span><span class="nv"> </span><span class="s">spørsmål:</span><span class="nv"> </span><span class="s">kan</span><span class="nv"> </span><span class="s">organisasjon</span><span class="nv"> </span><span class="s">også</span><span class="nv"> </span><span class="s">være</span><span class="nv"> </span><span class="s">foresatt</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">barn?'</span>
 <span class="w">    </span><span class="nt">range</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">FysiskPerson</span>
 <span class="nt">attributes</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">erForesattFor</span><span class="p">:</span>
@@ -4385,10 +4388,10 @@
 <span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
 <span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Indicates the child to whom the role applies.</span>
 <span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">er foresatt for</span>
-<span class="w">    </span><span class="nt">notes</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
 <span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'KILDE:</span><span class="nv"> </span><span class="s">utsnitt_av_modell.png</span><span class="nv"> </span><span class="s">(relasjonen</span><span class="nv"> </span><span class="s">«er</span><span class="nv"> </span><span class="s">foresatt</span><span class="nv"> </span><span class="s">for»).</span><span class="nv"> </span><span class="s">Beslutning</span><span class="nv"> </span><span class="s">34.</span>
 <span class="w">      </span><span class="s">FORSLAG:</span><span class="nv"> </span><span class="s">Definisjonen</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">Claudes</span><span class="nv"> </span><span class="s">forslag.'</span>
-<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/kjerne</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/kjerne</span>
 <span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">      </span><span class="nt">er føresett for</span><span class="p">:</span>
 <span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">er føresett for</span>
@@ -4416,17 +4419,9 @@
 <span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
 <span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Indicates the agent that holds the role.</span>
 <span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">er rolle for</span>
-<span class="w">    </span><span class="nt">todos</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">hvordan</span><span class="nv"> </span><span class="s">håndterer</span><span class="nv"> </span><span class="s">vi</span><span class="nv"> </span><span class="s">verge</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">andre</span><span class="nv"> </span><span class="s">omsorgsroller</span><span class="nv"> </span><span class="s">personer</span>
-<span class="w">      </span><span class="s">eller</span><span class="nv"> </span><span class="s">virksomheter</span><span class="nv"> </span><span class="s">kan</span><span class="nv"> </span><span class="s">ha</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">barn</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">personer?'</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'åpent</span><span class="nv"> </span><span class="s">spørsmål:</span><span class="nv"> </span><span class="s">kan</span><span class="nv"> </span><span class="s">organisasjon</span><span class="nv"> </span><span class="s">også</span><span class="nv"> </span><span class="s">være</span><span class="nv"> </span><span class="s">foresatt</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">barn?'</span>
-<span class="w">    </span><span class="nt">notes</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'FORSLAG:</span><span class="nv"> </span><span class="s">Definisjonen</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">Claudes</span><span class="nv"> </span><span class="s">forslag.'</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'KILDE:</span><span class="nv"> </span><span class="s">utsnitt_av_modell.png</span><span class="nv"> </span><span class="s">(relasjonen</span><span class="nv"> </span><span class="s">«er</span><span class="nv"> </span><span class="s">rolle</span><span class="nv"> </span><span class="s">for»</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">Ansatt</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">Deltaker</span>
-<span class="w">      </span><span class="s">til</span><span class="nv"> </span><span class="s">Fysisk</span><span class="nv"> </span><span class="s">person).'</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Beslutning</span><span class="nv"> </span><span class="s">39:</span><span class="nv"> </span><span class="s">Kravet</span><span class="nv"> </span><span class="s">fungerer</span><span class="nv"> </span><span class="s">når</span><span class="nv"> </span><span class="s">kjernen</span><span class="nv"> </span><span class="s">lastes</span><span class="nv"> </span><span class="s">inn</span><span class="nv"> </span><span class="s">ved</span><span class="nv"> </span><span class="s">validering,</span><span class="nv"> </span><span class="s">fordi</span>
-<span class="w">      </span><span class="s">kjernen</span><span class="nv"> </span><span class="s">sier</span><span class="nv"> </span><span class="s">at</span><span class="nv"> </span><span class="s">person:Person</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">org:Organization</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">underklasser</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">foaf:Agent.'</span>
-<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/kjerne</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Hva</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">relasjonen</span><span class="nv"> </span><span class="s">hete,</span><span class="nv"> </span><span class="s">«er</span><span class="nv"> </span><span class="s">rolle</span><span class="nv"> </span><span class="s">for»</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">«innehas</span><span class="nv"> </span><span class="s">av»?'</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/kjerne</span>
 <span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">      </span><span class="nt">er rolle for</span><span class="p">:</span>
 <span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">er rolle for</span>
@@ -4454,10 +4449,10 @@
 <span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
 <span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">The period for which the role applies.</span>
 <span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">periode</span>
-<span class="w">    </span><span class="nt">notes</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
 <span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'FORSLAG:</span><span class="nv"> </span><span class="s">Gjenbruk</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">dcterms:temporal</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">rollens</span><span class="nv"> </span><span class="s">periode</span><span class="nv"> </span><span class="s">(beslutning</span><span class="nv"> </span><span class="s">18:</span><span class="nv"> </span><span class="s">roller</span>
 <span class="w">      </span><span class="s">har</span><span class="nv"> </span><span class="s">perioder).'</span>
-<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/kjerne</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/kjerne</span>
 <span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">      </span><span class="nt">periode</span><span class="p">:</span>
 <span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">periode</span>

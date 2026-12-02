@@ -2059,9 +2059,9 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#todos" class="md-nav__link">
+  <a href="#comments" class="md-nav__link">
     <span class="md-ellipsis">
-      TODOs
+      Comments
     </span>
   </a>
   
@@ -4042,9 +4042,9 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#todos" class="md-nav__link">
+  <a href="#comments" class="md-nav__link">
     <span class="md-ellipsis">
-      TODOs
+      Comments
     </span>
   </a>
   
@@ -4134,7 +4134,7 @@
 
 <h1 id="class-ansatt-ansatt">Class: ansatt (Ansatt)</h1>
 <p><em>Rolle som en fysisk person har i kraft av et ansettelsesforhold.</em></p>
-<p>URI: <a href="https://example.com/opplaering/class/Ansatt">opplaering:class/Ansatt</a></p>
+<p>URI: <a href="https://samt-bu.no/models/opplaering/class/Ansatt">opplaering:class/Ansatt</a></p>
 <pre class="mermaid"><code> classDiagram
     class Ansatt
     click Ansatt href "../../classes/Ansatt/"
@@ -4232,14 +4232,16 @@
 </tr>
 </tbody>
 </table>
-<h2 id="todos">TODOs</h2>
+<h2 id="comments">Comments</h2>
 <ul>
-<li>Åpen beslutning: Skal relasjonen peke på arbeidsgiver eller arbeidssted? For en lærer i en kommunal skole er arbeidsgiver kommunen (juridisk enhet), mens arbeidsstedet er skolen (oppvekstvirksomhet). Skissen peker på oppvekstvirksomhet. Trengs begge?</li>
+<li>Subklasse av org:Membership (W3C ORG), fordi et ansettelsesforhold er et medlemskap i en organisasjon.
+Relasjonen fra Ansatt til Oppvekstvirksomhet heter foreløpig «arbeidsgiver» og peker på org:organization (beslutning 35).
+Åpen beslutning Skal relasjonen peke på arbeidsgiver eller arbeidssted? For en lærer i en kommunal skole er arbeidsgiver kommunen (juridisk enhet), mens arbeidsstedet er skolen (oppvekstvirksomhet). Skissen peker på oppvekstvirksomhet. Trengs begge? Vi en oppvekstvirksomhet alltid være en juridisk enhet?</li>
 </ul>
 <h2 id="identifier-and-mapping-information">Identifier and Mapping Information</h2>
 <h3 id="schema-source">Schema Source</h3>
 <ul>
-<li>from schema: https://example.com/opplaering</li>
+<li>from schema: https://samt-bu.no/models/opplaering</li>
 </ul>
 <h2 id="mappings">Mappings</h2>
 <table>
@@ -4275,60 +4277,18 @@
 <span class="w">    </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
 <span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Role that a natural person holds by virtue of an employment relationship.</span>
 <span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ansatt</span>
-<span class="nt">todos</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Skal</span><span class="nv"> </span><span class="s">relasjonen</span><span class="nv"> </span><span class="s">peke</span><span class="nv"> </span><span class="s">på</span><span class="nv"> </span><span class="s">arbeidsgiver</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">arbeidssted?</span><span class="nv"> </span><span class="s">For</span><span class="nv"> </span><span class="s">en</span>
-<span class="w">  </span><span class="s">lærer</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">kommunal</span><span class="nv"> </span><span class="s">skole</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">arbeidsgiver</span><span class="nv"> </span><span class="s">kommunen</span><span class="nv"> </span><span class="s">(juridisk</span><span class="nv"> </span><span class="s">enhet),</span><span class="nv"> </span><span class="s">mens</span><span class="nv"> </span><span class="s">arbeidsstedet</span>
-<span class="w">  </span><span class="s">er</span><span class="nv"> </span><span class="s">skolen</span><span class="nv"> </span><span class="s">(oppvekstvirksomhet).</span><span class="nv"> </span><span class="s">Skissen</span><span class="nv"> </span><span class="s">peker</span><span class="nv"> </span><span class="s">på</span><span class="nv"> </span><span class="s">oppvekstvirksomhet.</span><span class="nv"> </span><span class="s">Trengs</span><span class="nv"> </span><span class="s">begge?'</span>
-<span class="nt">notes</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'EKSTERNT:</span><span class="nv"> </span><span class="s">Subklasse</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">org:Membership</span><span class="nv"> </span><span class="s">(W3C</span><span class="nv"> </span><span class="s">ORG),</span><span class="nv"> </span><span class="s">fordi</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">ansettelsesforhold</span><span class="nv"> </span><span class="s">er</span>
-<span class="w">  </span><span class="s">et</span><span class="nv"> </span><span class="s">medlemskap</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">organisasjon.'</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Relasjonen fra Ansatt til Oppvekstvirksomhet heter foreløpig «arbeidsgiver» og uttrykkes</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">med org:organization (beslutning 35).</span>
-<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/opplaering</span>
-<span class="nt">structured_aliases</span><span class="p">:</span>
-<span class="w">  </span><span class="nt">tilsett</span><span class="p">:</span>
-<span class="w">    </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">tilsett</span>
-<span class="w">    </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
-<span class="w">    </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
-<span class="w">  </span><span class="nt">employee</span><span class="p">:</span>
-<span class="w">    </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">employee</span>
-<span class="w">    </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
-<span class="w">    </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
-<span class="nt">is_a</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Rolle</span>
-<span class="nt">mixins</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Medlemskap</span>
-<span class="nt">slots</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">utfører</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">arbeidsgiver</span>
-<span class="nt">slot_usage</span><span class="p">:</span>
-<span class="w">  </span><span class="nt">erRolleFor</span><span class="p">:</span>
-<span class="w">    </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">erRolleFor</span>
-<span class="w">    </span><span class="nt">range</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">FysiskPerson</span>
-</code></pre></div>
-</details>
+<span class="nt">comments</span><span class="p">:</span>
+<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Subklasse</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">org:Membership</span><span class="nv"> </span><span class="s">(W3C</span><span class="nv"> </span><span class="s">ORG),</span><span class="nv"> </span><span class="s">fordi</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">ansettelsesforhold</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">medlemskap</span>
+<span class="w">  </span><span class="s">i</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">organisasjon.</span>
 
-<h3 id="induced">Induced</h3>
-<details>
-<div class="highlight"><pre><span></span><code><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Ansatt</span>
-<span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Rolle som en fysisk person har i kraft av et ansettelsesforhold.</span>
-<span class="nt">alt_descriptions</span><span class="p">:</span>
-<span class="w">  </span><span class="nt">nn</span><span class="p">:</span>
-<span class="w">    </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
-<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Rolle som ein fysisk person har i kraft av eit tilsetjingsforhold.</span>
-<span class="w">  </span><span class="nt">en</span><span class="p">:</span>
-<span class="w">    </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
-<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Role that a natural person holds by virtue of an employment relationship.</span>
-<span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ansatt</span>
-<span class="nt">todos</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Skal</span><span class="nv"> </span><span class="s">relasjonen</span><span class="nv"> </span><span class="s">peke</span><span class="nv"> </span><span class="s">på</span><span class="nv"> </span><span class="s">arbeidsgiver</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">arbeidssted?</span><span class="nv"> </span><span class="s">For</span><span class="nv"> </span><span class="s">en</span>
-<span class="w">  </span><span class="s">lærer</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">kommunal</span><span class="nv"> </span><span class="s">skole</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">arbeidsgiver</span><span class="nv"> </span><span class="s">kommunen</span><span class="nv"> </span><span class="s">(juridisk</span><span class="nv"> </span><span class="s">enhet),</span><span class="nv"> </span><span class="s">mens</span><span class="nv"> </span><span class="s">arbeidsstedet</span>
-<span class="w">  </span><span class="s">er</span><span class="nv"> </span><span class="s">skolen</span><span class="nv"> </span><span class="s">(oppvekstvirksomhet).</span><span class="nv"> </span><span class="s">Skissen</span><span class="nv"> </span><span class="s">peker</span><span class="nv"> </span><span class="s">på</span><span class="nv"> </span><span class="s">oppvekstvirksomhet.</span><span class="nv"> </span><span class="s">Trengs</span><span class="nv"> </span><span class="s">begge?'</span>
-<span class="nt">notes</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'EKSTERNT:</span><span class="nv"> </span><span class="s">Subklasse</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">org:Membership</span><span class="nv"> </span><span class="s">(W3C</span><span class="nv"> </span><span class="s">ORG),</span><span class="nv"> </span><span class="s">fordi</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">ansettelsesforhold</span><span class="nv"> </span><span class="s">er</span>
-<span class="w">  </span><span class="s">et</span><span class="nv"> </span><span class="s">medlemskap</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">organisasjon.'</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Relasjonen fra Ansatt til Oppvekstvirksomhet heter foreløpig «arbeidsgiver» og uttrykkes</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">med org:organization (beslutning 35).</span>
-<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/opplaering</span>
+<span class="w">  </span><span class="s">Relasjonen</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">Ansatt</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">Oppvekstvirksomhet</span><span class="nv"> </span><span class="s">heter</span><span class="nv"> </span><span class="s">foreløpig</span><span class="nv"> </span><span class="s">«arbeidsgiver»</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">peker</span>
+<span class="w">  </span><span class="s">på</span><span class="nv"> </span><span class="s">org:organization</span><span class="nv"> </span><span class="s">(beslutning</span><span class="nv"> </span><span class="s">35).</span>
+
+<span class="w">  </span><span class="s">Åpen</span><span class="nv"> </span><span class="s">beslutning</span><span class="nv"> </span><span class="s">Skal</span><span class="nv"> </span><span class="s">relasjonen</span><span class="nv"> </span><span class="s">peke</span><span class="nv"> </span><span class="s">på</span><span class="nv"> </span><span class="s">arbeidsgiver</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">arbeidssted?</span><span class="nv"> </span><span class="s">For</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">lærer</span>
+<span class="w">  </span><span class="s">i</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">kommunal</span><span class="nv"> </span><span class="s">skole</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">arbeidsgiver</span><span class="nv"> </span><span class="s">kommunen</span><span class="nv"> </span><span class="s">(juridisk</span><span class="nv"> </span><span class="s">enhet),</span><span class="nv"> </span><span class="s">mens</span><span class="nv"> </span><span class="s">arbeidsstedet</span>
+<span class="w">  </span><span class="s">er</span><span class="nv"> </span><span class="s">skolen</span><span class="nv"> </span><span class="s">(oppvekstvirksomhet).</span><span class="nv"> </span><span class="s">Skissen</span><span class="nv"> </span><span class="s">peker</span><span class="nv"> </span><span class="s">på</span><span class="nv"> </span><span class="s">oppvekstvirksomhet.</span><span class="nv"> </span><span class="s">Trengs</span><span class="nv"> </span><span class="s">begge?</span>
+<span class="w">  </span><span class="s">Vi</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">oppvekstvirksomhet</span><span class="nv"> </span><span class="s">alltid</span><span class="nv"> </span><span class="s">være</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">juridisk</span><span class="nv"> </span><span class="s">enhet?'</span>
+<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/opplaering</span>
 <span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">tilsett</span><span class="p">:</span>
 <span class="w">    </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">tilsett</span>
@@ -4357,7 +4317,108 @@
 <span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
 <span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Indicates an educational offering that an employee carries out.</span>
 <span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">utfører</span>
-<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/opplaering</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/opplaering</span>
+<span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">utfører</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">utfører</span>
+<span class="w">        </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">        </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">      </span><span class="nt">performs</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">performs</span>
+<span class="w">        </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">        </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="w">    </span><span class="nt">rank</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">1000</span>
+<span class="w">    </span><span class="nt">domain_of</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Ansatt</span>
+<span class="w">    </span><span class="nt">range</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">PedagogiskTilbud</span>
+<span class="w">    </span><span class="nt">multivalued</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+<span class="w">  </span><span class="nt">arbeidsgiver</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">arbeidsgiver</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Organisasjonen den ansatte er ansatt i.</span>
+<span class="w">    </span><span class="nt">alt_descriptions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">nn</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Organisasjonen den tilsette er tilsett i.</span>
+<span class="w">      </span><span class="nt">en</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">The organisation in which the employee is employed.</span>
+<span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">arbeidsgiver</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">relasjonen</span><span class="nv"> </span><span class="s">peke</span><span class="nv"> </span><span class="s">på</span><span class="nv"> </span><span class="s">arbeidsgiver</span><span class="nv"> </span><span class="s">(ofte</span><span class="nv"> </span><span class="s">kommunen,</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">juridisk</span>
+<span class="w">      </span><span class="s">enhet)</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">arbeidssted</span><span class="nv"> </span><span class="s">(skolen,</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">oppvekstvirksomhet)?</span><span class="nv"> </span><span class="s">Verdien</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">derfor</span>
+<span class="w">      </span><span class="s">foreløpig</span><span class="nv"> </span><span class="s">bare</span><span class="nv"> </span><span class="s">krevd</span><span class="nv"> </span><span class="s">å</span><span class="nv"> </span><span class="s">være</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">org:Organization.'</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/opplaering</span>
+<span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">arbeidsgjevar</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">arbeidsgjevar</span>
+<span class="w">        </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">        </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">      </span><span class="nt">employer</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">employer</span>
+<span class="w">        </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">        </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="w">    </span><span class="nt">rank</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">1000</span>
+<span class="w">    </span><span class="nt">slot_uri</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">org:organization</span>
+<span class="w">    </span><span class="nt">domain_of</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Ansatt</span>
+<span class="w">    </span><span class="nt">range</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Virksomhet</span>
+<span class="w">    </span><span class="nt">multivalued</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+</code></pre></div>
+</details>
+
+<h3 id="induced">Induced</h3>
+<details>
+<div class="highlight"><pre><span></span><code><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Ansatt</span>
+<span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Rolle som en fysisk person har i kraft av et ansettelsesforhold.</span>
+<span class="nt">alt_descriptions</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">nn</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Rolle som ein fysisk person har i kraft av eit tilsetjingsforhold.</span>
+<span class="w">  </span><span class="nt">en</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Role that a natural person holds by virtue of an employment relationship.</span>
+<span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">ansatt</span>
+<span class="nt">comments</span><span class="p">:</span>
+<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Subklasse</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">org:Membership</span><span class="nv"> </span><span class="s">(W3C</span><span class="nv"> </span><span class="s">ORG),</span><span class="nv"> </span><span class="s">fordi</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">ansettelsesforhold</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">medlemskap</span>
+<span class="w">  </span><span class="s">i</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">organisasjon.</span>
+
+<span class="w">  </span><span class="s">Relasjonen</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">Ansatt</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">Oppvekstvirksomhet</span><span class="nv"> </span><span class="s">heter</span><span class="nv"> </span><span class="s">foreløpig</span><span class="nv"> </span><span class="s">«arbeidsgiver»</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">peker</span>
+<span class="w">  </span><span class="s">på</span><span class="nv"> </span><span class="s">org:organization</span><span class="nv"> </span><span class="s">(beslutning</span><span class="nv"> </span><span class="s">35).</span>
+
+<span class="w">  </span><span class="s">Åpen</span><span class="nv"> </span><span class="s">beslutning</span><span class="nv"> </span><span class="s">Skal</span><span class="nv"> </span><span class="s">relasjonen</span><span class="nv"> </span><span class="s">peke</span><span class="nv"> </span><span class="s">på</span><span class="nv"> </span><span class="s">arbeidsgiver</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">arbeidssted?</span><span class="nv"> </span><span class="s">For</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">lærer</span>
+<span class="w">  </span><span class="s">i</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">kommunal</span><span class="nv"> </span><span class="s">skole</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">arbeidsgiver</span><span class="nv"> </span><span class="s">kommunen</span><span class="nv"> </span><span class="s">(juridisk</span><span class="nv"> </span><span class="s">enhet),</span><span class="nv"> </span><span class="s">mens</span><span class="nv"> </span><span class="s">arbeidsstedet</span>
+<span class="w">  </span><span class="s">er</span><span class="nv"> </span><span class="s">skolen</span><span class="nv"> </span><span class="s">(oppvekstvirksomhet).</span><span class="nv"> </span><span class="s">Skissen</span><span class="nv"> </span><span class="s">peker</span><span class="nv"> </span><span class="s">på</span><span class="nv"> </span><span class="s">oppvekstvirksomhet.</span><span class="nv"> </span><span class="s">Trengs</span><span class="nv"> </span><span class="s">begge?</span>
+<span class="w">  </span><span class="s">Vi</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">oppvekstvirksomhet</span><span class="nv"> </span><span class="s">alltid</span><span class="nv"> </span><span class="s">være</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">juridisk</span><span class="nv"> </span><span class="s">enhet?'</span>
+<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/opplaering</span>
+<span class="nt">structured_aliases</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">tilsett</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">tilsett</span>
+<span class="w">    </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">    </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">  </span><span class="nt">employee</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">employee</span>
+<span class="w">    </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">    </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="nt">is_a</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Rolle</span>
+<span class="nt">mixins</span><span class="p">:</span>
+<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Medlemskap</span>
+<span class="nt">slot_usage</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">erRolleFor</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">erRolleFor</span>
+<span class="w">    </span><span class="nt">range</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">FysiskPerson</span>
+<span class="nt">attributes</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">utfører</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">utfører</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Angir et pedagogisk tilbud som en ansatt gjennomfører.</span>
+<span class="w">    </span><span class="nt">alt_descriptions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">nn</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Angir eit pedagogisk tilbod som ein tilsett gjennomfører.</span>
+<span class="w">      </span><span class="nt">en</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Indicates an educational offering that an employee carries out.</span>
+<span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">utfører</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/opplaering</span>
 <span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">      </span><span class="nt">utfører</span><span class="p">:</span>
 <span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">utfører</span>
@@ -4385,13 +4446,11 @@
 <span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
 <span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">The organisation in which the employee is employed.</span>
 <span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">arbeidsgiver</span>
-<span class="w">    </span><span class="nt">todos</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Skal</span><span class="nv"> </span><span class="s">relasjonen</span><span class="nv"> </span><span class="s">peke</span><span class="nv"> </span><span class="s">på</span><span class="nv"> </span><span class="s">arbeidsgiver</span><span class="nv"> </span><span class="s">(ofte</span><span class="nv"> </span><span class="s">kommunen,</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">juridisk</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">relasjonen</span><span class="nv"> </span><span class="s">peke</span><span class="nv"> </span><span class="s">på</span><span class="nv"> </span><span class="s">arbeidsgiver</span><span class="nv"> </span><span class="s">(ofte</span><span class="nv"> </span><span class="s">kommunen,</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">juridisk</span>
 <span class="w">      </span><span class="s">enhet)</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">arbeidssted</span><span class="nv"> </span><span class="s">(skolen,</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">oppvekstvirksomhet)?</span><span class="nv"> </span><span class="s">Verdien</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">derfor</span>
 <span class="w">      </span><span class="s">foreløpig</span><span class="nv"> </span><span class="s">bare</span><span class="nv"> </span><span class="s">krevd</span><span class="nv"> </span><span class="s">å</span><span class="nv"> </span><span class="s">være</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">org:Organization.'</span>
-<span class="w">    </span><span class="nt">notes</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">org:organization (W3C ORG). Beslutning 35.</span>
-<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/opplaering</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/opplaering</span>
 <span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">      </span><span class="nt">arbeidsgjevar</span><span class="p">:</span>
 <span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">arbeidsgjevar</span>
@@ -4420,16 +4479,9 @@
 <span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
 <span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Indicates the agent that holds the role.</span>
 <span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">er rolle for</span>
-<span class="w">    </span><span class="nt">todos</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning</span><span class="nv"> </span><span class="s">(gul</span><span class="nv"> </span><span class="s">lapp</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">skissen):</span><span class="nv"> </span><span class="s">Hva</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">relasjonen</span><span class="nv"> </span><span class="s">hete,</span><span class="nv"> </span><span class="s">«er</span><span class="nv"> </span><span class="s">rolle</span><span class="nv"> </span><span class="s">for»</span>
-<span class="w">      </span><span class="s">eller</span><span class="nv"> </span><span class="s">«innehas</span><span class="nv"> </span><span class="s">av»?'</span>
-<span class="w">    </span><span class="nt">notes</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'FORSLAG:</span><span class="nv"> </span><span class="s">Definisjonen</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">Claudes</span><span class="nv"> </span><span class="s">forslag.'</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'KILDE:</span><span class="nv"> </span><span class="s">utsnitt_av_modell.png</span><span class="nv"> </span><span class="s">(relasjonen</span><span class="nv"> </span><span class="s">«er</span><span class="nv"> </span><span class="s">rolle</span><span class="nv"> </span><span class="s">for»</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">Ansatt</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">Deltaker</span>
-<span class="w">      </span><span class="s">til</span><span class="nv"> </span><span class="s">Fysisk</span><span class="nv"> </span><span class="s">person).'</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Beslutning</span><span class="nv"> </span><span class="s">39:</span><span class="nv"> </span><span class="s">Kravet</span><span class="nv"> </span><span class="s">fungerer</span><span class="nv"> </span><span class="s">når</span><span class="nv"> </span><span class="s">kjernen</span><span class="nv"> </span><span class="s">lastes</span><span class="nv"> </span><span class="s">inn</span><span class="nv"> </span><span class="s">ved</span><span class="nv"> </span><span class="s">validering,</span><span class="nv"> </span><span class="s">fordi</span>
-<span class="w">      </span><span class="s">kjernen</span><span class="nv"> </span><span class="s">sier</span><span class="nv"> </span><span class="s">at</span><span class="nv"> </span><span class="s">person:Person</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">org:Organization</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">underklasser</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">foaf:Agent.'</span>
-<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/opplaering</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Hva</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">relasjonen</span><span class="nv"> </span><span class="s">hete,</span><span class="nv"> </span><span class="s">«er</span><span class="nv"> </span><span class="s">rolle</span><span class="nv"> </span><span class="s">for»</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">«innehas</span><span class="nv"> </span><span class="s">av»?'</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/opplaering</span>
 <span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">      </span><span class="nt">er rolle for</span><span class="p">:</span>
 <span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">er rolle for</span>
@@ -4457,10 +4509,10 @@
 <span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
 <span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">The period for which the role applies.</span>
 <span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">periode</span>
-<span class="w">    </span><span class="nt">notes</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
 <span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'FORSLAG:</span><span class="nv"> </span><span class="s">Gjenbruk</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">dcterms:temporal</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">rollens</span><span class="nv"> </span><span class="s">periode</span><span class="nv"> </span><span class="s">(beslutning</span><span class="nv"> </span><span class="s">18:</span><span class="nv"> </span><span class="s">roller</span>
 <span class="w">      </span><span class="s">har</span><span class="nv"> </span><span class="s">perioder).'</span>
-<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/opplaering</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/kjerne</span>
 <span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">      </span><span class="nt">periode</span><span class="p">:</span>
 <span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">periode</span>

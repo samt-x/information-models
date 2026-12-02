@@ -2114,9 +2114,9 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#todos" class="md-nav__link">
+  <a href="#comments" class="md-nav__link">
     <span class="md-ellipsis">
-      TODOs
+      Comments
     </span>
   </a>
   
@@ -4060,9 +4060,9 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#todos" class="md-nav__link">
+  <a href="#comments" class="md-nav__link">
     <span class="md-ellipsis">
-      TODOs
+      Comments
     </span>
   </a>
   
@@ -4152,7 +4152,7 @@
 
 <h1 id="class-deltaker-deltaker">Class: deltaker (Deltaker)</h1>
 <p><em>Rolle som en fysisk person har når han eller hun deltar i et pedagogisk tilbud.</em></p>
-<p>URI: <a href="https://example.com/opplaering/class/Deltaker">opplaering:class/Deltaker</a></p>
+<p>URI: <a href="https://samt-bu.no/models/opplaering/class/Deltaker">opplaering:class/Deltaker</a></p>
 <pre class="mermaid"><code> classDiagram
     class Deltaker
     click Deltaker href "../../classes/Deltaker/"
@@ -4267,14 +4267,16 @@
 </tr>
 </tbody>
 </table>
-<h2 id="todos">TODOs</h2>
+<h2 id="comments">Comments</h2>
 <ul>
+<li>FORSLAG: closeMatch mot elm:LearningActivity (ELM 3.2.0), definert som «enhver handling, pågående eller fullført, som kan føre til tilegnelse av kunnskap, ferdigheter eller ansvar og selvstendighet». I ELM er den en påstand (Claim) om en person, mens Deltaker er en rolle; derfor closeMatch og ikke subklasse. Beslutning 37.</li>
+<li>FORSLAG: En plass, for eksempel en skoleplass, uttrykkes som at personen er deltaker i et pedagogisk tilbud i en periode, ikke som et eget tilbud.</li>
 <li>Åpen beslutning: Burde opplaering:oppnår peke fra person i stedet for rollen deltaker? Det bryter i så fall med prinsipp om at relasjoner ikke bør vise fra topp-modellens klasser</li>
 </ul>
 <h2 id="identifier-and-mapping-information">Identifier and Mapping Information</h2>
 <h3 id="schema-source">Schema Source</h3>
 <ul>
-<li>from schema: https://example.com/opplaering</li>
+<li>from schema: https://samt-bu.no/models/opplaering</li>
 </ul>
 <h2 id="mappings">Mappings</h2>
 <table>
@@ -4317,71 +4319,17 @@
 <span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Role that a natural person holds when participating in an educational</span>
 <span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">offering.</span>
 <span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">deltaker</span>
-<span class="nt">todos</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Burde</span><span class="nv"> </span><span class="s">opplaering:oppnår</span><span class="nv"> </span><span class="s">peke</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">person</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">stedet</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">rollen</span><span class="nv"> </span><span class="s">deltaker?</span>
-<span class="w">  </span><span class="s">Det</span><span class="nv"> </span><span class="s">bryter</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">så</span><span class="nv"> </span><span class="s">fall</span><span class="nv"> </span><span class="s">med</span><span class="nv"> </span><span class="s">prinsipp</span><span class="nv"> </span><span class="s">om</span><span class="nv"> </span><span class="s">at</span><span class="nv"> </span><span class="s">relasjoner</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">bør</span><span class="nv"> </span><span class="s">vise</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">topp-modellens</span>
-<span class="w">  </span><span class="s">klasser'</span>
-<span class="nt">notes</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'EKSTERNT:</span><span class="nv"> </span><span class="s">closeMatch</span><span class="nv"> </span><span class="s">mot</span><span class="nv"> </span><span class="s">elm:LearningActivity</span><span class="nv"> </span><span class="s">(ELM</span><span class="nv"> </span><span class="s">3.2.0),</span><span class="nv"> </span><span class="s">definert</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">«enhver</span>
+<span class="nt">comments</span><span class="p">:</span>
+<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'FORSLAG:</span><span class="nv"> </span><span class="s">closeMatch</span><span class="nv"> </span><span class="s">mot</span><span class="nv"> </span><span class="s">elm:LearningActivity</span><span class="nv"> </span><span class="s">(ELM</span><span class="nv"> </span><span class="s">3.2.0),</span><span class="nv"> </span><span class="s">definert</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">«enhver</span>
 <span class="w">  </span><span class="s">handling,</span><span class="nv"> </span><span class="s">pågående</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">fullført,</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">kan</span><span class="nv"> </span><span class="s">føre</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">tilegnelse</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">kunnskap,</span><span class="nv"> </span><span class="s">ferdigheter</span>
 <span class="w">  </span><span class="s">eller</span><span class="nv"> </span><span class="s">ansvar</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">selvstendighet».</span><span class="nv"> </span><span class="s">I</span><span class="nv"> </span><span class="s">ELM</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">den</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">påstand</span><span class="nv"> </span><span class="s">(Claim)</span><span class="nv"> </span><span class="s">om</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">person,</span><span class="nv"> </span><span class="s">mens</span>
 <span class="w">  </span><span class="s">Deltaker</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">rolle;</span><span class="nv"> </span><span class="s">derfor</span><span class="nv"> </span><span class="s">closeMatch</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">subklasse.</span><span class="nv"> </span><span class="s">Beslutning</span><span class="nv"> </span><span class="s">37.'</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'FORSLAG</span><span class="nv"> </span><span class="s">(beslutning</span><span class="nv"> </span><span class="s">29):</span><span class="nv"> </span><span class="s">En</span><span class="nv"> </span><span class="s">plass,</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">eksempel</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">skoleplass,</span><span class="nv"> </span><span class="s">uttrykkes</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">at</span>
-<span class="w">  </span><span class="s">personen</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">deltaker</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">pedagogisk</span><span class="nv"> </span><span class="s">tilbud</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">periode,</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">eget</span><span class="nv"> </span><span class="s">tilbud.'</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'KILDE:</span><span class="nv"> </span><span class="s">utsnitt_av_modell.png</span><span class="nv"> </span><span class="s">(Deltaker,</span><span class="nv"> </span><span class="s">«er</span><span class="nv"> </span><span class="s">rolle</span><span class="nv"> </span><span class="s">for»</span><span class="nv"> </span><span class="s">Fysisk</span><span class="nv"> </span><span class="s">person)</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">beslutning</span>
-<span class="w">  </span><span class="s">18.</span><span class="nv"> </span><span class="s">Relasjonen</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">Omsorgsrolle</span><span class="nv"> </span><span class="s">(rød</span><span class="nv"> </span><span class="s">boks)</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">utelatt.'</span>
-<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/opplaering</span>
-<span class="nt">structured_aliases</span><span class="p">:</span>
-<span class="w">  </span><span class="nt">deltakar</span><span class="p">:</span>
-<span class="w">    </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">deltakar</span>
-<span class="w">    </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
-<span class="w">    </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
-<span class="w">  </span><span class="nt">participant</span><span class="p">:</span>
-<span class="w">    </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">participant</span>
-<span class="w">    </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
-<span class="w">    </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
-<span class="nt">close_mappings</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">elm:LearningActivity</span>
-<span class="nt">is_a</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Rolle</span>
-<span class="nt">slots</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">påmeldt</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">oppnår</span>
-<span class="nt">slot_usage</span><span class="p">:</span>
-<span class="w">  </span><span class="nt">erRolleFor</span><span class="p">:</span>
-<span class="w">    </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">erRolleFor</span>
-<span class="w">    </span><span class="nt">range</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">FysiskPerson</span>
-</code></pre></div>
-</details>
-
-<h3 id="induced">Induced</h3>
-<details>
-<div class="highlight"><pre><span></span><code><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Deltaker</span>
-<span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Rolle som en fysisk person har når han eller hun deltar i et pedagogisk</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">tilbud.</span>
-<span class="nt">alt_descriptions</span><span class="p">:</span>
-<span class="w">  </span><span class="nt">nn</span><span class="p">:</span>
-<span class="w">    </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
-<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Rolle som ein fysisk person har når han eller ho deltek i eit pedagogisk</span>
-<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">tilbod.</span>
-<span class="w">  </span><span class="nt">en</span><span class="p">:</span>
-<span class="w">    </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
-<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Role that a natural person holds when participating in an educational</span>
-<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">offering.</span>
-<span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">deltaker</span>
-<span class="nt">todos</span><span class="p">:</span>
+<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'FORSLAG:</span><span class="nv"> </span><span class="s">En</span><span class="nv"> </span><span class="s">plass,</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">eksempel</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">skoleplass,</span><span class="nv"> </span><span class="s">uttrykkes</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">at</span><span class="nv"> </span><span class="s">personen</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">deltaker</span>
+<span class="w">  </span><span class="s">i</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">pedagogisk</span><span class="nv"> </span><span class="s">tilbud</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">periode,</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">eget</span><span class="nv"> </span><span class="s">tilbud.'</span>
 <span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Burde</span><span class="nv"> </span><span class="s">opplaering:oppnår</span><span class="nv"> </span><span class="s">peke</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">person</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">stedet</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">rollen</span><span class="nv"> </span><span class="s">deltaker?</span>
 <span class="w">  </span><span class="s">Det</span><span class="nv"> </span><span class="s">bryter</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">så</span><span class="nv"> </span><span class="s">fall</span><span class="nv"> </span><span class="s">med</span><span class="nv"> </span><span class="s">prinsipp</span><span class="nv"> </span><span class="s">om</span><span class="nv"> </span><span class="s">at</span><span class="nv"> </span><span class="s">relasjoner</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">bør</span><span class="nv"> </span><span class="s">vise</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">topp-modellens</span>
 <span class="w">  </span><span class="s">klasser'</span>
-<span class="nt">notes</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'EKSTERNT:</span><span class="nv"> </span><span class="s">closeMatch</span><span class="nv"> </span><span class="s">mot</span><span class="nv"> </span><span class="s">elm:LearningActivity</span><span class="nv"> </span><span class="s">(ELM</span><span class="nv"> </span><span class="s">3.2.0),</span><span class="nv"> </span><span class="s">definert</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">«enhver</span>
-<span class="w">  </span><span class="s">handling,</span><span class="nv"> </span><span class="s">pågående</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">fullført,</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">kan</span><span class="nv"> </span><span class="s">føre</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">tilegnelse</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">kunnskap,</span><span class="nv"> </span><span class="s">ferdigheter</span>
-<span class="w">  </span><span class="s">eller</span><span class="nv"> </span><span class="s">ansvar</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">selvstendighet».</span><span class="nv"> </span><span class="s">I</span><span class="nv"> </span><span class="s">ELM</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">den</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">påstand</span><span class="nv"> </span><span class="s">(Claim)</span><span class="nv"> </span><span class="s">om</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">person,</span><span class="nv"> </span><span class="s">mens</span>
-<span class="w">  </span><span class="s">Deltaker</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">rolle;</span><span class="nv"> </span><span class="s">derfor</span><span class="nv"> </span><span class="s">closeMatch</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">subklasse.</span><span class="nv"> </span><span class="s">Beslutning</span><span class="nv"> </span><span class="s">37.'</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'FORSLAG</span><span class="nv"> </span><span class="s">(beslutning</span><span class="nv"> </span><span class="s">29):</span><span class="nv"> </span><span class="s">En</span><span class="nv"> </span><span class="s">plass,</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">eksempel</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">skoleplass,</span><span class="nv"> </span><span class="s">uttrykkes</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">at</span>
-<span class="w">  </span><span class="s">personen</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">deltaker</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">pedagogisk</span><span class="nv"> </span><span class="s">tilbud</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">periode,</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">eget</span><span class="nv"> </span><span class="s">tilbud.'</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'KILDE:</span><span class="nv"> </span><span class="s">utsnitt_av_modell.png</span><span class="nv"> </span><span class="s">(Deltaker,</span><span class="nv"> </span><span class="s">«er</span><span class="nv"> </span><span class="s">rolle</span><span class="nv"> </span><span class="s">for»</span><span class="nv"> </span><span class="s">Fysisk</span><span class="nv"> </span><span class="s">person)</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">beslutning</span>
-<span class="w">  </span><span class="s">18.</span><span class="nv"> </span><span class="s">Relasjonen</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">Omsorgsrolle</span><span class="nv"> </span><span class="s">(rød</span><span class="nv"> </span><span class="s">boks)</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">utelatt.'</span>
-<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/opplaering</span>
+<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/opplaering</span>
 <span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">deltakar</span><span class="p">:</span>
 <span class="w">    </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">deltakar</span>
@@ -4410,9 +4358,105 @@
 <span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
 <span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Indicates an educational offering in which a participant is enrolled.</span>
 <span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">påmeldt</span>
-<span class="w">    </span><span class="nt">notes</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'KILDE:</span><span class="nv"> </span><span class="s">utsnitt_av_modell.png</span><span class="nv"> </span><span class="s">(Deltaker</span><span class="nv"> </span><span class="s">påmeldt</span><span class="nv"> </span><span class="s">Pedagogisk</span><span class="nv"> </span><span class="s">tilbud).'</span>
-<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/opplaering</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/opplaering</span>
+<span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">påmeld</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">påmeld</span>
+<span class="w">        </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">        </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">      </span><span class="nt">enrolled in</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">enrolled in</span>
+<span class="w">        </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">        </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="w">    </span><span class="nt">rank</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">1000</span>
+<span class="w">    </span><span class="nt">domain_of</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Deltaker</span>
+<span class="w">    </span><span class="nt">range</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">PedagogiskTilbud</span>
+<span class="w">    </span><span class="nt">multivalued</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+<span class="w">  </span><span class="nt">oppnår</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">oppnår</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Angir et resultat som en deltaker har oppnådd.</span>
+<span class="w">    </span><span class="nt">alt_descriptions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">nn</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Angir eit resultat som ein deltakar har oppnådd.</span>
+<span class="w">      </span><span class="nt">en</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Indicates a result that a participant has achieved.</span>
+<span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">oppnår</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/opplaering</span>
+<span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">oppnår</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">oppnår</span>
+<span class="w">        </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">        </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">      </span><span class="nt">achieves</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">achieves</span>
+<span class="w">        </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">        </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="w">    </span><span class="nt">rank</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">1000</span>
+<span class="w">    </span><span class="nt">domain_of</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Deltaker</span>
+<span class="w">    </span><span class="nt">range</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Resultat</span>
+<span class="w">    </span><span class="nt">multivalued</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+</code></pre></div>
+</details>
+
+<h3 id="induced">Induced</h3>
+<details>
+<div class="highlight"><pre><span></span><code><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Deltaker</span>
+<span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Rolle som en fysisk person har når han eller hun deltar i et pedagogisk</span>
+<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">tilbud.</span>
+<span class="nt">alt_descriptions</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">nn</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Rolle som ein fysisk person har når han eller ho deltek i eit pedagogisk</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">tilbod.</span>
+<span class="w">  </span><span class="nt">en</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Role that a natural person holds when participating in an educational</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">offering.</span>
+<span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">deltaker</span>
+<span class="nt">comments</span><span class="p">:</span>
+<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'FORSLAG:</span><span class="nv"> </span><span class="s">closeMatch</span><span class="nv"> </span><span class="s">mot</span><span class="nv"> </span><span class="s">elm:LearningActivity</span><span class="nv"> </span><span class="s">(ELM</span><span class="nv"> </span><span class="s">3.2.0),</span><span class="nv"> </span><span class="s">definert</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">«enhver</span>
+<span class="w">  </span><span class="s">handling,</span><span class="nv"> </span><span class="s">pågående</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">fullført,</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">kan</span><span class="nv"> </span><span class="s">føre</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">tilegnelse</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">kunnskap,</span><span class="nv"> </span><span class="s">ferdigheter</span>
+<span class="w">  </span><span class="s">eller</span><span class="nv"> </span><span class="s">ansvar</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">selvstendighet».</span><span class="nv"> </span><span class="s">I</span><span class="nv"> </span><span class="s">ELM</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">den</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">påstand</span><span class="nv"> </span><span class="s">(Claim)</span><span class="nv"> </span><span class="s">om</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">person,</span><span class="nv"> </span><span class="s">mens</span>
+<span class="w">  </span><span class="s">Deltaker</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">rolle;</span><span class="nv"> </span><span class="s">derfor</span><span class="nv"> </span><span class="s">closeMatch</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">subklasse.</span><span class="nv"> </span><span class="s">Beslutning</span><span class="nv"> </span><span class="s">37.'</span>
+<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'FORSLAG:</span><span class="nv"> </span><span class="s">En</span><span class="nv"> </span><span class="s">plass,</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">eksempel</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">skoleplass,</span><span class="nv"> </span><span class="s">uttrykkes</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">at</span><span class="nv"> </span><span class="s">personen</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">deltaker</span>
+<span class="w">  </span><span class="s">i</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">pedagogisk</span><span class="nv"> </span><span class="s">tilbud</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">periode,</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">eget</span><span class="nv"> </span><span class="s">tilbud.'</span>
+<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Burde</span><span class="nv"> </span><span class="s">opplaering:oppnår</span><span class="nv"> </span><span class="s">peke</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">person</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">stedet</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">rollen</span><span class="nv"> </span><span class="s">deltaker?</span>
+<span class="w">  </span><span class="s">Det</span><span class="nv"> </span><span class="s">bryter</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">så</span><span class="nv"> </span><span class="s">fall</span><span class="nv"> </span><span class="s">med</span><span class="nv"> </span><span class="s">prinsipp</span><span class="nv"> </span><span class="s">om</span><span class="nv"> </span><span class="s">at</span><span class="nv"> </span><span class="s">relasjoner</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">bør</span><span class="nv"> </span><span class="s">vise</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">topp-modellens</span>
+<span class="w">  </span><span class="s">klasser'</span>
+<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/opplaering</span>
+<span class="nt">structured_aliases</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">deltakar</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">deltakar</span>
+<span class="w">    </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">    </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">  </span><span class="nt">participant</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">participant</span>
+<span class="w">    </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">    </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="nt">close_mappings</span><span class="p">:</span>
+<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">elm:LearningActivity</span>
+<span class="nt">is_a</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Rolle</span>
+<span class="nt">slot_usage</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">erRolleFor</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">erRolleFor</span>
+<span class="w">    </span><span class="nt">range</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">FysiskPerson</span>
+<span class="nt">attributes</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">påmeldt</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">påmeldt</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Angir et pedagogisk tilbud som en deltaker er meldt på.</span>
+<span class="w">    </span><span class="nt">alt_descriptions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">nn</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Angir eit pedagogisk tilbod som ein deltakar er meld på.</span>
+<span class="w">      </span><span class="nt">en</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Indicates an educational offering in which a participant is enrolled.</span>
+<span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">påmeldt</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/opplaering</span>
 <span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">      </span><span class="nt">påmeld</span><span class="p">:</span>
 <span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">påmeld</span>
@@ -4440,9 +4484,7 @@
 <span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
 <span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Indicates a result that a participant has achieved.</span>
 <span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">oppnår</span>
-<span class="w">    </span><span class="nt">notes</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'KILDE:</span><span class="nv"> </span><span class="s">utsnitt_av_modell.png</span><span class="nv"> </span><span class="s">(Deltaker</span><span class="nv"> </span><span class="s">oppnår</span><span class="nv"> </span><span class="s">Resultat).'</span>
-<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/opplaering</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/opplaering</span>
 <span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">      </span><span class="nt">oppnår</span><span class="p">:</span>
 <span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">oppnår</span>
@@ -4470,16 +4512,9 @@
 <span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
 <span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Indicates the agent that holds the role.</span>
 <span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">er rolle for</span>
-<span class="w">    </span><span class="nt">todos</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning</span><span class="nv"> </span><span class="s">(gul</span><span class="nv"> </span><span class="s">lapp</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">skissen):</span><span class="nv"> </span><span class="s">Hva</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">relasjonen</span><span class="nv"> </span><span class="s">hete,</span><span class="nv"> </span><span class="s">«er</span><span class="nv"> </span><span class="s">rolle</span><span class="nv"> </span><span class="s">for»</span>
-<span class="w">      </span><span class="s">eller</span><span class="nv"> </span><span class="s">«innehas</span><span class="nv"> </span><span class="s">av»?'</span>
-<span class="w">    </span><span class="nt">notes</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'FORSLAG:</span><span class="nv"> </span><span class="s">Definisjonen</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">Claudes</span><span class="nv"> </span><span class="s">forslag.'</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'KILDE:</span><span class="nv"> </span><span class="s">utsnitt_av_modell.png</span><span class="nv"> </span><span class="s">(relasjonen</span><span class="nv"> </span><span class="s">«er</span><span class="nv"> </span><span class="s">rolle</span><span class="nv"> </span><span class="s">for»</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">Ansatt</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">Deltaker</span>
-<span class="w">      </span><span class="s">til</span><span class="nv"> </span><span class="s">Fysisk</span><span class="nv"> </span><span class="s">person).'</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Beslutning</span><span class="nv"> </span><span class="s">39:</span><span class="nv"> </span><span class="s">Kravet</span><span class="nv"> </span><span class="s">fungerer</span><span class="nv"> </span><span class="s">når</span><span class="nv"> </span><span class="s">kjernen</span><span class="nv"> </span><span class="s">lastes</span><span class="nv"> </span><span class="s">inn</span><span class="nv"> </span><span class="s">ved</span><span class="nv"> </span><span class="s">validering,</span><span class="nv"> </span><span class="s">fordi</span>
-<span class="w">      </span><span class="s">kjernen</span><span class="nv"> </span><span class="s">sier</span><span class="nv"> </span><span class="s">at</span><span class="nv"> </span><span class="s">person:Person</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">org:Organization</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">underklasser</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">foaf:Agent.'</span>
-<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/opplaering</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Hva</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">relasjonen</span><span class="nv"> </span><span class="s">hete,</span><span class="nv"> </span><span class="s">«er</span><span class="nv"> </span><span class="s">rolle</span><span class="nv"> </span><span class="s">for»</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">«innehas</span><span class="nv"> </span><span class="s">av»?'</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/opplaering</span>
 <span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">      </span><span class="nt">er rolle for</span><span class="p">:</span>
 <span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">er rolle for</span>
@@ -4507,10 +4542,10 @@
 <span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
 <span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">The period for which the role applies.</span>
 <span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">periode</span>
-<span class="w">    </span><span class="nt">notes</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
 <span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'FORSLAG:</span><span class="nv"> </span><span class="s">Gjenbruk</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">dcterms:temporal</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">rollens</span><span class="nv"> </span><span class="s">periode</span><span class="nv"> </span><span class="s">(beslutning</span><span class="nv"> </span><span class="s">18:</span><span class="nv"> </span><span class="s">roller</span>
 <span class="w">      </span><span class="s">har</span><span class="nv"> </span><span class="s">perioder).'</span>
-<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/opplaering</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/kjerne</span>
 <span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">      </span><span class="nt">periode</span><span class="p">:</span>
 <span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">periode</span>

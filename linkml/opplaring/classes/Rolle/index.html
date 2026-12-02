@@ -2404,6 +2404,15 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#comments" class="md-nav__link">
+    <span class="md-ellipsis">
+      Comments
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#identifier-and-mapping-information" class="md-nav__link">
     <span class="md-ellipsis">
       Identifier and Mapping Information
@@ -4033,6 +4042,15 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#comments" class="md-nav__link">
+    <span class="md-ellipsis">
+      Comments
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#identifier-and-mapping-information" class="md-nav__link">
     <span class="md-ellipsis">
       Identifier and Mapping Information
@@ -4116,7 +4134,7 @@
 
 <h1 id="class-rolle-rolle">Class: rolle (Rolle)</h1>
 <p><em>Funksjon som en aktør har i en bestemt sammenheng i en avgrenset periode.</em></p>
-<p>URI: <a href="https://example.com/opplaering/class/Rolle">opplaering:class/Rolle</a></p>
+<p>URI: <a href="https://samt-bu.no/models/opplaering/class/Rolle">opplaering:class/Rolle</a></p>
 <pre class="mermaid"><code> classDiagram
     class Rolle
     click Rolle href "../../classes/Rolle/"
@@ -4184,10 +4202,15 @@
 </tr>
 </tbody>
 </table>
+<h2 id="comments">Comments</h2>
+<ul>
+<li>FORSLAG: Egen klasse fordi org:Membership krever en organisasjon som motpart, mens en deltakerrolle gjelder et pedagogisk tilbud. Derfor closeMatch, ikke subClassOf. Gjenbruksvalget skal revurderes før første produksjonsbruk
+I W3C ORG er org:Role en rolletype (f.eks. «rektor»), ikke en rolle en bestemt person har. org:Role kan brukes senere som kodeliste for rolletyper.</li>
+</ul>
 <h2 id="identifier-and-mapping-information">Identifier and Mapping Information</h2>
 <h3 id="schema-source">Schema Source</h3>
 <ul>
-<li>from schema: https://example.com/opplaering</li>
+<li>from schema: https://samt-bu.no/models/opplaering</li>
 </ul>
 <h2 id="mappings">Mappings</h2>
 <table>
@@ -4229,17 +4252,14 @@
 <span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Function that an agent holds in a particular context for a limited</span>
 <span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">period.</span>
 <span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">rolle</span>
-<span class="nt">notes</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'FORSLAG:</span><span class="nv"> </span><span class="s">Definisjonen</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">Claudes</span><span class="nv"> </span><span class="s">forslag.</span><span class="nv"> </span><span class="s">Egen</span><span class="nv"> </span><span class="s">klasse</span><span class="nv"> </span><span class="s">fordi</span><span class="nv"> </span><span class="s">org:Membership</span><span class="nv"> </span><span class="s">krever</span>
-<span class="w">  </span><span class="s">en</span><span class="nv"> </span><span class="s">organisasjon</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">motpart,</span><span class="nv"> </span><span class="s">mens</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">deltakerrolle</span><span class="nv"> </span><span class="s">gjelder</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">pedagogisk</span><span class="nv"> </span><span class="s">tilbud.</span>
-<span class="w">  </span><span class="s">Derfor</span><span class="nv"> </span><span class="s">closeMatch,</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">subClassOf.'</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Gjenbruksvalget skal revurderes før første produksjonsbruk.</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'KILDE:</span><span class="nv"> </span><span class="s">utsnitt_av_modell.png</span><span class="nv"> </span><span class="s">(boksen</span><span class="nv"> </span><span class="s">Rolle,</span><span class="nv"> </span><span class="s">blått</span><span class="nv"> </span><span class="s">område)</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">beslutning</span><span class="nv"> </span><span class="s">18</span><span class="nv"> </span><span class="s">(roller</span>
-<span class="w">  </span><span class="s">som</span><span class="nv"> </span><span class="s">egen</span><span class="nv"> </span><span class="s">ressurs).'</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Konflikt:</span><span class="nv"> </span><span class="s">Domene_utdanning_-_Egenskaper_per_klasse.xlsx</span><span class="nv"> </span><span class="s">peker</span><span class="nv"> </span><span class="s">på</span><span class="nv"> </span><span class="s">org:Role.</span><span class="nv"> </span><span class="s">I</span><span class="nv"> </span><span class="s">W3C</span>
-<span class="w">  </span><span class="s">ORG</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">org:Role</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">rolletype</span><span class="nv"> </span><span class="s">(f.eks.</span><span class="nv"> </span><span class="s">«rektor»),</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">rolle</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">bestemt</span><span class="nv"> </span><span class="s">person</span>
+<span class="nt">comments</span><span class="p">:</span>
+<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'FORSLAG:</span><span class="nv"> </span><span class="s">Egen</span><span class="nv"> </span><span class="s">klasse</span><span class="nv"> </span><span class="s">fordi</span><span class="nv"> </span><span class="s">org:Membership</span><span class="nv"> </span><span class="s">krever</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">organisasjon</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">motpart,</span><span class="nv"> </span><span class="s">mens</span>
+<span class="w">  </span><span class="s">en</span><span class="nv"> </span><span class="s">deltakerrolle</span><span class="nv"> </span><span class="s">gjelder</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">pedagogisk</span><span class="nv"> </span><span class="s">tilbud.</span><span class="nv"> </span><span class="s">Derfor</span><span class="nv"> </span><span class="s">closeMatch,</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">subClassOf.</span>
+<span class="w">  </span><span class="s">Gjenbruksvalget</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">revurderes</span><span class="nv"> </span><span class="s">før</span><span class="nv"> </span><span class="s">første</span><span class="nv"> </span><span class="s">produksjonsbruk</span>
+
+<span class="w">  </span><span class="s">I</span><span class="nv"> </span><span class="s">W3C</span><span class="nv"> </span><span class="s">ORG</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">org:Role</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">rolletype</span><span class="nv"> </span><span class="s">(f.eks.</span><span class="nv"> </span><span class="s">«rektor»),</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">rolle</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">bestemt</span><span class="nv"> </span><span class="s">person</span>
 <span class="w">  </span><span class="s">har.</span><span class="nv"> </span><span class="s">org:Role</span><span class="nv"> </span><span class="s">kan</span><span class="nv"> </span><span class="s">brukes</span><span class="nv"> </span><span class="s">senere</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">kodeliste</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">rolletyper.'</span>
-<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/opplaering</span>
+<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/opplaering</span>
 <span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://www.w3.org/TR/vocab-org/</span>
 <span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">rolle</span><span class="p">:</span>
@@ -4254,7 +4274,38 @@
 <span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">org:Membership</span>
 <span class="nt">slots</span><span class="p">:</span>
 <span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">erRolleFor</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">periode</span>
+<span class="nt">attributes</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">periode</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">periode</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Perioden rollen gjelder for.</span>
+<span class="w">    </span><span class="nt">alt_descriptions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">nn</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Perioden rolla gjeld for.</span>
+<span class="w">      </span><span class="nt">en</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">The period for which the role applies.</span>
+<span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">periode</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'FORSLAG:</span><span class="nv"> </span><span class="s">Gjenbruk</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">dcterms:temporal</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">rollens</span><span class="nv"> </span><span class="s">periode</span><span class="nv"> </span><span class="s">(beslutning</span><span class="nv"> </span><span class="s">18:</span><span class="nv"> </span><span class="s">roller</span>
+<span class="w">      </span><span class="s">har</span><span class="nv"> </span><span class="s">perioder).'</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/kjerne</span>
+<span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">periode</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">periode</span>
+<span class="w">        </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">        </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">      </span><span class="nt">period</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">period</span>
+<span class="w">        </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">        </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="w">    </span><span class="nt">rank</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">1000</span>
+<span class="w">    </span><span class="nt">slot_uri</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">dcterms:temporal</span>
+<span class="w">    </span><span class="nt">domain_of</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Rolle</span>
+<span class="w">    </span><span class="nt">range</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Periode</span>
+<span class="w">    </span><span class="nt">multivalued</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+<span class="w">    </span><span class="nt">inlined</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
 </code></pre></div>
 </details>
 
@@ -4272,17 +4323,14 @@
 <span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Function that an agent holds in a particular context for a limited</span>
 <span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">period.</span>
 <span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">rolle</span>
-<span class="nt">notes</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'FORSLAG:</span><span class="nv"> </span><span class="s">Definisjonen</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">Claudes</span><span class="nv"> </span><span class="s">forslag.</span><span class="nv"> </span><span class="s">Egen</span><span class="nv"> </span><span class="s">klasse</span><span class="nv"> </span><span class="s">fordi</span><span class="nv"> </span><span class="s">org:Membership</span><span class="nv"> </span><span class="s">krever</span>
-<span class="w">  </span><span class="s">en</span><span class="nv"> </span><span class="s">organisasjon</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">motpart,</span><span class="nv"> </span><span class="s">mens</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">deltakerrolle</span><span class="nv"> </span><span class="s">gjelder</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">pedagogisk</span><span class="nv"> </span><span class="s">tilbud.</span>
-<span class="w">  </span><span class="s">Derfor</span><span class="nv"> </span><span class="s">closeMatch,</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">subClassOf.'</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Gjenbruksvalget skal revurderes før første produksjonsbruk.</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'KILDE:</span><span class="nv"> </span><span class="s">utsnitt_av_modell.png</span><span class="nv"> </span><span class="s">(boksen</span><span class="nv"> </span><span class="s">Rolle,</span><span class="nv"> </span><span class="s">blått</span><span class="nv"> </span><span class="s">område)</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">beslutning</span><span class="nv"> </span><span class="s">18</span><span class="nv"> </span><span class="s">(roller</span>
-<span class="w">  </span><span class="s">som</span><span class="nv"> </span><span class="s">egen</span><span class="nv"> </span><span class="s">ressurs).'</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Konflikt:</span><span class="nv"> </span><span class="s">Domene_utdanning_-_Egenskaper_per_klasse.xlsx</span><span class="nv"> </span><span class="s">peker</span><span class="nv"> </span><span class="s">på</span><span class="nv"> </span><span class="s">org:Role.</span><span class="nv"> </span><span class="s">I</span><span class="nv"> </span><span class="s">W3C</span>
-<span class="w">  </span><span class="s">ORG</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">org:Role</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">rolletype</span><span class="nv"> </span><span class="s">(f.eks.</span><span class="nv"> </span><span class="s">«rektor»),</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">rolle</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">bestemt</span><span class="nv"> </span><span class="s">person</span>
+<span class="nt">comments</span><span class="p">:</span>
+<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'FORSLAG:</span><span class="nv"> </span><span class="s">Egen</span><span class="nv"> </span><span class="s">klasse</span><span class="nv"> </span><span class="s">fordi</span><span class="nv"> </span><span class="s">org:Membership</span><span class="nv"> </span><span class="s">krever</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">organisasjon</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">motpart,</span><span class="nv"> </span><span class="s">mens</span>
+<span class="w">  </span><span class="s">en</span><span class="nv"> </span><span class="s">deltakerrolle</span><span class="nv"> </span><span class="s">gjelder</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">pedagogisk</span><span class="nv"> </span><span class="s">tilbud.</span><span class="nv"> </span><span class="s">Derfor</span><span class="nv"> </span><span class="s">closeMatch,</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">subClassOf.</span>
+<span class="w">  </span><span class="s">Gjenbruksvalget</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">revurderes</span><span class="nv"> </span><span class="s">før</span><span class="nv"> </span><span class="s">første</span><span class="nv"> </span><span class="s">produksjonsbruk</span>
+
+<span class="w">  </span><span class="s">I</span><span class="nv"> </span><span class="s">W3C</span><span class="nv"> </span><span class="s">ORG</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">org:Role</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">rolletype</span><span class="nv"> </span><span class="s">(f.eks.</span><span class="nv"> </span><span class="s">«rektor»),</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">rolle</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">bestemt</span><span class="nv"> </span><span class="s">person</span>
 <span class="w">  </span><span class="s">har.</span><span class="nv"> </span><span class="s">org:Role</span><span class="nv"> </span><span class="s">kan</span><span class="nv"> </span><span class="s">brukes</span><span class="nv"> </span><span class="s">senere</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">kodeliste</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">rolletyper.'</span>
-<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/opplaering</span>
+<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/opplaering</span>
 <span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://www.w3.org/TR/vocab-org/</span>
 <span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">rolle</span><span class="p">:</span>
@@ -4296,43 +4344,6 @@
 <span class="nt">close_mappings</span><span class="p">:</span>
 <span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">org:Membership</span>
 <span class="nt">attributes</span><span class="p">:</span>
-<span class="w">  </span><span class="nt">erRolleFor</span><span class="p">:</span>
-<span class="w">    </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">erRolleFor</span>
-<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Angir aktøren som har rollen.</span>
-<span class="w">    </span><span class="nt">alt_descriptions</span><span class="p">:</span>
-<span class="w">      </span><span class="nt">nn</span><span class="p">:</span>
-<span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
-<span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Angir aktøren som har rolla.</span>
-<span class="w">      </span><span class="nt">en</span><span class="p">:</span>
-<span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
-<span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Indicates the agent that holds the role.</span>
-<span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">er rolle for</span>
-<span class="w">    </span><span class="nt">todos</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning</span><span class="nv"> </span><span class="s">(gul</span><span class="nv"> </span><span class="s">lapp</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">skissen):</span><span class="nv"> </span><span class="s">Hva</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">relasjonen</span><span class="nv"> </span><span class="s">hete,</span><span class="nv"> </span><span class="s">«er</span><span class="nv"> </span><span class="s">rolle</span><span class="nv"> </span><span class="s">for»</span>
-<span class="w">      </span><span class="s">eller</span><span class="nv"> </span><span class="s">«innehas</span><span class="nv"> </span><span class="s">av»?'</span>
-<span class="w">    </span><span class="nt">notes</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'FORSLAG:</span><span class="nv"> </span><span class="s">Definisjonen</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">Claudes</span><span class="nv"> </span><span class="s">forslag.'</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'KILDE:</span><span class="nv"> </span><span class="s">utsnitt_av_modell.png</span><span class="nv"> </span><span class="s">(relasjonen</span><span class="nv"> </span><span class="s">«er</span><span class="nv"> </span><span class="s">rolle</span><span class="nv"> </span><span class="s">for»</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">Ansatt</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">Deltaker</span>
-<span class="w">      </span><span class="s">til</span><span class="nv"> </span><span class="s">Fysisk</span><span class="nv"> </span><span class="s">person).'</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Beslutning</span><span class="nv"> </span><span class="s">39:</span><span class="nv"> </span><span class="s">Kravet</span><span class="nv"> </span><span class="s">fungerer</span><span class="nv"> </span><span class="s">når</span><span class="nv"> </span><span class="s">kjernen</span><span class="nv"> </span><span class="s">lastes</span><span class="nv"> </span><span class="s">inn</span><span class="nv"> </span><span class="s">ved</span><span class="nv"> </span><span class="s">validering,</span><span class="nv"> </span><span class="s">fordi</span>
-<span class="w">      </span><span class="s">kjernen</span><span class="nv"> </span><span class="s">sier</span><span class="nv"> </span><span class="s">at</span><span class="nv"> </span><span class="s">person:Person</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">org:Organization</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">underklasser</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">foaf:Agent.'</span>
-<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/opplaering</span>
-<span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
-<span class="w">      </span><span class="nt">er rolle for</span><span class="p">:</span>
-<span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">er rolle for</span>
-<span class="w">        </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
-<span class="w">        </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
-<span class="w">      </span><span class="nt">is role of</span><span class="p">:</span>
-<span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">is role of</span>
-<span class="w">        </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
-<span class="w">        </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
-<span class="w">    </span><span class="nt">rank</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">1000</span>
-<span class="w">    </span><span class="nt">alias</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">erRolleFor</span>
-<span class="w">    </span><span class="nt">owner</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Rolle</span>
-<span class="w">    </span><span class="nt">domain_of</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Rolle</span>
-<span class="w">    </span><span class="nt">range</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Aktør</span>
-<span class="w">    </span><span class="nt">multivalued</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
 <span class="w">  </span><span class="nt">periode</span><span class="p">:</span>
 <span class="w">    </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">periode</span>
 <span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Perioden rollen gjelder for.</span>
@@ -4344,10 +4355,10 @@
 <span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
 <span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">The period for which the role applies.</span>
 <span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">periode</span>
-<span class="w">    </span><span class="nt">notes</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
 <span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'FORSLAG:</span><span class="nv"> </span><span class="s">Gjenbruk</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">dcterms:temporal</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">rollens</span><span class="nv"> </span><span class="s">periode</span><span class="nv"> </span><span class="s">(beslutning</span><span class="nv"> </span><span class="s">18:</span><span class="nv"> </span><span class="s">roller</span>
 <span class="w">      </span><span class="s">har</span><span class="nv"> </span><span class="s">perioder).'</span>
-<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/opplaering</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/kjerne</span>
 <span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">      </span><span class="nt">periode</span><span class="p">:</span>
 <span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">periode</span>
@@ -4366,6 +4377,36 @@
 <span class="w">    </span><span class="nt">range</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Periode</span>
 <span class="w">    </span><span class="nt">multivalued</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
 <span class="w">    </span><span class="nt">inlined</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+<span class="w">  </span><span class="nt">erRolleFor</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">erRolleFor</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Angir aktøren som har rollen.</span>
+<span class="w">    </span><span class="nt">alt_descriptions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">nn</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Angir aktøren som har rolla.</span>
+<span class="w">      </span><span class="nt">en</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Indicates the agent that holds the role.</span>
+<span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">er rolle for</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Hva</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">relasjonen</span><span class="nv"> </span><span class="s">hete,</span><span class="nv"> </span><span class="s">«er</span><span class="nv"> </span><span class="s">rolle</span><span class="nv"> </span><span class="s">for»</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">«innehas</span><span class="nv"> </span><span class="s">av»?'</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/opplaering</span>
+<span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">er rolle for</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">er rolle for</span>
+<span class="w">        </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">        </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">      </span><span class="nt">is role of</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">is role of</span>
+<span class="w">        </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">        </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="w">    </span><span class="nt">rank</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">1000</span>
+<span class="w">    </span><span class="nt">alias</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">erRolleFor</span>
+<span class="w">    </span><span class="nt">owner</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Rolle</span>
+<span class="w">    </span><span class="nt">domain_of</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Rolle</span>
+<span class="w">    </span><span class="nt">range</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Aktør</span>
+<span class="w">    </span><span class="nt">multivalued</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
 </code></pre></div>
 </details>
 

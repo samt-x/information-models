@@ -4118,12 +4118,12 @@ Alias: folkeregistrertAdresse</p>
 </ul>
 <h2 id="todos">TODOs</h2>
 <ul>
-<li>Åpen beslutning: Excel-skjemaet kaller denne folkeregistrert adresse, men verdien er en jurisdiksjon, ikke en adresse. Henger sammen med hvordan adresse skal modelleres (gul lapp «Egen klasse for adresse»).</li>
+<li>Åpen beslutning: Excel-skjemaet kaller denne folkeregistrert adresse, men verdien er en jurisdiksjon, ikke en adresse. Henger sammen med hvordan adresse skal modelleres. Bør vurdere å kalle denne bosted eller bostedsjurisdiksjon i stedet.</li>
 </ul>
 <h2 id="identifier-and-mapping-information">Identifier and Mapping Information</h2>
 <h3 id="schema-source">Schema Source</h3>
 <ul>
-<li>from schema: https://example.com/kjerne</li>
+<li>from schema: https://samt-bu.no/models/kjerne</li>
 </ul>
 <h2 id="mappings">Mappings</h2>
 <table>
@@ -4158,9 +4158,9 @@ Alias: folkeregistrertAdresse</p>
 <span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">folkeregistrert adresse</span>
 <span class="nt">todos</span><span class="p">:</span>
 <span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Excel-skjemaet</span><span class="nv"> </span><span class="s">kaller</span><span class="nv"> </span><span class="s">denne</span><span class="nv"> </span><span class="s">folkeregistrert</span><span class="nv"> </span><span class="s">adresse,</span><span class="nv"> </span><span class="s">men</span><span class="nv"> </span><span class="s">verdien</span>
-<span class="w">  </span><span class="s">er</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">jurisdiksjon,</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">adresse.</span><span class="nv"> </span><span class="s">Henger</span><span class="nv"> </span><span class="s">sammen</span><span class="nv"> </span><span class="s">med</span><span class="nv"> </span><span class="s">hvordan</span><span class="nv"> </span><span class="s">adresse</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">modelleres</span>
-<span class="w">  </span><span class="s">(gul</span><span class="nv"> </span><span class="s">lapp</span><span class="nv"> </span><span class="s">«Egen</span><span class="nv"> </span><span class="s">klasse</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">adresse»).'</span>
-<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/kjerne</span>
+<span class="w">  </span><span class="s">er</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">jurisdiksjon,</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">adresse.</span><span class="nv"> </span><span class="s">Henger</span><span class="nv"> </span><span class="s">sammen</span><span class="nv"> </span><span class="s">med</span><span class="nv"> </span><span class="s">hvordan</span><span class="nv"> </span><span class="s">adresse</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">modelleres.</span>
+<span class="w">  </span><span class="s">Bør</span><span class="nv"> </span><span class="s">vurdere</span><span class="nv"> </span><span class="s">å</span><span class="nv"> </span><span class="s">kalle</span><span class="nv"> </span><span class="s">denne</span><span class="nv"> </span><span class="s">bosted</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">bostedsjurisdiksjon</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">stedet.'</span>
+<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/kjerne</span>
 <span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">folkeregistrert adresse</span><span class="p">:</span>
 <span class="w">    </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">folkeregistrert adresse</span>
@@ -4173,6 +4173,7 @@ Alias: folkeregistrertAdresse</p>
 <span class="nt">rank</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">1000</span>
 <span class="nt">slot_uri</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">person:residency</span>
 <span class="nt">alias</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">folkeregistrertAdresse</span>
+<span class="nt">owner</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">FysiskPerson</span>
 <span class="nt">domain_of</span><span class="p">:</span>
 <span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">FysiskPerson</span>
 <span class="nt">range</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Jurisdiksjon</span>

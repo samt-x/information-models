@@ -3209,9 +3209,9 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#todos" class="md-nav__link">
+  <a href="#comments" class="md-nav__link">
     <span class="md-ellipsis">
-      TODOs
+      Comments
     </span>
   </a>
   
@@ -4018,9 +4018,9 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#todos" class="md-nav__link">
+  <a href="#comments" class="md-nav__link">
     <span class="md-ellipsis">
-      TODOs
+      Comments
     </span>
   </a>
   
@@ -4101,13 +4101,13 @@ Alias: organisasjonsnummer</p>
 </thead>
 <tbody>
 <tr>
-<td><a href="../../classes/Virksomhet/">Virksomhet</a></td>
-<td>En samling mennesker organisert i et fellesskap eller en annen sosial, kommer...</td>
+<td><a href="../../classes/Oppvekstvirksomhet/">Oppvekstvirksomhet</a></td>
+<td>Virksomhet som tilbyr pedagogiske tilbud til barn, unge eller voksne</td>
 <td>no</td>
 </tr>
 <tr>
-<td><a href="../../classes/Oppvekstvirksomhet/">Oppvekstvirksomhet</a></td>
-<td>Virksomhet som tilbyr pedagogiske tilbud til barn, unge eller voksne</td>
+<td><a href="../../classes/Virksomhet/">Virksomhet</a></td>
+<td>En samling mennesker organisert i et fellesskap eller en annen sosial, kommer...</td>
 <td>no</td>
 </tr>
 </tbody>
@@ -4121,14 +4121,15 @@ Alias: organisasjonsnummer</p>
 <p>Multivalued: True</p>
 </li>
 </ul>
-<h2 id="todos">TODOs</h2>
+<h2 id="comments">Comments</h2>
 <ul>
-<li>Åpen beslutning: Skal organisasjonsnummer for virksomheter følge W3C ORG (org:identifier, tekst) eller samme mønster som for personer (dcterms:identifier med adms:Identifier)?</li>
+<li>W3C ORG. org:identifier har en tekstverdi; for personer bruker vi dcterms:identifier med adms:Identifier.
+Åpen beslutning: Skal organisasjonsnummer for virksomheter følge W3C ORG (org:identifier, tekst) eller samme mønster som for personer (dcterms:identifier med adms:Identifier)?</li>
 </ul>
 <h2 id="identifier-and-mapping-information">Identifier and Mapping Information</h2>
 <h3 id="schema-source">Schema Source</h3>
 <ul>
-<li>from schema: https://example.com/opplaering</li>
+<li>from schema: https://samt-bu.no/models/opplaering</li>
 </ul>
 <h2 id="mappings">Mappings</h2>
 <table>
@@ -4162,13 +4163,13 @@ Alias: organisasjonsnummer</p>
 <span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Gives an identifier, such as a company registration number, that</span>
 <span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">can be used to uniquely identify the organization.</span>
 <span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">organisasjonsnummer</span>
-<span class="nt">todos</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Skal</span><span class="nv"> </span><span class="s">organisasjonsnummer</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">virksomheter</span><span class="nv"> </span><span class="s">følge</span><span class="nv"> </span><span class="s">W3C</span><span class="nv"> </span><span class="s">ORG</span><span class="nv"> </span><span class="s">(org:identifier,</span>
+<span class="nt">comments</span><span class="p">:</span>
+<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'W3C</span><span class="nv"> </span><span class="s">ORG.</span><span class="nv"> </span><span class="s">org:identifier</span><span class="nv"> </span><span class="s">har</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">tekstverdi;</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">personer</span><span class="nv"> </span><span class="s">bruker</span><span class="nv"> </span><span class="s">vi</span><span class="nv"> </span><span class="s">dcterms:identifier</span>
+<span class="w">  </span><span class="s">med</span><span class="nv"> </span><span class="s">adms:Identifier.</span>
+
+<span class="w">  </span><span class="s">Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Skal</span><span class="nv"> </span><span class="s">organisasjonsnummer</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">virksomheter</span><span class="nv"> </span><span class="s">følge</span><span class="nv"> </span><span class="s">W3C</span><span class="nv"> </span><span class="s">ORG</span><span class="nv"> </span><span class="s">(org:identifier,</span>
 <span class="w">  </span><span class="s">tekst)</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">samme</span><span class="nv"> </span><span class="s">mønster</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">personer</span><span class="nv"> </span><span class="s">(dcterms:identifier</span><span class="nv"> </span><span class="s">med</span><span class="nv"> </span><span class="s">adms:Identifier)?'</span>
-<span class="nt">notes</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'EKSTERNT:</span><span class="nv"> </span><span class="s">W3C</span><span class="nv"> </span><span class="s">ORG.</span><span class="nv"> </span><span class="s">org:identifier</span><span class="nv"> </span><span class="s">har</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">tekstverdi;</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">personer</span><span class="nv"> </span><span class="s">bruker</span><span class="nv"> </span><span class="s">vi</span><span class="nv"> </span><span class="s">dcterms:identifier</span>
-<span class="w">  </span><span class="s">med</span><span class="nv"> </span><span class="s">adms:Identifier.'</span>
-<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/opplaering</span>
+<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/opplaering</span>
 <span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">organisasjonsnummer</span><span class="p">:</span>
 <span class="w">    </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">organisasjonsnummer</span>
@@ -4181,6 +4182,7 @@ Alias: organisasjonsnummer</p>
 <span class="nt">rank</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">1000</span>
 <span class="nt">slot_uri</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">org:identifier</span>
 <span class="nt">alias</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">organisasjonsnummer</span>
+<span class="nt">owner</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Virksomhet</span>
 <span class="nt">domain_of</span><span class="p">:</span>
 <span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Virksomhet</span>
 <span class="nt">range</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">string</span>

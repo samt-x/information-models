@@ -2344,15 +2344,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#todos" class="md-nav__link">
-    <span class="md-ellipsis">
-      TODOs
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#identifier-and-mapping-information" class="md-nav__link">
     <span class="md-ellipsis">
       Identifier and Mapping Information
@@ -4060,15 +4051,6 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#todos" class="md-nav__link">
-    <span class="md-ellipsis">
-      TODOs
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#identifier-and-mapping-information" class="md-nav__link">
     <span class="md-ellipsis">
       Identifier and Mapping Information
@@ -4152,7 +4134,7 @@
 
 <h1 id="class-pedagogisk-tilbud-pedagogisktilbud">Class: pedagogisk tilbud (PedagogiskTilbud)</h1>
 <p><em>Konkret tilbud om opplæring eller annen pedagogisk aktivitet som en oppvekstvirksomhet gir på et bestemt sted i en bestemt periode.</em></p>
-<p>URI: <a href="https://example.com/opplaering/class/PedagogiskTilbud">opplaering:class/PedagogiskTilbud</a></p>
+<p>URI: <a href="https://samt-bu.no/models/opplaering/class/PedagogiskTilbud">opplaering:class/PedagogiskTilbud</a></p>
 <pre class="mermaid"><code> classDiagram
     class PedagogiskTilbud
     click PedagogiskTilbud href "../../classes/PedagogiskTilbud/"
@@ -4228,18 +4210,16 @@
 </table>
 <h2 id="comments">Comments</h2>
 <ul>
-<li>Paraplyklasse. Underdomenene legger til subklasser for egne tilbud, for eksempel fagtilbud, kurs eller SFO-tilbud. Det generelle (fag, læreplan, utdanningsprogram) er ikke et tilbud og hentes fra Grep.</li>
-<li>Paraplyklasse. Underdomena legg til subklassar for eigne tilbod, til dømes fagtilbod, kurs eller SFO-tilbod. Det generelle (fag, læreplan, utdanningsprogram) er ikkje eit tilbod og vert henta frå Grep.</li>
-</ul>
-<h2 id="todos">TODOs</h2>
-<ul>
-<li>Åpen beslutning: Hvilken egenskap skal koble tilbudet til fag, læreplan eller utdanningsprogram i Grep? Ikke vurdert ennå.</li>
-<li>Åpen beslutning: Hører barnehagetilbud inn under pedagogisk tilbud? Avgjøres senere.</li>
+<li>closeMatch, ikke subClassOf, mot elm:LearningOpportunity (ELM 3.2.0), fordi ELM forutsetter læringsutbytte og paraplyen skal kunne romme tilbud der det ikke passer. Subklasser som fag og kurs kan være subklasser av elm:LearningOpportunity.
+Åpen beslutning: Hvilken egenskap skal koble tilbudet til fag, læreplan eller utdanningsprogram i Grep? Ikke vurdert ennå.
+Åpen beslutning: Hører barnehagetilbud inn under pedagogisk tilbud? Avgjøres senere.
+Paraplyklasse. Underdomenene legger til subklasser for egne tilbud, for eksempel fagtilbud, kurs eller SFO-tilbud. Det generelle (fag, læreplan, utdanningsprogram) er ikke et tilbud og hentes fra Grep.
+Paraplyklasse. Underdomena legg til subklassar for eigne tilbod, til dømes fagtilbod, kurs eller SFO-tilbod. Det generelle (fag, læreplan, utdanningsprogram) er ikkje eit tilbod og vert henta frå Grep.</li>
 </ul>
 <h2 id="identifier-and-mapping-information">Identifier and Mapping Information</h2>
 <h3 id="schema-source">Schema Source</h3>
 <ul>
-<li>from schema: https://example.com/opplaering</li>
+<li>from schema: https://samt-bu.no/models/opplaering</li>
 </ul>
 <h2 id="mappings">Mappings</h2>
 <table>
@@ -4283,22 +4263,24 @@
 <span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">organisation in the childhood and youth sector provides at a specific place</span>
 <span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">for a specific period.</span>
 <span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pedagogisk tilbud</span>
-<span class="nt">todos</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Hvilken</span><span class="nv"> </span><span class="s">egenskap</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">koble</span><span class="nv"> </span><span class="s">tilbudet</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">fag,</span><span class="nv"> </span><span class="s">læreplan</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">utdanningsprogram</span>
-<span class="w">  </span><span class="s">i</span><span class="nv"> </span><span class="s">Grep?</span><span class="nv"> </span><span class="s">Ikke</span><span class="nv"> </span><span class="s">vurdert</span><span class="nv"> </span><span class="s">ennå.'</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Hører</span><span class="nv"> </span><span class="s">barnehagetilbud</span><span class="nv"> </span><span class="s">inn</span><span class="nv"> </span><span class="s">under</span><span class="nv"> </span><span class="s">pedagogisk</span><span class="nv"> </span><span class="s">tilbud?</span><span class="nv"> </span><span class="s">Avgjøres</span><span class="nv"> </span><span class="s">senere.'</span>
-<span class="nt">notes</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">closeMatch, ikke subClassOf, mot elm:LearningOpportunity (ELM 3.2.0), fordi ELM</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">forutsetter læringsutbytte og paraplyen skal kunne romme tilbud der det ikke passer.</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">Subklasser som fag og kurs kan være subklasser av elm:LearningOpportunity.</span>
 <span class="nt">comments</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Paraplyklasse. Underdomenene legger til subklasser for egne tilbud, for eksempel</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">fagtilbud, kurs eller SFO-tilbud. Det generelle (fag, læreplan, utdanningsprogram)</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">er ikke et tilbud og hentes fra Grep.</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Paraplyklasse. Underdomena legg til subklassar for eigne tilbod, til dømes fagtilbod,</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">kurs eller SFO-tilbod. Det generelle (fag, læreplan, utdanningsprogram) er ikkje</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">eit tilbod og vert henta frå Grep.</span>
-<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/opplaering</span>
+<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'closeMatch,</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">subClassOf,</span><span class="nv"> </span><span class="s">mot</span><span class="nv"> </span><span class="s">elm:LearningOpportunity</span><span class="nv"> </span><span class="s">(ELM</span><span class="nv"> </span><span class="s">3.2.0),</span><span class="nv"> </span><span class="s">fordi</span><span class="nv"> </span><span class="s">ELM</span>
+<span class="w">  </span><span class="s">forutsetter</span><span class="nv"> </span><span class="s">læringsutbytte</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">paraplyen</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">kunne</span><span class="nv"> </span><span class="s">romme</span><span class="nv"> </span><span class="s">tilbud</span><span class="nv"> </span><span class="s">der</span><span class="nv"> </span><span class="s">det</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">passer.</span>
+<span class="w">  </span><span class="s">Subklasser</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">fag</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">kurs</span><span class="nv"> </span><span class="s">kan</span><span class="nv"> </span><span class="s">være</span><span class="nv"> </span><span class="s">subklasser</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">elm:LearningOpportunity.</span>
+
+<span class="w">  </span><span class="s">Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Hvilken</span><span class="nv"> </span><span class="s">egenskap</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">koble</span><span class="nv"> </span><span class="s">tilbudet</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">fag,</span><span class="nv"> </span><span class="s">læreplan</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">utdanningsprogram</span>
+<span class="w">  </span><span class="s">i</span><span class="nv"> </span><span class="s">Grep?</span><span class="nv"> </span><span class="s">Ikke</span><span class="nv"> </span><span class="s">vurdert</span><span class="nv"> </span><span class="s">ennå.</span>
+
+<span class="w">  </span><span class="s">Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Hører</span><span class="nv"> </span><span class="s">barnehagetilbud</span><span class="nv"> </span><span class="s">inn</span><span class="nv"> </span><span class="s">under</span><span class="nv"> </span><span class="s">pedagogisk</span><span class="nv"> </span><span class="s">tilbud?</span><span class="nv"> </span><span class="s">Avgjøres</span><span class="nv"> </span><span class="s">senere.</span>
+
+<span class="w">  </span><span class="s">Paraplyklasse.</span><span class="nv"> </span><span class="s">Underdomenene</span><span class="nv"> </span><span class="s">legger</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">subklasser</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">egne</span><span class="nv"> </span><span class="s">tilbud,</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">eksempel</span>
+<span class="w">  </span><span class="s">fagtilbud,</span><span class="nv"> </span><span class="s">kurs</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">SFO-tilbud.</span><span class="nv"> </span><span class="s">Det</span><span class="nv"> </span><span class="s">generelle</span><span class="nv"> </span><span class="s">(fag,</span><span class="nv"> </span><span class="s">læreplan,</span><span class="nv"> </span><span class="s">utdanningsprogram)</span>
+<span class="w">  </span><span class="s">er</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">tilbud</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">hentes</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">Grep.</span>
+
+<span class="w">  </span><span class="s">Paraplyklasse.</span><span class="nv"> </span><span class="s">Underdomena</span><span class="nv"> </span><span class="s">legg</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">subklassar</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">eigne</span><span class="nv"> </span><span class="s">tilbod,</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">dømes</span><span class="nv"> </span><span class="s">fagtilbod,</span>
+<span class="w">  </span><span class="s">kurs</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">SFO-tilbod.</span><span class="nv"> </span><span class="s">Det</span><span class="nv"> </span><span class="s">generelle</span><span class="nv"> </span><span class="s">(fag,</span><span class="nv"> </span><span class="s">læreplan,</span><span class="nv"> </span><span class="s">utdanningsprogram)</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">ikkje</span>
+<span class="w">  </span><span class="s">eit</span><span class="nv"> </span><span class="s">tilbod</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">vert</span><span class="nv"> </span><span class="s">henta</span><span class="nv"> </span><span class="s">frå</span><span class="nv"> </span><span class="s">Grep.'</span>
+<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/opplaering</span>
 <span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://europa.eu/europass/elm-browser/documentation/3-2-0/rdf/ontology/documentation/index-en.html</span>
 <span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">pedagogisk tilbod</span><span class="p">:</span>
@@ -4332,22 +4314,24 @@
 <span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">organisation in the childhood and youth sector provides at a specific place</span>
 <span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">for a specific period.</span>
 <span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">pedagogisk tilbud</span>
-<span class="nt">todos</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Hvilken</span><span class="nv"> </span><span class="s">egenskap</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">koble</span><span class="nv"> </span><span class="s">tilbudet</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">fag,</span><span class="nv"> </span><span class="s">læreplan</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">utdanningsprogram</span>
-<span class="w">  </span><span class="s">i</span><span class="nv"> </span><span class="s">Grep?</span><span class="nv"> </span><span class="s">Ikke</span><span class="nv"> </span><span class="s">vurdert</span><span class="nv"> </span><span class="s">ennå.'</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Hører</span><span class="nv"> </span><span class="s">barnehagetilbud</span><span class="nv"> </span><span class="s">inn</span><span class="nv"> </span><span class="s">under</span><span class="nv"> </span><span class="s">pedagogisk</span><span class="nv"> </span><span class="s">tilbud?</span><span class="nv"> </span><span class="s">Avgjøres</span><span class="nv"> </span><span class="s">senere.'</span>
-<span class="nt">notes</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">closeMatch, ikke subClassOf, mot elm:LearningOpportunity (ELM 3.2.0), fordi ELM</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">forutsetter læringsutbytte og paraplyen skal kunne romme tilbud der det ikke passer.</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">Subklasser som fag og kurs kan være subklasser av elm:LearningOpportunity.</span>
 <span class="nt">comments</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Paraplyklasse. Underdomenene legger til subklasser for egne tilbud, for eksempel</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">fagtilbud, kurs eller SFO-tilbud. Det generelle (fag, læreplan, utdanningsprogram)</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">er ikke et tilbud og hentes fra Grep.</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Paraplyklasse. Underdomena legg til subklassar for eigne tilbod, til dømes fagtilbod,</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">kurs eller SFO-tilbod. Det generelle (fag, læreplan, utdanningsprogram) er ikkje</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">eit tilbod og vert henta frå Grep.</span>
-<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/opplaering</span>
+<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'closeMatch,</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">subClassOf,</span><span class="nv"> </span><span class="s">mot</span><span class="nv"> </span><span class="s">elm:LearningOpportunity</span><span class="nv"> </span><span class="s">(ELM</span><span class="nv"> </span><span class="s">3.2.0),</span><span class="nv"> </span><span class="s">fordi</span><span class="nv"> </span><span class="s">ELM</span>
+<span class="w">  </span><span class="s">forutsetter</span><span class="nv"> </span><span class="s">læringsutbytte</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">paraplyen</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">kunne</span><span class="nv"> </span><span class="s">romme</span><span class="nv"> </span><span class="s">tilbud</span><span class="nv"> </span><span class="s">der</span><span class="nv"> </span><span class="s">det</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">passer.</span>
+<span class="w">  </span><span class="s">Subklasser</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">fag</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">kurs</span><span class="nv"> </span><span class="s">kan</span><span class="nv"> </span><span class="s">være</span><span class="nv"> </span><span class="s">subklasser</span><span class="nv"> </span><span class="s">av</span><span class="nv"> </span><span class="s">elm:LearningOpportunity.</span>
+
+<span class="w">  </span><span class="s">Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Hvilken</span><span class="nv"> </span><span class="s">egenskap</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">koble</span><span class="nv"> </span><span class="s">tilbudet</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">fag,</span><span class="nv"> </span><span class="s">læreplan</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">utdanningsprogram</span>
+<span class="w">  </span><span class="s">i</span><span class="nv"> </span><span class="s">Grep?</span><span class="nv"> </span><span class="s">Ikke</span><span class="nv"> </span><span class="s">vurdert</span><span class="nv"> </span><span class="s">ennå.</span>
+
+<span class="w">  </span><span class="s">Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Hører</span><span class="nv"> </span><span class="s">barnehagetilbud</span><span class="nv"> </span><span class="s">inn</span><span class="nv"> </span><span class="s">under</span><span class="nv"> </span><span class="s">pedagogisk</span><span class="nv"> </span><span class="s">tilbud?</span><span class="nv"> </span><span class="s">Avgjøres</span><span class="nv"> </span><span class="s">senere.</span>
+
+<span class="w">  </span><span class="s">Paraplyklasse.</span><span class="nv"> </span><span class="s">Underdomenene</span><span class="nv"> </span><span class="s">legger</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">subklasser</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">egne</span><span class="nv"> </span><span class="s">tilbud,</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">eksempel</span>
+<span class="w">  </span><span class="s">fagtilbud,</span><span class="nv"> </span><span class="s">kurs</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">SFO-tilbud.</span><span class="nv"> </span><span class="s">Det</span><span class="nv"> </span><span class="s">generelle</span><span class="nv"> </span><span class="s">(fag,</span><span class="nv"> </span><span class="s">læreplan,</span><span class="nv"> </span><span class="s">utdanningsprogram)</span>
+<span class="w">  </span><span class="s">er</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">tilbud</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">hentes</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">Grep.</span>
+
+<span class="w">  </span><span class="s">Paraplyklasse.</span><span class="nv"> </span><span class="s">Underdomena</span><span class="nv"> </span><span class="s">legg</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">subklassar</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">eigne</span><span class="nv"> </span><span class="s">tilbod,</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">dømes</span><span class="nv"> </span><span class="s">fagtilbod,</span>
+<span class="w">  </span><span class="s">kurs</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">SFO-tilbod.</span><span class="nv"> </span><span class="s">Det</span><span class="nv"> </span><span class="s">generelle</span><span class="nv"> </span><span class="s">(fag,</span><span class="nv"> </span><span class="s">læreplan,</span><span class="nv"> </span><span class="s">utdanningsprogram)</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">ikkje</span>
+<span class="w">  </span><span class="s">eit</span><span class="nv"> </span><span class="s">tilbod</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">vert</span><span class="nv"> </span><span class="s">henta</span><span class="nv"> </span><span class="s">frå</span><span class="nv"> </span><span class="s">Grep.'</span>
+<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/opplaering</span>
 <span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://europa.eu/europass/elm-browser/documentation/3-2-0/rdf/ontology/documentation/index-en.html</span>
 <span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">pedagogisk tilbod</span><span class="p">:</span>
@@ -4372,10 +4356,10 @@
 <span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
 <span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Indicates the organisation that provides an educational offering.</span>
 <span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">tilbys av</span>
-<span class="w">    </span><span class="nt">todos</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
 <span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning</span><span class="nv"> </span><span class="s">(utsatt):</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">egenskapen</span><span class="nv"> </span><span class="s">ha</span><span class="nv"> </span><span class="s">skos:closeMatch</span><span class="nv"> </span><span class="s">mot</span><span class="nv"> </span><span class="s">elm:providedBy</span>
 <span class="w">      </span><span class="s">(som</span><span class="nv"> </span><span class="s">krever</span><span class="nv"> </span><span class="s">juridisk</span><span class="nv"> </span><span class="s">person),</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">begge</span><span class="nv"> </span><span class="s">retningene</span><span class="nv"> </span><span class="s">(tilbyr/tilbysAv)</span><span class="nv"> </span><span class="s">beholdes?'</span>
-<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/opplaering</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/opplaering</span>
 <span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">      </span><span class="nt">vert tilbode av</span><span class="p">:</span>
 <span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">vert tilbode av</span>

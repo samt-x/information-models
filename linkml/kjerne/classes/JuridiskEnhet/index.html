@@ -4197,13 +4197,16 @@
 </table>
 <h2 id="comments">Comments</h2>
 <ul>
-<li>Brukes om juridiske enheter som eier eller driver virksomheter, for eksempel kommune, fylkeskommune, aksjeselskap eller stiftelse. Samme enhet kan også være en virksomhet (org:Organization).</li>
-<li>Vert brukt om juridiske einingar som eig eller driv verksemder, til dømes kommune, fylkeskommune, aksjeselskap eller stifting. Same eining kan òg vere ei verksemd (org:Organization).</li>
+<li>Avvik: definisjonen omfatter selvstendig næringsdrivende, men et enkeltpersonforetak er ikke eget rettssubjekt i norsk rett. Klassen er derfor litt bredere enn «juridisk person», og etiketten er «juridisk enhet». En egen subklasse kjerne:JuridiskPerson kan legges til hvis det blir behov for å skille ut enkeltpersonforetak. Gjenbruksvalget skal revurderes før første produksjonsbruk.
+KILDE: Domene_utdanning_-_Egenskaper_per_klasse.xlsx (Legal Entity → legal:LegalEntity; IRI rettet fra legal:legalEntity, beslutning 19). EKSTERNT: Core Business 2.3.0. Rolle avklart i beslutning 32.
+egenskapene er verifisert mot Core Business 2.3.0; legal:companyActivity er rettet fra legal:companyActivty (beslutning 19).
+Brukes om juridiske enheter som eier eller driver virksomheter, for eksempel kommune, fylkeskommune, aksjeselskap eller stiftelse. Samme enhet kan også være en virksomhet (org:Organization).
+Vert brukt om juridiske einingar som eig eller driv verksemder, til dømes kommune, fylkeskommune, aksjeselskap eller stifting. Same eining kan òg vere ei verksemd (org:Organization).</li>
 </ul>
 <h2 id="identifier-and-mapping-information">Identifier and Mapping Information</h2>
 <h3 id="schema-source">Schema Source</h3>
 <ul>
-<li>from schema: https://example.com/kjerne</li>
+<li>from schema: https://samt-bu.no/models/kjerne</li>
 </ul>
 <h2 id="mappings">Mappings</h2>
 <table>
@@ -4238,78 +4241,28 @@
 <span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Ein sjølvstendig næringsdrivande, eit selskap eller ein organisasjon</span>
 <span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">som har juridiske rettar og plikter.</span>
 <span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">juridisk enhet</span>
-<span class="nt">notes</span><span class="p">:</span>
+<span class="nt">comments</span><span class="p">:</span>
 <span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Avvik:</span><span class="nv"> </span><span class="s">definisjonen</span><span class="nv"> </span><span class="s">omfatter</span><span class="nv"> </span><span class="s">selvstendig</span><span class="nv"> </span><span class="s">næringsdrivende,</span><span class="nv"> </span><span class="s">men</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">enkeltpersonforetak</span>
 <span class="w">  </span><span class="s">er</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">eget</span><span class="nv"> </span><span class="s">rettssubjekt</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">norsk</span><span class="nv"> </span><span class="s">rett.</span><span class="nv"> </span><span class="s">Klassen</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">derfor</span><span class="nv"> </span><span class="s">litt</span><span class="nv"> </span><span class="s">bredere</span><span class="nv"> </span><span class="s">enn</span><span class="nv"> </span><span class="s">«juridisk</span>
 <span class="w">  </span><span class="s">person»,</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">etiketten</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">«juridisk</span><span class="nv"> </span><span class="s">enhet».</span><span class="nv"> </span><span class="s">En</span><span class="nv"> </span><span class="s">egen</span><span class="nv"> </span><span class="s">subklasse</span><span class="nv"> </span><span class="s">kjerne:JuridiskPerson</span>
-<span class="w">  </span><span class="s">kan</span><span class="nv"> </span><span class="s">legges</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">hvis</span><span class="nv"> </span><span class="s">det</span><span class="nv"> </span><span class="s">blir</span><span class="nv"> </span><span class="s">behov</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">å</span><span class="nv"> </span><span class="s">skille</span><span class="nv"> </span><span class="s">ut</span><span class="nv"> </span><span class="s">enkeltpersonforetak.'</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Gjenbruksvalget skal revurderes før første produksjonsbruk.</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'KILDE:</span><span class="nv"> </span><span class="s">Domene_utdanning_-_Egenskaper_per_klasse.xlsx</span><span class="nv"> </span><span class="s">(Legal</span><span class="nv"> </span><span class="s">Entity</span><span class="nv"> </span><span class="s">→</span><span class="nv"> </span><span class="s">legal:LegalEntity;</span>
-<span class="w">  </span><span class="s">IRI</span><span class="nv"> </span><span class="s">rettet</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">legal:legalEntity,</span><span class="nv"> </span><span class="s">beslutning</span><span class="nv"> </span><span class="s">19).</span><span class="nv"> </span><span class="s">EKSTERNT:</span><span class="nv"> </span><span class="s">Core</span><span class="nv"> </span><span class="s">Business</span><span class="nv"> </span><span class="s">2.3.0.</span>
-<span class="w">  </span><span class="s">Rolle</span><span class="nv"> </span><span class="s">avklart</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">beslutning</span><span class="nv"> </span><span class="s">32.'</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'KILDE:</span><span class="nv"> </span><span class="s">Domene_utdanning_-_Egenskaper_per_klasse.xlsx</span><span class="nv"> </span><span class="s">(arket</span><span class="nv"> </span><span class="s">Organisasjon).</span><span class="nv"> </span><span class="s">Står</span>
-<span class="w">  </span><span class="s">fortsatt</span><span class="nv"> </span><span class="s">på</span><span class="nv"> </span><span class="s">juridisk</span><span class="nv"> </span><span class="s">enhet;</span><span class="nv"> </span><span class="s">plasseringen</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">åpent</span><span class="nv"> </span><span class="s">spørsmål</span><span class="nv"> </span><span class="s">(beslutning</span><span class="nv"> </span><span class="s">32).</span><span class="nv"> </span><span class="s">EKSTERNT:</span>
-<span class="w">  </span><span class="s">egenskapene</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">verifisert</span><span class="nv"> </span><span class="s">mot</span><span class="nv"> </span><span class="s">Core</span><span class="nv"> </span><span class="s">Business</span><span class="nv"> </span><span class="s">2.3.0;</span><span class="nv"> </span><span class="s">legal:companyActivity</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">rettet</span>
-<span class="w">  </span><span class="s">fra</span><span class="nv"> </span><span class="s">legal:companyActivty</span><span class="nv"> </span><span class="s">(beslutning</span><span class="nv"> </span><span class="s">19).'</span>
-<span class="nt">comments</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Brukes om juridiske enheter som eier eller driver virksomheter, for eksempel kommune,</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">fylkeskommune, aksjeselskap eller stiftelse. Samme enhet kan også være en virksomhet</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">(org:Organization).</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Vert brukt om juridiske einingar som eig eller driv verksemder, til dømes kommune,</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">fylkeskommune, aksjeselskap eller stifting. Same eining kan òg vere ei verksemd</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">(org:Organization).</span>
-<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/kjerne</span>
-<span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://semiceu.github.io/Core-Business-Vocabulary/releases/2.3.0/</span>
-<span class="nt">structured_aliases</span><span class="p">:</span>
-<span class="w">  </span><span class="nt">juridisk eining</span><span class="p">:</span>
-<span class="w">    </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">juridisk eining</span>
-<span class="w">    </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
-<span class="w">    </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
-<span class="w">  </span><span class="nt">legal entity</span><span class="p">:</span>
-<span class="w">    </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">legal entity</span>
-<span class="w">    </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
-<span class="w">    </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
-<span class="nt">slots</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">registrertOrganisasjonsnummer</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">registrertNavn</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">organisasjonsform</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">næringskode</span>
-<span class="nt">class_uri</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">legal:LegalEntity</span>
-</code></pre></div>
-</details>
+<span class="w">  </span><span class="s">kan</span><span class="nv"> </span><span class="s">legges</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">hvis</span><span class="nv"> </span><span class="s">det</span><span class="nv"> </span><span class="s">blir</span><span class="nv"> </span><span class="s">behov</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">å</span><span class="nv"> </span><span class="s">skille</span><span class="nv"> </span><span class="s">ut</span><span class="nv"> </span><span class="s">enkeltpersonforetak.</span><span class="nv"> </span><span class="s">Gjenbruksvalget</span>
+<span class="w">  </span><span class="s">skal</span><span class="nv"> </span><span class="s">revurderes</span><span class="nv"> </span><span class="s">før</span><span class="nv"> </span><span class="s">første</span><span class="nv"> </span><span class="s">produksjonsbruk.</span>
 
-<h3 id="induced">Induced</h3>
-<details>
-<div class="highlight"><pre><span></span><code><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">JuridiskEnhet</span>
-<span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">En selvstendig næringsdrivende, et selskap eller en organisasjon som</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">har juridiske rettigheter og plikter.</span>
-<span class="nt">alt_descriptions</span><span class="p">:</span>
-<span class="w">  </span><span class="nt">nn</span><span class="p">:</span>
-<span class="w">    </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
-<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Ein sjølvstendig næringsdrivande, eit selskap eller ein organisasjon</span>
-<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">som har juridiske rettar og plikter.</span>
-<span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">juridisk enhet</span>
-<span class="nt">notes</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Avvik:</span><span class="nv"> </span><span class="s">definisjonen</span><span class="nv"> </span><span class="s">omfatter</span><span class="nv"> </span><span class="s">selvstendig</span><span class="nv"> </span><span class="s">næringsdrivende,</span><span class="nv"> </span><span class="s">men</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">enkeltpersonforetak</span>
-<span class="w">  </span><span class="s">er</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">eget</span><span class="nv"> </span><span class="s">rettssubjekt</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">norsk</span><span class="nv"> </span><span class="s">rett.</span><span class="nv"> </span><span class="s">Klassen</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">derfor</span><span class="nv"> </span><span class="s">litt</span><span class="nv"> </span><span class="s">bredere</span><span class="nv"> </span><span class="s">enn</span><span class="nv"> </span><span class="s">«juridisk</span>
-<span class="w">  </span><span class="s">person»,</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">etiketten</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">«juridisk</span><span class="nv"> </span><span class="s">enhet».</span><span class="nv"> </span><span class="s">En</span><span class="nv"> </span><span class="s">egen</span><span class="nv"> </span><span class="s">subklasse</span><span class="nv"> </span><span class="s">kjerne:JuridiskPerson</span>
-<span class="w">  </span><span class="s">kan</span><span class="nv"> </span><span class="s">legges</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">hvis</span><span class="nv"> </span><span class="s">det</span><span class="nv"> </span><span class="s">blir</span><span class="nv"> </span><span class="s">behov</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">å</span><span class="nv"> </span><span class="s">skille</span><span class="nv"> </span><span class="s">ut</span><span class="nv"> </span><span class="s">enkeltpersonforetak.'</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Gjenbruksvalget skal revurderes før første produksjonsbruk.</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'KILDE:</span><span class="nv"> </span><span class="s">Domene_utdanning_-_Egenskaper_per_klasse.xlsx</span><span class="nv"> </span><span class="s">(Legal</span><span class="nv"> </span><span class="s">Entity</span><span class="nv"> </span><span class="s">→</span><span class="nv"> </span><span class="s">legal:LegalEntity;</span>
+<span class="w">  </span><span class="s">KILDE:</span><span class="nv"> </span><span class="s">Domene_utdanning_-_Egenskaper_per_klasse.xlsx</span><span class="nv"> </span><span class="s">(Legal</span><span class="nv"> </span><span class="s">Entity</span><span class="nv"> </span><span class="s">→</span><span class="nv"> </span><span class="s">legal:LegalEntity;</span>
 <span class="w">  </span><span class="s">IRI</span><span class="nv"> </span><span class="s">rettet</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">legal:legalEntity,</span><span class="nv"> </span><span class="s">beslutning</span><span class="nv"> </span><span class="s">19).</span><span class="nv"> </span><span class="s">EKSTERNT:</span><span class="nv"> </span><span class="s">Core</span><span class="nv"> </span><span class="s">Business</span><span class="nv"> </span><span class="s">2.3.0.</span>
-<span class="w">  </span><span class="s">Rolle</span><span class="nv"> </span><span class="s">avklart</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">beslutning</span><span class="nv"> </span><span class="s">32.'</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'KILDE:</span><span class="nv"> </span><span class="s">Domene_utdanning_-_Egenskaper_per_klasse.xlsx</span><span class="nv"> </span><span class="s">(arket</span><span class="nv"> </span><span class="s">Organisasjon).</span><span class="nv"> </span><span class="s">Står</span>
-<span class="w">  </span><span class="s">fortsatt</span><span class="nv"> </span><span class="s">på</span><span class="nv"> </span><span class="s">juridisk</span><span class="nv"> </span><span class="s">enhet;</span><span class="nv"> </span><span class="s">plasseringen</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">åpent</span><span class="nv"> </span><span class="s">spørsmål</span><span class="nv"> </span><span class="s">(beslutning</span><span class="nv"> </span><span class="s">32).</span><span class="nv"> </span><span class="s">EKSTERNT:</span>
+<span class="w">  </span><span class="s">Rolle</span><span class="nv"> </span><span class="s">avklart</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">beslutning</span><span class="nv"> </span><span class="s">32.</span>
+
 <span class="w">  </span><span class="s">egenskapene</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">verifisert</span><span class="nv"> </span><span class="s">mot</span><span class="nv"> </span><span class="s">Core</span><span class="nv"> </span><span class="s">Business</span><span class="nv"> </span><span class="s">2.3.0;</span><span class="nv"> </span><span class="s">legal:companyActivity</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">rettet</span>
-<span class="w">  </span><span class="s">fra</span><span class="nv"> </span><span class="s">legal:companyActivty</span><span class="nv"> </span><span class="s">(beslutning</span><span class="nv"> </span><span class="s">19).'</span>
-<span class="nt">comments</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Brukes om juridiske enheter som eier eller driver virksomheter, for eksempel kommune,</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">fylkeskommune, aksjeselskap eller stiftelse. Samme enhet kan også være en virksomhet</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">(org:Organization).</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Vert brukt om juridiske einingar som eig eller driv verksemder, til dømes kommune,</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">fylkeskommune, aksjeselskap eller stifting. Same eining kan òg vere ei verksemd</span>
-<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">(org:Organization).</span>
-<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/kjerne</span>
+<span class="w">  </span><span class="s">fra</span><span class="nv"> </span><span class="s">legal:companyActivty</span><span class="nv"> </span><span class="s">(beslutning</span><span class="nv"> </span><span class="s">19).</span>
+
+<span class="w">  </span><span class="s">Brukes</span><span class="nv"> </span><span class="s">om</span><span class="nv"> </span><span class="s">juridiske</span><span class="nv"> </span><span class="s">enheter</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">eier</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">driver</span><span class="nv"> </span><span class="s">virksomheter,</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">eksempel</span><span class="nv"> </span><span class="s">kommune,</span>
+<span class="w">  </span><span class="s">fylkeskommune,</span><span class="nv"> </span><span class="s">aksjeselskap</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">stiftelse.</span><span class="nv"> </span><span class="s">Samme</span><span class="nv"> </span><span class="s">enhet</span><span class="nv"> </span><span class="s">kan</span><span class="nv"> </span><span class="s">også</span><span class="nv"> </span><span class="s">være</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">virksomhet</span>
+<span class="w">  </span><span class="s">(org:Organization).</span>
+
+<span class="w">  </span><span class="s">Vert</span><span class="nv"> </span><span class="s">brukt</span><span class="nv"> </span><span class="s">om</span><span class="nv"> </span><span class="s">juridiske</span><span class="nv"> </span><span class="s">einingar</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">eig</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">driv</span><span class="nv"> </span><span class="s">verksemder,</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">dømes</span><span class="nv"> </span><span class="s">kommune,</span>
+<span class="w">  </span><span class="s">fylkeskommune,</span><span class="nv"> </span><span class="s">aksjeselskap</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">stifting.</span><span class="nv"> </span><span class="s">Same</span><span class="nv"> </span><span class="s">eining</span><span class="nv"> </span><span class="s">kan</span><span class="nv"> </span><span class="s">òg</span><span class="nv"> </span><span class="s">vere</span><span class="nv"> </span><span class="s">ei</span><span class="nv"> </span><span class="s">verksemd</span>
+<span class="w">  </span><span class="s">(org:Organization).'</span>
+<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/kjerne</span>
 <span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://semiceu.github.io/Core-Business-Vocabulary/releases/2.3.0/</span>
 <span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">juridisk eining</span><span class="p">:</span>
@@ -4335,7 +4288,181 @@
 <span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">The unambiguous structured reference assigned to the Legal Entity</span>
 <span class="w">          </span><span class="l l-Scalar l-Scalar-Plain">by the legal authority that registered it.</span>
 <span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">organisasjonsnummer</span>
-<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/kjerne</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/kjerne</span>
+<span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">organisasjonsnummer</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">organisasjonsnummer</span>
+<span class="w">        </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">        </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">      </span><span class="nt">legal identifier</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">legal identifier</span>
+<span class="w">        </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">        </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="w">    </span><span class="nt">rank</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">1000</span>
+<span class="w">    </span><span class="nt">slot_uri</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">legal:legalIdentifier</span>
+<span class="w">    </span><span class="nt">domain_of</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">JuridiskEnhet</span>
+<span class="w">    </span><span class="nt">range</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Identifikator</span>
+<span class="w">    </span><span class="nt">multivalued</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+<span class="w">    </span><span class="nt">inlined</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+<span class="w">  </span><span class="nt">registrertNavn</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">registrertNavn</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Navnet den juridiske enheten er rettslig registrert under.</span>
+<span class="w">    </span><span class="nt">alt_descriptions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">nn</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Namnet den juridiske eininga er rettsleg registrert under.</span>
+<span class="w">      </span><span class="nt">en</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">The name under which the Legal Entity is legally registered.</span>
+<span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">navn</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/kjerne</span>
+<span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">namn</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">namn</span>
+<span class="w">        </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">        </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">      </span><span class="nt">legal name</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">legal name</span>
+<span class="w">        </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">        </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="w">    </span><span class="nt">rank</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">1000</span>
+<span class="w">    </span><span class="nt">slot_uri</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">legal:legalName</span>
+<span class="w">    </span><span class="nt">domain_of</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">JuridiskEnhet</span>
+<span class="w">    </span><span class="nt">multivalued</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+<span class="w">  </span><span class="nt">organisasjonsform</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">organisasjonsform</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Klassifiseringen av den juridiske enheten som medlem av en bestemt</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">gruppe i forbindelse med rettslig registrering.</span>
+<span class="w">    </span><span class="nt">alt_descriptions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">nn</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Klassifiseringa av den juridiske eininga som medlem av ei bestemd</span>
+<span class="w">          </span><span class="l l-Scalar l-Scalar-Plain">gruppe i samband med rettsleg registrering.</span>
+<span class="w">      </span><span class="nt">en</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">The classification of the Legal Entity as a member of a particular</span>
+<span class="w">          </span><span class="l l-Scalar l-Scalar-Plain">group in the context of legal registration.</span>
+<span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">organisasjonsform</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Beslutning</span><span class="nv"> </span><span class="s">33:</span><span class="nv"> </span><span class="s">Verdien</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">være</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">begrep</span><span class="nv"> </span><span class="s">(IRI)</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">kontrollert</span><span class="nv"> </span><span class="s">kodeliste.</span>
+<span class="w">      </span><span class="s">Hvilken</span><span class="nv"> </span><span class="s">kodeliste,</span><span class="nv"> </span><span class="s">bestemmes</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">profiler.</span>
+
+<span class="w">      </span><span class="s">Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Skal</span><span class="nv"> </span><span class="s">egenskapen</span><span class="nv"> </span><span class="s">stå</span><span class="nv"> </span><span class="s">på</span><span class="nv"> </span><span class="s">virksomhet</span><span class="nv"> </span><span class="s">(org:Organization),</span><span class="nv"> </span><span class="s">juridisk</span>
+<span class="w">      </span><span class="s">enhet</span><span class="nv"> </span><span class="s">(legal:LegalEntity)</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">begge?'</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/kjerne</span>
+<span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">organisasjonsform</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">organisasjonsform</span>
+<span class="w">        </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">        </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">      </span><span class="nt">legal form type</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">legal form type</span>
+<span class="w">        </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">        </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="w">    </span><span class="nt">rank</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">1000</span>
+<span class="w">    </span><span class="nt">slot_uri</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">legal:companyType</span>
+<span class="w">    </span><span class="nt">domain_of</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">JuridiskEnhet</span>
+<span class="w">    </span><span class="nt">range</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Begrep</span>
+<span class="w">    </span><span class="nt">multivalued</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+<span class="w">  </span><span class="nt">næringskode</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">næringskode</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Arbeidsområdet den juridiske enheten driver innenfor.</span>
+<span class="w">    </span><span class="nt">alt_descriptions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">nn</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Arbeidsområdet den juridiske eininga driv innanfor.</span>
+<span class="w">      </span><span class="nt">en</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">The area of work in which the Legal Entity is engaged.</span>
+<span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">næringskode</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Beslutning</span><span class="nv"> </span><span class="s">33:</span><span class="nv"> </span><span class="s">Verdien</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">være</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">begrep</span><span class="nv"> </span><span class="s">(IRI)</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">kontrollert</span><span class="nv"> </span><span class="s">kodeliste.</span>
+<span class="w">      </span><span class="s">Hvilken</span><span class="nv"> </span><span class="s">kodeliste,</span><span class="nv"> </span><span class="s">bestemmes</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">profiler.</span>
+
+<span class="w">      </span><span class="s">Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Skal</span><span class="nv"> </span><span class="s">egenskapen</span><span class="nv"> </span><span class="s">stå</span><span class="nv"> </span><span class="s">på</span><span class="nv"> </span><span class="s">virksomhet</span><span class="nv"> </span><span class="s">(org:Organization),</span><span class="nv"> </span><span class="s">juridisk</span>
+<span class="w">      </span><span class="s">enhet</span><span class="nv"> </span><span class="s">(legal:LegalEntity)</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">begge?'</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/kjerne</span>
+<span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">næringskode</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">næringskode</span>
+<span class="w">        </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">        </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">      </span><span class="nt">legal entity activity</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">legal entity activity</span>
+<span class="w">        </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">        </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="w">    </span><span class="nt">rank</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">1000</span>
+<span class="w">    </span><span class="nt">slot_uri</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">legal:companyActivity</span>
+<span class="w">    </span><span class="nt">domain_of</span><span class="p">:</span>
+<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">JuridiskEnhet</span>
+<span class="w">    </span><span class="nt">range</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Begrep</span>
+<span class="w">    </span><span class="nt">multivalued</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">true</span>
+<span class="nt">class_uri</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">legal:LegalEntity</span>
+</code></pre></div>
+</details>
+
+<h3 id="induced">Induced</h3>
+<details>
+<div class="highlight"><pre><span></span><code><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">JuridiskEnhet</span>
+<span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">En selvstendig næringsdrivende, et selskap eller en organisasjon som</span>
+<span class="w">  </span><span class="l l-Scalar l-Scalar-Plain">har juridiske rettigheter og plikter.</span>
+<span class="nt">alt_descriptions</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">nn</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Ein sjølvstendig næringsdrivande, eit selskap eller ein organisasjon</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">som har juridiske rettar og plikter.</span>
+<span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">juridisk enhet</span>
+<span class="nt">comments</span><span class="p">:</span>
+<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Avvik:</span><span class="nv"> </span><span class="s">definisjonen</span><span class="nv"> </span><span class="s">omfatter</span><span class="nv"> </span><span class="s">selvstendig</span><span class="nv"> </span><span class="s">næringsdrivende,</span><span class="nv"> </span><span class="s">men</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">enkeltpersonforetak</span>
+<span class="w">  </span><span class="s">er</span><span class="nv"> </span><span class="s">ikke</span><span class="nv"> </span><span class="s">eget</span><span class="nv"> </span><span class="s">rettssubjekt</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">norsk</span><span class="nv"> </span><span class="s">rett.</span><span class="nv"> </span><span class="s">Klassen</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">derfor</span><span class="nv"> </span><span class="s">litt</span><span class="nv"> </span><span class="s">bredere</span><span class="nv"> </span><span class="s">enn</span><span class="nv"> </span><span class="s">«juridisk</span>
+<span class="w">  </span><span class="s">person»,</span><span class="nv"> </span><span class="s">og</span><span class="nv"> </span><span class="s">etiketten</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">«juridisk</span><span class="nv"> </span><span class="s">enhet».</span><span class="nv"> </span><span class="s">En</span><span class="nv"> </span><span class="s">egen</span><span class="nv"> </span><span class="s">subklasse</span><span class="nv"> </span><span class="s">kjerne:JuridiskPerson</span>
+<span class="w">  </span><span class="s">kan</span><span class="nv"> </span><span class="s">legges</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">hvis</span><span class="nv"> </span><span class="s">det</span><span class="nv"> </span><span class="s">blir</span><span class="nv"> </span><span class="s">behov</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">å</span><span class="nv"> </span><span class="s">skille</span><span class="nv"> </span><span class="s">ut</span><span class="nv"> </span><span class="s">enkeltpersonforetak.</span><span class="nv"> </span><span class="s">Gjenbruksvalget</span>
+<span class="w">  </span><span class="s">skal</span><span class="nv"> </span><span class="s">revurderes</span><span class="nv"> </span><span class="s">før</span><span class="nv"> </span><span class="s">første</span><span class="nv"> </span><span class="s">produksjonsbruk.</span>
+
+<span class="w">  </span><span class="s">KILDE:</span><span class="nv"> </span><span class="s">Domene_utdanning_-_Egenskaper_per_klasse.xlsx</span><span class="nv"> </span><span class="s">(Legal</span><span class="nv"> </span><span class="s">Entity</span><span class="nv"> </span><span class="s">→</span><span class="nv"> </span><span class="s">legal:LegalEntity;</span>
+<span class="w">  </span><span class="s">IRI</span><span class="nv"> </span><span class="s">rettet</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">legal:legalEntity,</span><span class="nv"> </span><span class="s">beslutning</span><span class="nv"> </span><span class="s">19).</span><span class="nv"> </span><span class="s">EKSTERNT:</span><span class="nv"> </span><span class="s">Core</span><span class="nv"> </span><span class="s">Business</span><span class="nv"> </span><span class="s">2.3.0.</span>
+<span class="w">  </span><span class="s">Rolle</span><span class="nv"> </span><span class="s">avklart</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">beslutning</span><span class="nv"> </span><span class="s">32.</span>
+
+<span class="w">  </span><span class="s">egenskapene</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">verifisert</span><span class="nv"> </span><span class="s">mot</span><span class="nv"> </span><span class="s">Core</span><span class="nv"> </span><span class="s">Business</span><span class="nv"> </span><span class="s">2.3.0;</span><span class="nv"> </span><span class="s">legal:companyActivity</span><span class="nv"> </span><span class="s">er</span><span class="nv"> </span><span class="s">rettet</span>
+<span class="w">  </span><span class="s">fra</span><span class="nv"> </span><span class="s">legal:companyActivty</span><span class="nv"> </span><span class="s">(beslutning</span><span class="nv"> </span><span class="s">19).</span>
+
+<span class="w">  </span><span class="s">Brukes</span><span class="nv"> </span><span class="s">om</span><span class="nv"> </span><span class="s">juridiske</span><span class="nv"> </span><span class="s">enheter</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">eier</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">driver</span><span class="nv"> </span><span class="s">virksomheter,</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">eksempel</span><span class="nv"> </span><span class="s">kommune,</span>
+<span class="w">  </span><span class="s">fylkeskommune,</span><span class="nv"> </span><span class="s">aksjeselskap</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">stiftelse.</span><span class="nv"> </span><span class="s">Samme</span><span class="nv"> </span><span class="s">enhet</span><span class="nv"> </span><span class="s">kan</span><span class="nv"> </span><span class="s">også</span><span class="nv"> </span><span class="s">være</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">virksomhet</span>
+<span class="w">  </span><span class="s">(org:Organization).</span>
+
+<span class="w">  </span><span class="s">Vert</span><span class="nv"> </span><span class="s">brukt</span><span class="nv"> </span><span class="s">om</span><span class="nv"> </span><span class="s">juridiske</span><span class="nv"> </span><span class="s">einingar</span><span class="nv"> </span><span class="s">som</span><span class="nv"> </span><span class="s">eig</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">driv</span><span class="nv"> </span><span class="s">verksemder,</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">dømes</span><span class="nv"> </span><span class="s">kommune,</span>
+<span class="w">  </span><span class="s">fylkeskommune,</span><span class="nv"> </span><span class="s">aksjeselskap</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">stifting.</span><span class="nv"> </span><span class="s">Same</span><span class="nv"> </span><span class="s">eining</span><span class="nv"> </span><span class="s">kan</span><span class="nv"> </span><span class="s">òg</span><span class="nv"> </span><span class="s">vere</span><span class="nv"> </span><span class="s">ei</span><span class="nv"> </span><span class="s">verksemd</span>
+<span class="w">  </span><span class="s">(org:Organization).'</span>
+<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/kjerne</span>
+<span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://semiceu.github.io/Core-Business-Vocabulary/releases/2.3.0/</span>
+<span class="nt">structured_aliases</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">juridisk eining</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">juridisk eining</span>
+<span class="w">    </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">    </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">  </span><span class="nt">legal entity</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">legal entity</span>
+<span class="w">    </span><span class="nt">predicate</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">EXACT_SYNONYM</span>
+<span class="w">    </span><span class="nt">in_language</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="nt">attributes</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">registrertOrganisasjonsnummer</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">name</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">registrertOrganisasjonsnummer</span>
+<span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Den entydige, strukturerte referansen som myndigheten som registrerte</span>
+<span class="w">      </span><span class="l l-Scalar l-Scalar-Plain">den juridiske enheten, har tildelt den.</span>
+<span class="w">    </span><span class="nt">alt_descriptions</span><span class="p">:</span>
+<span class="w">      </span><span class="nt">nn</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">nn</span>
+<span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Den eintydige, strukturerte referansen som styresmakta som registrerte</span>
+<span class="w">          </span><span class="l l-Scalar l-Scalar-Plain">den juridiske eininga, har tildelt henne.</span>
+<span class="w">      </span><span class="nt">en</span><span class="p">:</span>
+<span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
+<span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">The unambiguous structured reference assigned to the Legal Entity</span>
+<span class="w">          </span><span class="l l-Scalar l-Scalar-Plain">by the legal authority that registered it.</span>
+<span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">organisasjonsnummer</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/kjerne</span>
 <span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">      </span><span class="nt">organisasjonsnummer</span><span class="p">:</span>
 <span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">organisasjonsnummer</span>
@@ -4365,7 +4492,7 @@
 <span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
 <span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">The name under which the Legal Entity is legally registered.</span>
 <span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">navn</span>
-<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/kjerne</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/kjerne</span>
 <span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">      </span><span class="nt">namn</span><span class="p">:</span>
 <span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">namn</span>
@@ -4397,13 +4524,13 @@
 <span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">The classification of the Legal Entity as a member of a particular</span>
 <span class="w">          </span><span class="l l-Scalar l-Scalar-Plain">group in the context of legal registration.</span>
 <span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">organisasjonsform</span>
-<span class="w">    </span><span class="nt">todos</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Skal</span><span class="nv"> </span><span class="s">egenskapen</span><span class="nv"> </span><span class="s">stå</span><span class="nv"> </span><span class="s">på</span><span class="nv"> </span><span class="s">virksomhet</span><span class="nv"> </span><span class="s">(org:Organization),</span><span class="nv"> </span><span class="s">juridisk</span>
-<span class="w">      </span><span class="s">enhet</span><span class="nv"> </span><span class="s">(legal:LegalEntity)</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">begge?'</span>
-<span class="w">    </span><span class="nt">notes</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
 <span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Beslutning</span><span class="nv"> </span><span class="s">33:</span><span class="nv"> </span><span class="s">Verdien</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">være</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">begrep</span><span class="nv"> </span><span class="s">(IRI)</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">kontrollert</span><span class="nv"> </span><span class="s">kodeliste.</span>
-<span class="w">      </span><span class="s">Hvilken</span><span class="nv"> </span><span class="s">kodeliste,</span><span class="nv"> </span><span class="s">bestemmes</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">profiler.'</span>
-<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/kjerne</span>
+<span class="w">      </span><span class="s">Hvilken</span><span class="nv"> </span><span class="s">kodeliste,</span><span class="nv"> </span><span class="s">bestemmes</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">profiler.</span>
+
+<span class="w">      </span><span class="s">Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Skal</span><span class="nv"> </span><span class="s">egenskapen</span><span class="nv"> </span><span class="s">stå</span><span class="nv"> </span><span class="s">på</span><span class="nv"> </span><span class="s">virksomhet</span><span class="nv"> </span><span class="s">(org:Organization),</span><span class="nv"> </span><span class="s">juridisk</span>
+<span class="w">      </span><span class="s">enhet</span><span class="nv"> </span><span class="s">(legal:LegalEntity)</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">begge?'</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/kjerne</span>
 <span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">      </span><span class="nt">organisasjonsform</span><span class="p">:</span>
 <span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">organisasjonsform</span>
@@ -4432,13 +4559,13 @@
 <span class="w">        </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
 <span class="w">        </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">The area of work in which the Legal Entity is engaged.</span>
 <span class="w">    </span><span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">næringskode</span>
-<span class="w">    </span><span class="nt">todos</span><span class="p">:</span>
-<span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Skal</span><span class="nv"> </span><span class="s">egenskapen</span><span class="nv"> </span><span class="s">stå</span><span class="nv"> </span><span class="s">på</span><span class="nv"> </span><span class="s">virksomhet</span><span class="nv"> </span><span class="s">(org:Organization),</span><span class="nv"> </span><span class="s">juridisk</span>
-<span class="w">      </span><span class="s">enhet</span><span class="nv"> </span><span class="s">(legal:LegalEntity)</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">begge?'</span>
-<span class="w">    </span><span class="nt">notes</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">comments</span><span class="p">:</span>
 <span class="w">    </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Beslutning</span><span class="nv"> </span><span class="s">33:</span><span class="nv"> </span><span class="s">Verdien</span><span class="nv"> </span><span class="s">skal</span><span class="nv"> </span><span class="s">være</span><span class="nv"> </span><span class="s">et</span><span class="nv"> </span><span class="s">begrep</span><span class="nv"> </span><span class="s">(IRI)</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">en</span><span class="nv"> </span><span class="s">kontrollert</span><span class="nv"> </span><span class="s">kodeliste.</span>
-<span class="w">      </span><span class="s">Hvilken</span><span class="nv"> </span><span class="s">kodeliste,</span><span class="nv"> </span><span class="s">bestemmes</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">profiler.'</span>
-<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/kjerne</span>
+<span class="w">      </span><span class="s">Hvilken</span><span class="nv"> </span><span class="s">kodeliste,</span><span class="nv"> </span><span class="s">bestemmes</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">profiler.</span>
+
+<span class="w">      </span><span class="s">Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Skal</span><span class="nv"> </span><span class="s">egenskapen</span><span class="nv"> </span><span class="s">stå</span><span class="nv"> </span><span class="s">på</span><span class="nv"> </span><span class="s">virksomhet</span><span class="nv"> </span><span class="s">(org:Organization),</span><span class="nv"> </span><span class="s">juridisk</span>
+<span class="w">      </span><span class="s">enhet</span><span class="nv"> </span><span class="s">(legal:LegalEntity)</span><span class="nv"> </span><span class="s">eller</span><span class="nv"> </span><span class="s">begge?'</span>
+<span class="w">    </span><span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/kjerne</span>
 <span class="w">    </span><span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">      </span><span class="nt">næringskode</span><span class="p">:</span>
 <span class="w">        </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">næringskode</span>

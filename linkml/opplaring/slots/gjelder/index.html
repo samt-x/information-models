@@ -2956,9 +2956,9 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#todos" class="md-nav__link">
+  <a href="#comments" class="md-nav__link">
     <span class="md-ellipsis">
-      TODOs
+      Comments
     </span>
   </a>
   
@@ -4018,9 +4018,9 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#todos" class="md-nav__link">
+  <a href="#comments" class="md-nav__link">
     <span class="md-ellipsis">
-      TODOs
+      Comments
     </span>
   </a>
   
@@ -4086,7 +4086,7 @@
 
 <h1 id="slot-gjelder-gjelder">Slot: gjelder (gjelder)</h1>
 <p><em>Angir hvem eller hva noe handler om.</em></p>
-<p>URI: <a href="https://example.com/opplaering/slot/gjelder">opplaering:slot/gjelder</a>
+<p>URI: <a href="https://samt-bu.no/models/opplaering/slot/gjelder">opplaering:slot/gjelder</a>
 Alias: gjelder</p>
 <!-- no inheritance hierarchy -->
 
@@ -4101,13 +4101,13 @@ Alias: gjelder</p>
 </thead>
 <tbody>
 <tr>
-<td><a href="../../classes/Dokumentasjon/">Dokumentasjon</a></td>
-<td>Dokument eller registrering som viser et resultat for en deltaker</td>
+<td><a href="../../classes/Resultat/">Resultat</a></td>
+<td>Det en deltaker oppnår gjennom et pedagogisk tilbud</td>
 <td>yes</td>
 </tr>
 <tr>
-<td><a href="../../classes/Resultat/">Resultat</a></td>
-<td>Det en deltaker oppnår gjennom et pedagogisk tilbud</td>
+<td><a href="../../classes/Dokumentasjon/">Dokumentasjon</a></td>
+<td>Dokument eller registrering som viser et resultat for en deltaker</td>
 <td>yes</td>
 </tr>
 </tbody>
@@ -4121,14 +4121,15 @@ Alias: gjelder</p>
 <p>Multivalued: True</p>
 </li>
 </ul>
-<h2 id="todos">TODOs</h2>
+<h2 id="comments">Comments</h2>
 <ul>
-<li>Åpen beslutning: Bør relasjonen fra opplaering:dokumentasjon peke til kjerne:person i stedet for deltaker?</li>
+<li>FORSLAG: Én generell egenskap for begge forekomstene i skissen; hvilke klasser den kobler, står i formene.
+Åpen beslutning: Bør relasjonen fra opplaering:dokumentasjon peke til kjerne:person i stedet for deltaker?</li>
 </ul>
 <h2 id="identifier-and-mapping-information">Identifier and Mapping Information</h2>
 <h3 id="schema-source">Schema Source</h3>
 <ul>
-<li>from schema: https://example.com/opplaering</li>
+<li>from schema: https://samt-bu.no/models/opplaering</li>
 </ul>
 <h2 id="mappings">Mappings</h2>
 <table>
@@ -4161,13 +4162,13 @@ Alias: gjelder</p>
 <span class="w">    </span><span class="nt">source</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">en</span>
 <span class="w">    </span><span class="nt">description</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Indicates whom or what something is about.</span>
 <span class="nt">title</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">gjelder</span>
-<span class="nt">todos</span><span class="p">:</span>
-<span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Bør</span><span class="nv"> </span><span class="s">relasjonen</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">opplaering:dokumentasjon</span><span class="nv"> </span><span class="s">peke</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">kjerne:person</span>
-<span class="w">  </span><span class="s">i</span><span class="nv"> </span><span class="s">stedet</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">deltaker?'</span>
-<span class="nt">notes</span><span class="p">:</span>
+<span class="nt">comments</span><span class="p">:</span>
 <span class="p p-Indicator">-</span><span class="w"> </span><span class="s">'FORSLAG:</span><span class="nv"> </span><span class="s">Én</span><span class="nv"> </span><span class="s">generell</span><span class="nv"> </span><span class="s">egenskap</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">begge</span><span class="nv"> </span><span class="s">forekomstene</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">skissen;</span><span class="nv"> </span><span class="s">hvilke</span><span class="nv"> </span><span class="s">klasser</span>
-<span class="w">  </span><span class="s">den</span><span class="nv"> </span><span class="s">kobler,</span><span class="nv"> </span><span class="s">står</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">formene.'</span>
-<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://example.com/opplaering</span>
+<span class="w">  </span><span class="s">den</span><span class="nv"> </span><span class="s">kobler,</span><span class="nv"> </span><span class="s">står</span><span class="nv"> </span><span class="s">i</span><span class="nv"> </span><span class="s">formene.</span>
+
+<span class="w">  </span><span class="s">Åpen</span><span class="nv"> </span><span class="s">beslutning:</span><span class="nv"> </span><span class="s">Bør</span><span class="nv"> </span><span class="s">relasjonen</span><span class="nv"> </span><span class="s">fra</span><span class="nv"> </span><span class="s">opplaering:dokumentasjon</span><span class="nv"> </span><span class="s">peke</span><span class="nv"> </span><span class="s">til</span><span class="nv"> </span><span class="s">kjerne:person</span>
+<span class="w">  </span><span class="s">i</span><span class="nv"> </span><span class="s">stedet</span><span class="nv"> </span><span class="s">for</span><span class="nv"> </span><span class="s">deltaker?'</span>
+<span class="nt">from_schema</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://samt-bu.no/models/opplaering</span>
 <span class="nt">structured_aliases</span><span class="p">:</span>
 <span class="w">  </span><span class="nt">gjeld</span><span class="p">:</span>
 <span class="w">    </span><span class="nt">literal_form</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">gjeld</span>
