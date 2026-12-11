@@ -5,6 +5,7 @@ theme:
   language: nb
   font: false
 markdown_extensions:
+  - md_in_html
   - pymdownx.superfences:
       custom_fences:
         - name: mermaid
