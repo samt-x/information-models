@@ -62,7 +62,7 @@ fi
 
 python3 -m venv "$work/venv"
 export PATH="$work/venv/bin:$PATH"
-python -m pip install linkml==1.9.5 linkml-runtime==1.9.5 rdflib==7.6.0 mkdocs==1.6.1 mkdocs-material==9.6.22
+python -m pip install linkml==1.12.1 linkml-runtime==1.12.1 rdflib==7.6.0 mkdocs==1.6.1 mkdocs-material==9.6.22
 
 curl -fsSL --retry 3 "https://codeload.github.com/microsoft/Ontology-Playground/tar.gz/$playground_rev" |
   tar -xz --strip-components=1 -C "$app"
