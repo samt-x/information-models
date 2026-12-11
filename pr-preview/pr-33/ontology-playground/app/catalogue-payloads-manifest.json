@@ -1,0 +1,631 @@
+{
+  "schemaVersion": 1,
+  "payloads": [
+    {
+      "payloadUrl": "catalogue-payloads/community/1010yab/university-class-search/6009cec2616450d092cf4bd990cf578619454799e7dbc773ca76dfda80ce69f2.json",
+      "payloadHash": "sha256:6009cec2616450d092cf4bd990cf578619454799e7dbc773ca76dfda80ce69f2"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/community/4iurchenko/preventive-healthcare/28619268a463d58177155b337f533b34fb57cd6de0fc10b4ed7d81ad85447fe7.json",
+      "payloadHash": "sha256:28619268a463d58177155b337f533b34fb57cd6de0fc10b4ed7d81ad85447fe7"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/community/a-villarruel/cruise-company-ontology/255f97c41bb33dda4f4a8605a26ef91abefcacd1823ebe392fddf0fc206d6968.json",
+      "payloadHash": "sha256:255f97c41bb33dda4f4a8605a26ef91abefcacd1823ebe392fddf0fc206d6968"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/community/a-villarruel/incident-management-ontology/a6c55739659d1f7f23e74535d34b0ec59064aefffba5faa9cfc2004adaa48b63.json",
+      "payloadHash": "sha256:a6c55739659d1f7f23e74535d34b0ec59064aefffba5faa9cfc2004adaa48b63"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/community/aala-ali/telecom-customer-insights/0df237042f27a0b6d36d62eb87fdc3034a7f24f558a80a7e0094b4a96fba13a1.json",
+      "payloadHash": "sha256:0df237042f27a0b6d36d62eb87fdc3034a7f24f558a80a7e0094b4a96fba13a1"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/community/antikas/openim/32554c02ae128c8ccecc1cb1ff445d70ae5ea48ce1dcc2b6c9c1d9941554edd8.json",
+      "payloadHash": "sha256:32554c02ae128c8ccecc1cb1ff445d70ae5ea48ce1dcc2b6c9c1d9941554edd8"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/community/bbreugel/emergency-management-agency/95ef7237305d1981e453fe2d55265bb6ebc2e0128bf5192cb8583569ccfe720d.json",
+      "payloadHash": "sha256:95ef7237305d1981e453fe2d55265bb6ebc2e0128bf5192cb8583569ccfe720d"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/community/daocoding/elements-of-software/8854e06791bc97e401a4e197e902028c73450c73a6d79255e9eb5c2c47792b83.json",
+      "payloadHash": "sha256:8854e06791bc97e401a4e197e902028c73450c73a6d79255e9eb5c2c47792b83"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/community/demonjd2026-afk/devops-value-stream-release-intelligence/85acd76e3104ae358421c095bb52fd21f3cdf0721924c517dd58cb9f75685221.json",
+      "payloadHash": "sha256:85acd76e3104ae358421c095bb52fd21f3cdf0721924c517dd58cb9f75685221"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/community/demonjd2026-afk/incident-management/218b59ea2283d4be3090d839e0133327929f7b5f8f3a91f47a7ca3dc26251b58.json",
+      "payloadHash": "sha256:218b59ea2283d4be3090d839e0133327929f7b5f8f3a91f47a7ca3dc26251b58"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/community/intech01/sales-analytics-that-speaks-business/5ca8e910fafaac882cc0b0bedec90130ce06299141e487d0ada6b065c504edf2.json",
+      "payloadHash": "sha256:5ca8e910fafaac882cc0b0bedec90130ce06299141e487d0ada6b065c504edf2"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/community/marshall3366/service-order-management/9f198ecc77335c19498e33b90dfc08a1f2452a92c82d68bc6be305da84ac2645.json",
+      "payloadHash": "sha256:9f198ecc77335c19498e33b90dfc08a1f2452a92c82d68bc6be305da84ac2645"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/community/mudassar-data-ai/learning-ontology/f832e161e5990c3c0113af13c4c971113533a12d20e13c714bee17910e8674ef.json",
+      "payloadHash": "sha256:f832e161e5990c3c0113af13c4c971113533a12d20e13c714bee17910e8674ef"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/community/ravi-chandu/hr-system/8f48ea5e96945cd466ee2765cb9b5ded1c935263654cf575242237aeb9a86508.json",
+      "payloadHash": "sha256:8f48ea5e96945cd466ee2765cb9b5ded1c935263654cf575242237aeb9a86508"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/community/ravi-chandu/supply-chain-disruption-risk-propagation/2527edd03a175626aab0200d765d35739dd30165d6fa9101331d35cb0b3a39d9.json",
+      "payloadHash": "sha256:2527edd03a175626aab0200d765d35739dd30165d6fa9101331d35cb0b3a39d9"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/community/sandervandevelde/productionline-ontology-sample/cc67922fd472015da6801e1f9f60a8301c5ce10dfcae2184ad715817f537a10c.json",
+      "payloadHash": "sha256:cc67922fd472015da6801e1f9f60a8301c5ce10dfcae2184ad715817f537a10c"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/community/taylorsamy/discord-server-ontology/8eaac2e8941a77f2d6039fcb515180d38d33295639ba580fedda8cafea7f16a7.json",
+      "payloadHash": "sha256:8eaac2e8941a77f2d6039fcb515180d38d33295639ba580fedda8cafea7f16a7"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/community/vaibhavius/baby-routine-tracking/1f25885f8703c0721ab3951fb24b700a276cc68db7357f190d420519a00b0c8f.json",
+      "payloadHash": "sha256:1f25885f8703c0721ab3951fb24b700a276cc68db7357f190d420519a00b0c8f"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/community/vaibhavius/fabric-data-quality/d6f0fd4602493fc86512438f5f7eb00639e2ecb697fb7dc2cfa7469818714c54.json",
+      "payloadHash": "sha256:d6f0fd4602493fc86512438f5f7eb00639e2ecb697fb7dc2cfa7469818714c54"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/community/zamsam6931/clinical-supply-chain-management/e1a127d9923ecb4bf5f15bdae92fc027d190e595ea586c01d12b54be76c2f095.json",
+      "payloadHash": "sha256:e1a127d9923ecb4bf5f15bdae92fc027d190e595ea586c01d12b54be76c2f095"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/external/brick-schema/brick/4b5f9c1bd58abcd323fb6f8b2a58e3652883c1c8504bc80fe4708853431210e9.json",
+      "payloadHash": "sha256:4b5f9c1bd58abcd323fb6f8b2a58e3652883c1c8504bc80fe4708853431210e9"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/external/fibo/geographic-hierarchy/246e88a8ca2837da661ce30336e0a18e4459f1d2081210d8275ed8dfb52b223e.json",
+      "payloadHash": "sha256:246e88a8ca2837da661ce30336e0a18e4459f1d2081210d8275ed8dfb52b223e"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/external/fibo/industry-classification/1dafe31830df53017c8a54a484b520a6b442b4d22457d402ecc5e70cf652d600.json",
+      "payloadHash": "sha256:1dafe31830df53017c8a54a484b520a6b442b4d22457d402ecc5e70cf652d600"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/external/fibo/loan-classification/260f70cd2666d0ba524dec22f64d1d9f440a75cdd6fec6257d0a1d92558dbe86.json",
+      "payloadHash": "sha256:260f70cd2666d0ba524dec22f64d1d9f440a75cdd6fec6257d0a1d92558dbe86"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/external/fibo/loans-general/272572eca7b259198ca6531a882dd1703d7ee2882d06e5b18c25582c353a9a6f.json",
+      "payloadHash": "sha256:272572eca7b259198ca6531a882dd1703d7ee2882d06e5b18c25582c353a9a6f"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/external/fibo/regulatory-context/1ea7b21b200e88e0ccffe0f8dc5b5b4daf0146b0342fee452eb058a8301c6b07.json",
+      "payloadHash": "sha256:1ea7b21b200e88e0ccffe0f8dc5b5b4daf0146b0342fee452eb058a8301c6b07"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/external/pizza-ontology/pizza/2b7812c6424839cbef2e968152591c06c116328c616abc5292ab2597773b7680.json",
+      "payloadHash": "sha256:2b7812c6424839cbef2e968152591c06c116328c616abc5292ab2597773b7680"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/external/samt-bu/all/3382cfa10207831b7fb3ead3a3efeec86b7467f33ecb6c292ad494e548a2baa5.json",
+      "payloadHash": "sha256:3382cfa10207831b7fb3ead3a3efeec86b7467f33ecb6c292ad494e548a2baa5"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/external/samt-bu/model-kjerne/b9f48598bf2ba13cb312fc22cfe63ac952b8eb2519b38be8f6610bd53dada9a9.json",
+      "payloadHash": "sha256:b9f48598bf2ba13cb312fc22cfe63ac952b8eb2519b38be8f6610bd53dada9a9"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/external/samt-bu/model-opplaring/2dc18b50540c1bc707e84da5e1d3cfc1878314a727a3770e046305dc17cc3af5.json",
+      "payloadHash": "sha256:2dc18b50540c1bc707e84da5e1d3cfc1878314a727a3770e046305dc17cc3af5"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/external/schema-org/creative-work/9bf23b35df6ca0af4bbe16dafda9049cc5d50b845436181bac9329524fe0a6d1.json",
+      "payloadHash": "sha256:9bf23b35df6ca0af4bbe16dafda9049cc5d50b845436181bac9329524fe0a6d1"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/external/schema-org/event/789c2a7b427a9d42ca398145af75b96b95ef0ad03140f512ceb2ade6d73776a3.json",
+      "payloadHash": "sha256:789c2a7b427a9d42ca398145af75b96b95ef0ad03140f512ceb2ade6d73776a3"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/external/schema-org/local-business/08885d58f2c29fa3a9816e7db43af061c28d62545cdb818e49f2c0442358ca11.json",
+      "payloadHash": "sha256:08885d58f2c29fa3a9816e7db43af061c28d62545cdb818e49f2c0442358ca11"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/external/schema-org/medical-entity/e98dfd6c324fb05234d07de501c6faea00e93ad010d1e06013c488b87e6dd24f.json",
+      "payloadHash": "sha256:e98dfd6c324fb05234d07de501c6faea00e93ad010d1e06013c488b87e6dd24f"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/cosmic-coffee/6283e69f9e1333d2ce6e6d2d71c5506458c4740b310be45b62912e1be3178a5e.json",
+      "payloadHash": "sha256:6283e69f9e1333d2ce6e6d2d71c5506458c4740b310be45b62912e1be3178a5e"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/cosmic-coffee-step-1/25e43e2c74eff5414cbd7e5dc5d0de4ae56e43ad8f65a80a85066a5301d0c399.json",
+      "payloadHash": "sha256:25e43e2c74eff5414cbd7e5dc5d0de4ae56e43ad8f65a80a85066a5301d0c399"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/cosmic-coffee-step-2/7c82e4e34238415f1d6f6a8d12d6278228c584b428aa5abc96cb2d0f50a54bf3.json",
+      "payloadHash": "sha256:7c82e4e34238415f1d6f6a8d12d6278228c584b428aa5abc96cb2d0f50a54bf3"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/cosmic-coffee-step-3/23d74aa0a4f433a90906154a6fbfd542f658fe1bc5d8bcf1e1091a83e8713ade.json",
+      "payloadHash": "sha256:23d74aa0a4f433a90906154a6fbfd542f658fe1bc5d8bcf1e1091a83e8713ade"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/ecommerce/0b6e60e8bb32eb0a64b87114e579fb66b5766b0a817e3e3d65c0c70279303592.json",
+      "payloadHash": "sha256:0b6e60e8bb32eb0a64b87114e579fb66b5766b0a817e3e3d65c0c70279303592"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/ecommerce-step-1/1d5d3b7f097de3cd39b05a2867670a3fbd0957147e2cbd352ac25c30d38b78c5.json",
+      "payloadHash": "sha256:1d5d3b7f097de3cd39b05a2867670a3fbd0957147e2cbd352ac25c30d38b78c5"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/ecommerce-step-2/676bc585e0c24ac9fb0a833675b2b19f198178c49207f0b6ab5f9606e377a47d.json",
+      "payloadHash": "sha256:676bc585e0c24ac9fb0a833675b2b19f198178c49207f0b6ab5f9606e377a47d"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/ecommerce-step-3/00366d8947f79f9bfc84832fe3fbf68e6b209d1af2e085aaf40e9300aba5b47e.json",
+      "payloadHash": "sha256:00366d8947f79f9bfc84832fe3fbf68e6b209d1af2e085aaf40e9300aba5b47e"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/fibo-loans-step-1/b78232d0050723f74f00be692906cb872d1e058d3b9c407ca2d17f3d00c5811d.json",
+      "payloadHash": "sha256:b78232d0050723f74f00be692906cb872d1e058d3b9c407ca2d17f3d00c5811d"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/fibo-loans-step-2/1605bc6168dbea905045772c9c86827a501589fbe1e3b216ddc64263ce8bec02.json",
+      "payloadHash": "sha256:1605bc6168dbea905045772c9c86827a501589fbe1e3b216ddc64263ce8bec02"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/fibo-loans-step-3/776b20681aac6c8bb6db6cfb42f08fa43dd3d6b509636078dfaa7eab9d8b08e9.json",
+      "payloadHash": "sha256:776b20681aac6c8bb6db6cfb42f08fa43dd3d6b509636078dfaa7eab9d8b08e9"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/fibo-loans-step-4/e3aaa97620868ac6d1153acf02e9871de91e9cbe786234cbf60f05fa4caff18c.json",
+      "payloadHash": "sha256:e3aaa97620868ac6d1153acf02e9871de91e9cbe786234cbf60f05fa4caff18c"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/fibo-risk-step-1/5d5a4ce80dbd41520b93840e62069a29b8ade54b03f307f5767b4ebd1ba228e8.json",
+      "payloadHash": "sha256:5d5a4ce80dbd41520b93840e62069a29b8ade54b03f307f5767b4ebd1ba228e8"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/fibo-risk-step-2/12c87eed0f66f94d45a1e213e10892e90633114d387ee8d901e3793fde07c87d.json",
+      "payloadHash": "sha256:12c87eed0f66f94d45a1e213e10892e90633114d387ee8d901e3793fde07c87d"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/fibo-risk-step-3/356a0fb4ffe5fe6abea3cc03781bc8ac967016bc678df77b3d90ccd5a9c68e89.json",
+      "payloadHash": "sha256:356a0fb4ffe5fe6abea3cc03781bc8ac967016bc678df77b3d90ccd5a9c68e89"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/fibo-risk-step-4/6b1d98068293ae33d9dfd6c33ae87aadf164059f34a3e1c39c12290437dcd90b.json",
+      "payloadHash": "sha256:6b1d98068293ae33d9dfd6c33ae87aadf164059f34a3e1c39c12290437dcd90b"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/finance/2ed25623a764697ec0b2e0f5ea3a31d245c699226659317b1ec09c31317e49a8.json",
+      "payloadHash": "sha256:2ed25623a764697ec0b2e0f5ea3a31d245c699226659317b1ec09c31317e49a8"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/finance-step-1/ef3834b45e96083e718b3a21c64d390b0f6895f79a8cc89f759fe5dcce03f7f6.json",
+      "payloadHash": "sha256:ef3834b45e96083e718b3a21c64d390b0f6895f79a8cc89f759fe5dcce03f7f6"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/finance-step-2/d99ed1096cfcad493820defd69f9a966d6bc16ade3d6c1bb9fb91b6a430f6571.json",
+      "payloadHash": "sha256:d99ed1096cfcad493820defd69f9a966d6bc16ade3d6c1bb9fb91b6a430f6571"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/finance-step-3/5aa0baef2bc78442fec028d82ee8ac47725b072980265f244889c3f4e81e3456.json",
+      "payloadHash": "sha256:5aa0baef2bc78442fec028d82ee8ac47725b072980265f244889c3f4e81e3456"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/healthcare/e85d446b20bfc7f86f9e3cc3b1f61b3b0086356c5352bf974c986b9e89646630.json",
+      "payloadHash": "sha256:e85d446b20bfc7f86f9e3cc3b1f61b3b0086356c5352bf974c986b9e89646630"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/healthcare-step-1/9ffd73e33869fbf0a2311a3403ab17a1a1487a00509e12d9df227cc23ff8d159.json",
+      "payloadHash": "sha256:9ffd73e33869fbf0a2311a3403ab17a1a1487a00509e12d9df227cc23ff8d159"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/healthcare-step-2/f293ee1bc15b322e091e239f2ef954faf7db9a0030aaf8598c3493f601a09a2d.json",
+      "payloadHash": "sha256:f293ee1bc15b322e091e239f2ef954faf7db9a0030aaf8598c3493f601a09a2d"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/healthcare-step-3/10677ad5126fedbede3a855bce6298c77218371dfe18addb197d8c057206cc28.json",
+      "payloadHash": "sha256:10677ad5126fedbede3a855bce6298c77218371dfe18addb197d8c057206cc28"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/iq-lab-retail-step-1/1fa3331415e85e375304d82d885fba3a6a292955a5fe529071964e51490d6fc5.json",
+      "payloadHash": "sha256:1fa3331415e85e375304d82d885fba3a6a292955a5fe529071964e51490d6fc5"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/iq-lab-retail-step-2/4df73b6d0959157697610286e49828dc26291ca513a076403745906b9ccd8146.json",
+      "payloadHash": "sha256:4df73b6d0959157697610286e49828dc26291ca513a076403745906b9ccd8146"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/iq-lab-retail-step-3/ed5e12382fe99ed7a9ee6cf9aebb366c6a9fb09beedec77b5fc7352f0e60d218.json",
+      "payloadHash": "sha256:ed5e12382fe99ed7a9ee6cf9aebb366c6a9fb09beedec77b5fc7352f0e60d218"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/iq-lab-retail-step-4/882db442c66ea0d6d9e13a27436ba25467ed72dd7a37b8c6f0e157157e3f75eb.json",
+      "payloadHash": "sha256:882db442c66ea0d6d9e13a27436ba25467ed72dd7a37b8c6f0e157157e3f75eb"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/iq-lab-retail-step-5/6a16fd71da85e5a514854cab23e9e5f0ea025a3fc852b81328f9232964b593c6.json",
+      "payloadHash": "sha256:6a16fd71da85e5a514854cab23e9e5f0ea025a3fc852b81328f9232964b593c6"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/iq-lab-retail-step-6/163dd0bf0b2f0d6c9594f6b6b2be5f0689cb1278e5f0100cc5a30f5ad9820fec.json",
+      "payloadHash": "sha256:163dd0bf0b2f0d6c9594f6b6b2be5f0689cb1278e5f0100cc5a30f5ad9820fec"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/manufacturing/54c5065f2baa61b94323db23637aa40e5c5bbbffba4ff513805cf2dde8832393.json",
+      "payloadHash": "sha256:54c5065f2baa61b94323db23637aa40e5c5bbbffba4ff513805cf2dde8832393"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/manufacturing-step-1/3dad071fef9a0908ab810938a1bdf38a86247cb9acface03636d19f454db9948.json",
+      "payloadHash": "sha256:3dad071fef9a0908ab810938a1bdf38a86247cb9acface03636d19f454db9948"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/manufacturing-step-2/3a743ffb6ec98f3426b4421c7ae9dc9dad290378ef56c1ac6e389287ea1cec02.json",
+      "payloadHash": "sha256:3a743ffb6ec98f3426b4421c7ae9dc9dad290378ef56c1ac6e389287ea1cec02"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/manufacturing-step-3/f9025b662a6ace3aa47809389db6a318b6e0f8d8ff49b9de632554f6fa61a7ad.json",
+      "payloadHash": "sha256:f9025b662a6ace3aa47809389db6a318b6e0f8d8ff49b9de632554f6fa61a7ad"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/university/9015ad7cbb218db8d14716de186550d51e28e3551f2dc9ba63544203d520f398.json",
+      "payloadHash": "sha256:9015ad7cbb218db8d14716de186550d51e28e3551f2dc9ba63544203d520f398"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/university-step-1/e0ad0fea1b8b5c15a9d2f4d48dafdaae1852648476adeeede1c6705503b9a50f.json",
+      "payloadHash": "sha256:e0ad0fea1b8b5c15a9d2f4d48dafdaae1852648476adeeede1c6705503b9a50f"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/university-step-2/c06ffe554c4e51a88b5c2a833b0feea74ab61059e2b3d1b21ac15a0bed3fe8e0.json",
+      "payloadHash": "sha256:c06ffe554c4e51a88b5c2a833b0feea74ab61059e2b3d1b21ac15a0bed3fe8e0"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/university-step-3/9d8aa92d1c1af4d0c0852732415790a9fb8c35ef8768183167beda15808f0d07.json",
+      "payloadHash": "sha256:9d8aa92d1c1af4d0c0852732415790a9fb8c35ef8768183167beda15808f0d07"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/zava-grove-to-shelf/0a9e7bbef65c8f4955b1980ce426ba83c7463f08383ed52b125e3b6cd202204c.json",
+      "payloadHash": "sha256:0a9e7bbef65c8f4955b1980ce426ba83c7463f08383ed52b125e3b6cd202204c"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/zava-grove-to-shelf-step-1/8fb836c2613c5831543b618ed3589ca204cc0839dc6abaabec1be545957e158d.json",
+      "payloadHash": "sha256:8fb836c2613c5831543b618ed3589ca204cc0839dc6abaabec1be545957e158d"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/zava-grove-to-shelf-step-2/0ea3804fe5865ad26f5bde5db7dc71c3826b4baeedd52a29f4c8f0c82406cbf4.json",
+      "payloadHash": "sha256:0ea3804fe5865ad26f5bde5db7dc71c3826b4baeedd52a29f4c8f0c82406cbf4"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/zava-grove-to-shelf-step-3/01a0dec78c0ace5c2625b604fb93de875159a54376959f094d2261324feb5942.json",
+      "payloadHash": "sha256:01a0dec78c0ace5c2625b604fb93de875159a54376959f094d2261324feb5942"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/zava-grove-to-shelf-step-4/baaff405520a6da7c604fea1a8c33a1437ab128237e724e6aa211cff4c2b9961.json",
+      "payloadHash": "sha256:baaff405520a6da7c604fea1a8c33a1437ab128237e724e6aa211cff4c2b9961"
+    },
+    {
+      "payloadUrl": "catalogue-payloads/official/zava-grove-to-shelf-step-5/a3b3e3f5abf46f5cdadc3fb6292f7aff7cc9cef6c5e597491005fa99accf8980.json",
+      "payloadHash": "sha256:a3b3e3f5abf46f5cdadc3fb6292f7aff7cc9cef6c5e597491005fa99accf8980"
+    }
+  ],
+  "sources": [
+    {
+      "sourceArtifactUrl": "catalogue-sources/community/1010yab/university-class-search/01b41666cc5e2f70f0d27071093113df94432fd7c50d62e121f97c58ab8ddfdb.rdf",
+      "sourceArtifactHash": "sha256:01b41666cc5e2f70f0d27071093113df94432fd7c50d62e121f97c58ab8ddfdb"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/community/4iurchenko/preventive-healthcare/937db3a08ac2ab5426f383251dc9795b45e1e261c5ff122663332d89ff6b6fe2.rdf",
+      "sourceArtifactHash": "sha256:937db3a08ac2ab5426f383251dc9795b45e1e261c5ff122663332d89ff6b6fe2"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/community/a-villarruel/cruise-company-ontology/2e58614eed6c79fcf35e5cf79e3b7a0e5d719007a63421ebe940506ca5bb5851.rdf",
+      "sourceArtifactHash": "sha256:2e58614eed6c79fcf35e5cf79e3b7a0e5d719007a63421ebe940506ca5bb5851"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/community/a-villarruel/incident-management-ontology/218b0a1cf667c1c94130fe62f90a5003d434a5553e7ef0d0e42595fd58f25f7f.rdf",
+      "sourceArtifactHash": "sha256:218b0a1cf667c1c94130fe62f90a5003d434a5553e7ef0d0e42595fd58f25f7f"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/community/aala-ali/telecom-customer-insights/8ee0b09b0e74905f0e58a35947b018738d960f46b7c1158a02d634e0078ab4e9.rdf",
+      "sourceArtifactHash": "sha256:8ee0b09b0e74905f0e58a35947b018738d960f46b7c1158a02d634e0078ab4e9"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/community/antikas/openim/aa856bb06348b1c48dd0fc5129046283c4d88db0f36516c544fc320ad7076ea7.rdf",
+      "sourceArtifactHash": "sha256:aa856bb06348b1c48dd0fc5129046283c4d88db0f36516c544fc320ad7076ea7"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/community/bbreugel/emergency-management-agency/a7b2f3ca6d9f953ce764a73696fac2d408edda8a9b161c2cb45fdd231843859f.rdf",
+      "sourceArtifactHash": "sha256:a7b2f3ca6d9f953ce764a73696fac2d408edda8a9b161c2cb45fdd231843859f"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/community/daocoding/elements-of-software/13fa76e51fb7faeb6177d57f57b055289e86c6037fa99d68ceaf9d305b3e726e.rdf",
+      "sourceArtifactHash": "sha256:13fa76e51fb7faeb6177d57f57b055289e86c6037fa99d68ceaf9d305b3e726e"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/community/demonjd2026-afk/devops-value-stream-release-intelligence/3769d1c30e3a85d625a428314ffc6806e02059d23a7488e65615c4d4a6a2d70b.rdf",
+      "sourceArtifactHash": "sha256:3769d1c30e3a85d625a428314ffc6806e02059d23a7488e65615c4d4a6a2d70b"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/community/demonjd2026-afk/incident-management/d166a49204bd7800509542f548479ffbc8e82f402af90ae3a062ecc2d40b72d3.rdf",
+      "sourceArtifactHash": "sha256:d166a49204bd7800509542f548479ffbc8e82f402af90ae3a062ecc2d40b72d3"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/community/intech01/sales-analytics-that-speaks-business/7ade3e97f9893d7966c160fe3f4f26665e926a535aa1520319e7c49016a0a12d.rdf",
+      "sourceArtifactHash": "sha256:7ade3e97f9893d7966c160fe3f4f26665e926a535aa1520319e7c49016a0a12d"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/community/marshall3366/service-order-management/79e3344142bb5e50c48eaf51611958f6d4d006415d7a3653a5399f7ec42cfcdf.rdf",
+      "sourceArtifactHash": "sha256:79e3344142bb5e50c48eaf51611958f6d4d006415d7a3653a5399f7ec42cfcdf"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/community/mudassar-data-ai/learning-ontology/f8bfc46b23b96165d451db271c7243dcd4ef62834dc957f59c3e0928aa8fc1a0.rdf",
+      "sourceArtifactHash": "sha256:f8bfc46b23b96165d451db271c7243dcd4ef62834dc957f59c3e0928aa8fc1a0"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/community/ravi-chandu/hr-system/7f8876037f931d1b0a81875f9cd7f3cfee9104ccf970de8dc9e1618cf8e0df84.rdf",
+      "sourceArtifactHash": "sha256:7f8876037f931d1b0a81875f9cd7f3cfee9104ccf970de8dc9e1618cf8e0df84"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/community/ravi-chandu/supply-chain-disruption-risk-propagation/c1571a7c7e7bc2bc0c397dfeeea436fb91ddfd232078b49238716dc5ec346fb4.rdf",
+      "sourceArtifactHash": "sha256:c1571a7c7e7bc2bc0c397dfeeea436fb91ddfd232078b49238716dc5ec346fb4"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/community/sandervandevelde/productionline-ontology-sample/688e6b35300401417553a0f6476dcba5f5dd3a29a7b408ec1a3a6faaab7c64d0.rdf",
+      "sourceArtifactHash": "sha256:688e6b35300401417553a0f6476dcba5f5dd3a29a7b408ec1a3a6faaab7c64d0"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/community/taylorsamy/discord-server-ontology/d71bf9eef2f9da8e12d576884180e73daa9349eb4dfb1889a851b4ea57b80121.rdf",
+      "sourceArtifactHash": "sha256:d71bf9eef2f9da8e12d576884180e73daa9349eb4dfb1889a851b4ea57b80121"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/community/vaibhavius/baby-routine-tracking/ba2c3b0ad6eb1c3579881307d04a8bcf49a7732a5e0b1a185e5b50c247b1a956.rdf",
+      "sourceArtifactHash": "sha256:ba2c3b0ad6eb1c3579881307d04a8bcf49a7732a5e0b1a185e5b50c247b1a956"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/community/vaibhavius/fabric-data-quality/abf21c991cbd92a454c336691bc4f96e5849e1c529b0f3690fdfd51c25295f37.rdf",
+      "sourceArtifactHash": "sha256:abf21c991cbd92a454c336691bc4f96e5849e1c529b0f3690fdfd51c25295f37"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/community/zamsam6931/clinical-supply-chain-management/a494fc35ebce0ed858adddb45936b9806363dbab4a7aecf226f7fd3249e97d47.rdf",
+      "sourceArtifactHash": "sha256:a494fc35ebce0ed858adddb45936b9806363dbab4a7aecf226f7fd3249e97d47"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/external/brick-schema/brick/655939e9b655b7bb890e47c2015d046f41cb2dc6f314895490ebe6c14c5fc423.rdf",
+      "sourceArtifactHash": "sha256:655939e9b655b7bb890e47c2015d046f41cb2dc6f314895490ebe6c14c5fc423"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/external/fibo/geographic-hierarchy/4a51025d3127de3214fb33378a98ea21b39b412374954f6a414d332657a653ea.rdf",
+      "sourceArtifactHash": "sha256:4a51025d3127de3214fb33378a98ea21b39b412374954f6a414d332657a653ea"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/external/fibo/industry-classification/df49385be3d29b962f27fc5332b46fd9a19156d4f75889545b620c128fb6f2a7.rdf",
+      "sourceArtifactHash": "sha256:df49385be3d29b962f27fc5332b46fd9a19156d4f75889545b620c128fb6f2a7"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/external/fibo/loan-classification/e1f037a23b419c31b331b609f22989663799db9e35ce7938305dca9ded35248f.rdf",
+      "sourceArtifactHash": "sha256:e1f037a23b419c31b331b609f22989663799db9e35ce7938305dca9ded35248f"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/external/fibo/loans-general/9feeb97d76db6855db0c46d56a582542fd7f54b162797cda99ef797817a9f96c.rdf",
+      "sourceArtifactHash": "sha256:9feeb97d76db6855db0c46d56a582542fd7f54b162797cda99ef797817a9f96c"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/external/fibo/regulatory-context/dcb6f66b3646f9068c9a71afc6dc527b66af36665b900a7457545c08dff9fa66.rdf",
+      "sourceArtifactHash": "sha256:dcb6f66b3646f9068c9a71afc6dc527b66af36665b900a7457545c08dff9fa66"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/external/pizza-ontology/pizza/0b0c5d3e90ec35b9a7d5d3ab81bbeba4ce8341fca3338449be9f8ca96d0a2355.rdf",
+      "sourceArtifactHash": "sha256:0b0c5d3e90ec35b9a7d5d3ab81bbeba4ce8341fca3338449be9f8ca96d0a2355"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/external/samt-bu/all/161da3c6c2333189c1a9c71d0473d071d78db3392ddbaebc9c5f830ea5c79796.rdf",
+      "sourceArtifactHash": "sha256:161da3c6c2333189c1a9c71d0473d071d78db3392ddbaebc9c5f830ea5c79796"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/external/samt-bu/model-kjerne/f2969b59886c80cd7aff451f0c1023fedeacd812485974de01bea1cdd84b05f7.rdf",
+      "sourceArtifactHash": "sha256:f2969b59886c80cd7aff451f0c1023fedeacd812485974de01bea1cdd84b05f7"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/external/samt-bu/model-opplaring/7412210a53bc87f404793dd495d4d5068d9acb3e307688ecb3c997c75dbb2fdc.rdf",
+      "sourceArtifactHash": "sha256:7412210a53bc87f404793dd495d4d5068d9acb3e307688ecb3c997c75dbb2fdc"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/external/schema-org/creative-work/273f4e64ca279f6fa4b9929148074c4d4c3ea130f983a3b2e6c5fe17b5943a38.rdf",
+      "sourceArtifactHash": "sha256:273f4e64ca279f6fa4b9929148074c4d4c3ea130f983a3b2e6c5fe17b5943a38"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/external/schema-org/event/46954279f9efdb478447885062b41080bf9182285165f994e50f35b452b80e23.rdf",
+      "sourceArtifactHash": "sha256:46954279f9efdb478447885062b41080bf9182285165f994e50f35b452b80e23"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/external/schema-org/local-business/19c711a846414279e08964562dee804b72d17a4cf4dde1a31acaf2e1d2553af7.rdf",
+      "sourceArtifactHash": "sha256:19c711a846414279e08964562dee804b72d17a4cf4dde1a31acaf2e1d2553af7"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/external/schema-org/medical-entity/ece1d4db3578400d25df491869772b3a3d3e6ac417e8fa6163a4432ae2a96732.rdf",
+      "sourceArtifactHash": "sha256:ece1d4db3578400d25df491869772b3a3d3e6ac417e8fa6163a4432ae2a96732"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/cosmic-coffee/19d95caa7171970dae3d467648a3dd23ae1a6a20409dd0a8f39e2f95a518de60.rdf",
+      "sourceArtifactHash": "sha256:19d95caa7171970dae3d467648a3dd23ae1a6a20409dd0a8f39e2f95a518de60"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/cosmic-coffee-step-1/92d580814f85c18f5ba35a02fdbc8f94a30edfb1ec0ca8d917c29fb71fe9c282.rdf",
+      "sourceArtifactHash": "sha256:92d580814f85c18f5ba35a02fdbc8f94a30edfb1ec0ca8d917c29fb71fe9c282"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/cosmic-coffee-step-2/882c0bc24f06b245cf0b9552dd6d6949bfbe1f243d375a0bf04a0deea0882365.rdf",
+      "sourceArtifactHash": "sha256:882c0bc24f06b245cf0b9552dd6d6949bfbe1f243d375a0bf04a0deea0882365"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/cosmic-coffee-step-3/3926e6899c63120d6391e8e2c030231cb5d134c7b539ebecd0318249aa9e9e34.rdf",
+      "sourceArtifactHash": "sha256:3926e6899c63120d6391e8e2c030231cb5d134c7b539ebecd0318249aa9e9e34"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/ecommerce/8f7cf81d1796260ef774f77652b0054aac991386a91a674b7e649f5c7e64893b.rdf",
+      "sourceArtifactHash": "sha256:8f7cf81d1796260ef774f77652b0054aac991386a91a674b7e649f5c7e64893b"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/ecommerce-step-1/e6dd74793db706d01e4f316f12a4e0247b11149fcf695f6d3c03648a7495f2e8.rdf",
+      "sourceArtifactHash": "sha256:e6dd74793db706d01e4f316f12a4e0247b11149fcf695f6d3c03648a7495f2e8"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/ecommerce-step-2/3d15ffda7031789cafb00103b4591ec127a1ca455754363306b0b8e44efdb199.rdf",
+      "sourceArtifactHash": "sha256:3d15ffda7031789cafb00103b4591ec127a1ca455754363306b0b8e44efdb199"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/ecommerce-step-3/e26ba4a5c671348c2e01d11746625c1eefa1424def0d7293f366ceb4d2cee568.rdf",
+      "sourceArtifactHash": "sha256:e26ba4a5c671348c2e01d11746625c1eefa1424def0d7293f366ceb4d2cee568"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/fibo-loans-step-1/f492557a1c6148b3be1011886144957f7ddf15341d563beb488e12d5e40939a8.rdf",
+      "sourceArtifactHash": "sha256:f492557a1c6148b3be1011886144957f7ddf15341d563beb488e12d5e40939a8"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/fibo-loans-step-2/950c31081b3a9cfce0adbc0a8fe2aa9a7803095902311f3377906ac5f79260b5.rdf",
+      "sourceArtifactHash": "sha256:950c31081b3a9cfce0adbc0a8fe2aa9a7803095902311f3377906ac5f79260b5"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/fibo-loans-step-3/2fee6770e4c86c22136dbc834d4736d4340ed9e39317ba0946679de294df989b.rdf",
+      "sourceArtifactHash": "sha256:2fee6770e4c86c22136dbc834d4736d4340ed9e39317ba0946679de294df989b"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/fibo-loans-step-4/cc21bbf83d7df9f3b6fa9a5d35ccea8d72ecb2e1842e4202b344650f2e7d92dc.rdf",
+      "sourceArtifactHash": "sha256:cc21bbf83d7df9f3b6fa9a5d35ccea8d72ecb2e1842e4202b344650f2e7d92dc"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/fibo-risk-step-1/73df4ddcfa96cd910516f7457bf48d8da7e5e4dfcf1d73b206b5d7143aacf307.rdf",
+      "sourceArtifactHash": "sha256:73df4ddcfa96cd910516f7457bf48d8da7e5e4dfcf1d73b206b5d7143aacf307"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/fibo-risk-step-2/29bb7f38da522abe9bdce906e5683fb2be50f303629f9490648a02bde88e1926.rdf",
+      "sourceArtifactHash": "sha256:29bb7f38da522abe9bdce906e5683fb2be50f303629f9490648a02bde88e1926"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/fibo-risk-step-3/64cab6df1a72e00031c2a22ea2d58b6866e67df79796ff1dd862b82980f23623.rdf",
+      "sourceArtifactHash": "sha256:64cab6df1a72e00031c2a22ea2d58b6866e67df79796ff1dd862b82980f23623"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/fibo-risk-step-4/c56e36aa4eac8812b5153fb33df8e5fbf37a32aab43aa98ec1434a978d265a2f.rdf",
+      "sourceArtifactHash": "sha256:c56e36aa4eac8812b5153fb33df8e5fbf37a32aab43aa98ec1434a978d265a2f"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/finance/0afb2efa07168d456a69d8d98103357d2ec37b7a995492663298c260a45beb76.rdf",
+      "sourceArtifactHash": "sha256:0afb2efa07168d456a69d8d98103357d2ec37b7a995492663298c260a45beb76"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/finance-step-1/9897ea97cb037da75cc3fe6f06bfd25dd88fde99d1c968d57924195020c71334.rdf",
+      "sourceArtifactHash": "sha256:9897ea97cb037da75cc3fe6f06bfd25dd88fde99d1c968d57924195020c71334"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/finance-step-2/ad77cb61f592523ff723fbc68fa0bd75a4755011ba99fde20ac1a5a57bda2842.rdf",
+      "sourceArtifactHash": "sha256:ad77cb61f592523ff723fbc68fa0bd75a4755011ba99fde20ac1a5a57bda2842"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/finance-step-3/1f3552b9708435f8c1f0ac43cf9a10484cac897ad15b8c6fdb8b1fba409289df.rdf",
+      "sourceArtifactHash": "sha256:1f3552b9708435f8c1f0ac43cf9a10484cac897ad15b8c6fdb8b1fba409289df"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/healthcare/49eb424773f94a92d1e4406798cc58a4397d671b9bf8fe6d15f0aba4c0ba5b0d.rdf",
+      "sourceArtifactHash": "sha256:49eb424773f94a92d1e4406798cc58a4397d671b9bf8fe6d15f0aba4c0ba5b0d"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/healthcare-step-1/23f8629c4312d45e9031d2e4b42b1f22b232762a7801730461d74393a275776a.rdf",
+      "sourceArtifactHash": "sha256:23f8629c4312d45e9031d2e4b42b1f22b232762a7801730461d74393a275776a"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/healthcare-step-2/6056f60d0f872d869005576eea03ae2898c96939ce224081e97c0952304148ca.rdf",
+      "sourceArtifactHash": "sha256:6056f60d0f872d869005576eea03ae2898c96939ce224081e97c0952304148ca"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/healthcare-step-3/63a21c150243fdeba50200e11c04f317b744090cc1de0f46f7df693a9ab39827.rdf",
+      "sourceArtifactHash": "sha256:63a21c150243fdeba50200e11c04f317b744090cc1de0f46f7df693a9ab39827"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/iq-lab-retail-step-1/94fa8ebf1e64b43889ac5309c5dedebbbd6e5de5770e40d7eff72cf363ec0b5f.rdf",
+      "sourceArtifactHash": "sha256:94fa8ebf1e64b43889ac5309c5dedebbbd6e5de5770e40d7eff72cf363ec0b5f"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/iq-lab-retail-step-2/824a9c2f1ad82e609c0e2c67386d6e879f488fa022fbd991e636cf1edd6efcf1.rdf",
+      "sourceArtifactHash": "sha256:824a9c2f1ad82e609c0e2c67386d6e879f488fa022fbd991e636cf1edd6efcf1"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/iq-lab-retail-step-3/619a5316a2cce227f71c405033254abfe15dd6f9b7edc6d1b8af2cdcc5ac08a9.rdf",
+      "sourceArtifactHash": "sha256:619a5316a2cce227f71c405033254abfe15dd6f9b7edc6d1b8af2cdcc5ac08a9"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/iq-lab-retail-step-4/298d6b00c6f76615f33d7c3cdf04c3cae964276c37407a20b9c64cbe91270749.rdf",
+      "sourceArtifactHash": "sha256:298d6b00c6f76615f33d7c3cdf04c3cae964276c37407a20b9c64cbe91270749"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/iq-lab-retail-step-5/0a4700a9ad6a4625aa8cfda5960355814c6391d36479128f581eaf27e0e24aa1.rdf",
+      "sourceArtifactHash": "sha256:0a4700a9ad6a4625aa8cfda5960355814c6391d36479128f581eaf27e0e24aa1"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/iq-lab-retail-step-6/b99f2b6b7d746b579d3f1f0613abfb84c5391a362b3e989961b9a5457f132a19.rdf",
+      "sourceArtifactHash": "sha256:b99f2b6b7d746b579d3f1f0613abfb84c5391a362b3e989961b9a5457f132a19"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/manufacturing/3f91eb2f7d57e36c7fcd004fcfdbf515a5102f10559c80734f17a26dd4cb8336.rdf",
+      "sourceArtifactHash": "sha256:3f91eb2f7d57e36c7fcd004fcfdbf515a5102f10559c80734f17a26dd4cb8336"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/manufacturing-step-1/bdbac128d501cd2d183586d3ce729ff5693c0f28ee43c8663a88f2603f867a3c.rdf",
+      "sourceArtifactHash": "sha256:bdbac128d501cd2d183586d3ce729ff5693c0f28ee43c8663a88f2603f867a3c"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/manufacturing-step-2/e328560879ac46d8f07d3a798056064667e67e98fada98d5fa6579c0d70641f8.rdf",
+      "sourceArtifactHash": "sha256:e328560879ac46d8f07d3a798056064667e67e98fada98d5fa6579c0d70641f8"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/manufacturing-step-3/02b0609765763ef745b60e1f39a055671371ccc3df17b192253ff1303e41f14e.rdf",
+      "sourceArtifactHash": "sha256:02b0609765763ef745b60e1f39a055671371ccc3df17b192253ff1303e41f14e"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/university/2dbbda1dcbf081140c5a0db98e120028f06156dd254d306fb32c06b34f688243.rdf",
+      "sourceArtifactHash": "sha256:2dbbda1dcbf081140c5a0db98e120028f06156dd254d306fb32c06b34f688243"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/university-step-1/185994783973991db0aa28041fc835a800085b309657382f6817494c22e4b1ee.rdf",
+      "sourceArtifactHash": "sha256:185994783973991db0aa28041fc835a800085b309657382f6817494c22e4b1ee"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/university-step-2/3c334eb223439070a36cd3f3cf1acb1fa42fd6b299205bb5094b6b03873353d8.rdf",
+      "sourceArtifactHash": "sha256:3c334eb223439070a36cd3f3cf1acb1fa42fd6b299205bb5094b6b03873353d8"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/university-step-3/8934277ba7df65608c7ef2d12883bf6f26a382b8992af494709ef6b67081858c.rdf",
+      "sourceArtifactHash": "sha256:8934277ba7df65608c7ef2d12883bf6f26a382b8992af494709ef6b67081858c"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/zava-grove-to-shelf/7f6cee15e9f4572d7d40829adfb7e7e9f737642f30da1d82ae77f716f55f19de.rdf",
+      "sourceArtifactHash": "sha256:7f6cee15e9f4572d7d40829adfb7e7e9f737642f30da1d82ae77f716f55f19de"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/zava-grove-to-shelf-step-1/2d88018d623ec40607f8dc87abdfc3d2b751e98e1cd8c1053887e892e38c5ec9.rdf",
+      "sourceArtifactHash": "sha256:2d88018d623ec40607f8dc87abdfc3d2b751e98e1cd8c1053887e892e38c5ec9"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/zava-grove-to-shelf-step-2/02a727fca562b8ca0db485ffd8c069c9e9813e7ed70bcb3e4f921404c389be43.rdf",
+      "sourceArtifactHash": "sha256:02a727fca562b8ca0db485ffd8c069c9e9813e7ed70bcb3e4f921404c389be43"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/zava-grove-to-shelf-step-3/646c584bff13e2a1fa9de440bfc391f6620a9e51337f7c7be1d49d68a0c19b72.rdf",
+      "sourceArtifactHash": "sha256:646c584bff13e2a1fa9de440bfc391f6620a9e51337f7c7be1d49d68a0c19b72"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/zava-grove-to-shelf-step-4/fa6b94015a6464fe2d42c05a6e5f37a741249e60309d8b56559d7b4360bc8e8a.rdf",
+      "sourceArtifactHash": "sha256:fa6b94015a6464fe2d42c05a6e5f37a741249e60309d8b56559d7b4360bc8e8a"
+    },
+    {
+      "sourceArtifactUrl": "catalogue-sources/official/zava-grove-to-shelf-step-5/f5b68e55923dd707705594b27c2df619e53f1ce1ca181a98db836ebd9b623d37.rdf",
+      "sourceArtifactHash": "sha256:f5b68e55923dd707705594b27c2df619e53f1ce1ca181a98db836ebd9b623d37"
+    }
+  ]
+}
