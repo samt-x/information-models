@@ -62,7 +62,20 @@ fi
 
 python3 -m venv "$work/venv"
 export PATH="$work/venv/bin:$PATH"
-python -m pip install linkml==1.9.5 linkml-runtime==1.9.5 rdflib==7.6.0 mkdocs==1.6.1 mkdocs-material==9.6.22
+python -m pip install linkml==1.12.1 linkml-runtime==1.12.1 rdflib==7.6.0 mkdocs==1.6.1 mkdocs-material==9.6.22
+
+# Midlertidig rettelse for alt_descriptions i dokumentasjonsmalen i LinkML 1.12.1.
+python - <<'PY'
+from importlib.util import find_spec
+from pathlib import Path
+
+template = Path(find_spec("linkml.generators.docgen").origin).with_suffix("") / "common_metadata.md.jinja2"
+source = template.read_text(encoding="utf-8")
+old = "element.alt_descriptions.items()"
+assert source.count(old) == 1, "Uventet LinkML-mal: sjekk om rettelsen fortsatt trengs."
+value = "element.alt_descriptions"
+template.write_text(source.replace(old, f"({value}._as_dict if {value}._as_dict is defined else {value}).items()"), encoding="utf-8")
+PY
 
 curl -fsSL --retry 3 "https://codeload.github.com/microsoft/Ontology-Playground/tar.gz/$playground_rev" |
   tar -xz --strip-components=1 -C "$app"

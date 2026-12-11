@@ -68,7 +68,7 @@ jobs:
 
           issues="repos/$GITHUB_REPOSITORY/issues"
           comments="$issues/$PR_NUMBER/comments"
-          id=$(gh api --paginate --slurp "$comments" --jq 'first(.[][] | select(.user.login == "github-actions[bot]" and (.body | endswith("<!-- ontology-preview -->"))) | .id) // empty')
+          id=$(gh api --paginate --slurp "$comments" | jq -r 'first(.[][] | select(.user.login == "github-actions[bot]" and (.body | endswith("<!-- ontology-preview -->"))) | .id) // empty')
           body="$message <!-- ontology-preview -->"
           if [[ -n "$id" ]]; then
             gh api --method PATCH "$issues/comments/$id" -f body="$body" --silent
