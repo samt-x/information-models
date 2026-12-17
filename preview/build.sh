@@ -98,7 +98,7 @@ for schema in "${schemas[@]}"; do
     exit 1
   fi
   linkml generate doc --render-imports --subfolder-type-separation -d "$output" "$schema"
-  linkml generate owl "$schema" > "$turtle"
+  linkml generate owl "$schema" | rdfpipe -i turtle -o turtle - > "$turtle"
   rdfpipe -i turtle -o xml "$turtle" > "$output.rdf"
   models+=("$model")
 
