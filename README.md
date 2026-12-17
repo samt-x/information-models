@@ -16,8 +16,8 @@ OWL-modeller og dokumentasjon blir generert med GitHub Actions automatisk ved en
 
 | Modell | Turtle OWL | RDF/XML |
 | --- | --- | --- |
-| Kjerne | [kjerne.owl.ttl](https://samt-x.github.io/information-models/linkml/kjerne.owl.ttl) | [kjerne.rdf](https://samt-x.github.io/information-models/linkml/kjerne.rdf) |
-| Opplæring | [opplaring.owl.ttl](https://samt-x.github.io/information-models/linkml/opplaring.owl.ttl) | [opplaring.rdf](https://samt-x.github.io/information-models/linkml/opplaring.rdf) |
+| Kjerne | [kjerne.owl.ttl](https://github.com/samt-x/information-models/blob/gh-pages/linkml/kjerne.owl.ttl) · [Råfil](https://samt-x.github.io/information-models/linkml/kjerne.owl.ttl) | [kjerne.rdf](https://github.com/samt-x/information-models/blob/gh-pages/linkml/kjerne.rdf) · [Råfil](https://samt-x.github.io/information-models/linkml/kjerne.rdf) |
+| Opplæring | [opplaring.owl.ttl](https://github.com/samt-x/information-models/blob/gh-pages/linkml/opplaring.owl.ttl) · [Råfil](https://samt-x.github.io/information-models/linkml/opplaring.owl.ttl) | [opplaring.rdf](https://github.com/samt-x/information-models/blob/gh-pages/linkml/opplaring.rdf) · [Råfil](https://samt-x.github.io/information-models/linkml/opplaring.rdf) |
 
 ## Verktøy
 
