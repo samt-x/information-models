@@ -55,7 +55,7 @@ async function openWorkspace() {
         location.assign(url);
       }}>
         <option value="">Alle modeller</option>
-        {models.map(file => <option key={file} value={file}>{file.slice(0, -4)}</option>)}
+        {models.map(file => <option key={file} value={file}>{file.replace(/\.owl\.ttl$/, '')}</option>)}
       </select></label>
     </header>
     <main><Diagram files={files} /></main>

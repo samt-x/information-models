@@ -4,5 +4,5 @@ Se alle modellene i [Ontology Explorer](../ontology-explorer/), [Reactodia](../r
 
 Åpne `linkml/` med **Open Local Folder** i [LinkML Modeler](../linkml-modeler/). Gi nettleseren skrivetilgang for å lagre endringer i de lokale YAML-filene med **Save**.
 
-| Dokumentasjon | Turtle | RDF/XML | Ontology Explorer | Reactodia | Microsoft Ontology Playground |
+| Dokumentasjon | Turtle OWL | RDF/XML | Ontology Explorer | Reactodia | Microsoft Ontology Playground |
 | --- | --- | --- | --- | --- | --- |

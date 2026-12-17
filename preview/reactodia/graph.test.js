@@ -14,7 +14,7 @@ test('OWL-restriksjoner gir diagramkanter mellom klasser', async t => {
     :Resultat a owl:Class .
   `));
 
-  const { graph, initial } = await loadGraph(['opplaring.ttl']);
+  const { graph, initial } = await loadGraph(['opplaring.owl.ttl']);
   assert.deepEqual(initial, new Set([ns + 'Deltaker', ns + 'Resultat']));
   assert.equal(graph.countQuads(ns + 'Deltaker', ns + 'oppnar', ns + 'Resultat', null), 1);
   assert.equal(graph.countQuads(ns + 'Deltaker', ns + 'navn', null, null), 0);
