@@ -30,8 +30,8 @@ export async function loadGraph(files, signal) {
   }
 
   // Åpne et lesbart utsnitt av modellen. Resten er tilgjengelig i klasselisten og søket.
-  const focus = classes.find(c => c.value === 'https://modell.samt-bu.no/opplaring/Deltaker')
-    ?? classes.find(c => c.value === 'https://modell.samt-bu.no/kjerne/Rolle')
+  const focus = classes.find(c => c.value === 'https://samt-bu.no/models/opplaering/Deltaker')
+    ?? classes.find(c => c.value === 'https://samt-bu.no/models/kjerne/Rolle')
     ?? classes[0];
   const initial = new Set();
   if (focus) {
