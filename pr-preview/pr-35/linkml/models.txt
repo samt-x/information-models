@@ -1,0 +1,2 @@
+kjerne.owl.ttl
+opplaring.owl.ttl
