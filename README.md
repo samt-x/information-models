@@ -14,10 +14,10 @@ Modellene er skrevet i LinkML-format. Nå finnes følgende modeller:
 
 OWL-modeller og dokumentasjon blir generert med GitHub Actions automatisk ved endringer. Hver LinkML-modell eksporteres som en OWL-ontologi i to formater:
 
-| Modell | Turtle | RDF/XML |
+| Modell | Turtle OWL | RDF/XML |
 | --- | --- | --- |
-| Kjerne | [kjerne.ttl](https://samt-x.github.io/information-models/linkml/kjerne.ttl) | [kjerne.rdf](https://samt-x.github.io/information-models/linkml/kjerne.rdf) |
-| Opplæring | [opplaring.ttl](https://samt-x.github.io/information-models/linkml/opplaring.ttl) | [opplaring.rdf](https://samt-x.github.io/information-models/linkml/opplaring.rdf) |
+| Kjerne | [kjerne.owl.ttl](https://samt-x.github.io/information-models/linkml/kjerne.owl.ttl) | [kjerne.rdf](https://samt-x.github.io/information-models/linkml/kjerne.rdf) |
+| Opplæring | [opplaring.owl.ttl](https://samt-x.github.io/information-models/linkml/opplaring.owl.ttl) | [opplaring.rdf](https://samt-x.github.io/information-models/linkml/opplaring.rdf) |
 
 ## Verktøy
 

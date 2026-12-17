@@ -91,25 +91,28 @@ for schema in "${schemas[@]}"; do
   module=${schema#linkml/}
   module=${module%.*}
   output="$LINKML_DOCS_DIR/$module"
-  if [[ -e "$output.ttl" ]]; then
+  model="$module.owl.ttl"
+  turtle="$LINKML_DOCS_DIR/$model"
+  if [[ -e "$turtle" ]]; then
     echo "Flere skjemaer har samme publiseringssti: $module" >&2
     exit 1
   fi
   linkml generate doc --render-imports --subfolder-type-separation -d "$output" "$schema"
-  linkml generate owl "$schema" > "$output.ttl"
-  rdfpipe -i turtle -o xml "$output.ttl" > "$output.rdf"
-  models+=("$module.ttl")
+  linkml generate owl "$schema" > "$turtle"
+  rdfpipe -i turtle -o xml "$turtle" > "$output.rdf"
+  models+=("$model")
 
   slug=$module
   if [[ ! $slug =~ ^[a-z0-9]+([-_][a-z0-9]+)*$ ]]; then
     slug="x--$(printf %s "$module" | od -An -v -tx1 | tr -d ' \n')"
   fi
   path=$(jq -nr --arg name "$module" '$name | split("/") | map(@uri) | join("/")')
-  add_playground_model "$output.ttl" "model-$slug" "$module" "linkml/$path.rdf"
+  model_path="$path.owl.ttl"
+  add_playground_model "$turtle" "model-$slug" "$module" "linkml/$path.rdf"
   printf '| %s | %s | %s | %s | %s | %s |\n' \
-    "[$module](<$path/index.md>)" "[$module.ttl](<$path.ttl>)" "[$module.rdf](<$path.rdf>)" \
-    "[Ontology Explorer](../ontology-explorer/?src=../linkml/${path//%/%25}.ttl)" \
-    "[Reactodia](../reactodia/?model=$path.ttl)" \
+    "[$module](<$path/index.md>)" "[$model](<$model_path>)" "[$module.rdf](<$path.rdf>)" \
+    "[Ontology Explorer](../ontology-explorer/?src=../linkml/${model_path//%/%25})" \
+    "[Reactodia](../reactodia/?model=$model_path)" \
     "[Playground](../ontology-playground/app/#/catalogue/external/samt-bu/model-$slug)" >> "$LINKML_DOCS_DIR/index.md"
 done
 
