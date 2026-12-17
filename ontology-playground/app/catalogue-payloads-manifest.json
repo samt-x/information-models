@@ -110,16 +110,16 @@
       "payloadHash": "sha256:2b7812c6424839cbef2e968152591c06c116328c616abc5292ab2597773b7680"
     },
     {
-      "payloadUrl": "catalogue-payloads/external/samt-bu/all/6e250547060b503c758a2aba4d8d9139bcfa77f75ff84d5ac9a2f3eb199f1d44.json",
-      "payloadHash": "sha256:6e250547060b503c758a2aba4d8d9139bcfa77f75ff84d5ac9a2f3eb199f1d44"
+      "payloadUrl": "catalogue-payloads/external/samt-bu/all/b9b8df5d6c4923725549426c96fb55829079ac885f2947f5189ae261a1dafa9f.json",
+      "payloadHash": "sha256:b9b8df5d6c4923725549426c96fb55829079ac885f2947f5189ae261a1dafa9f"
     },
     {
-      "payloadUrl": "catalogue-payloads/external/samt-bu/model-kjerne/261e12f903cdc1622d5cd6ef135ce871de1922ccef20b8805308455fecfb423c.json",
-      "payloadHash": "sha256:261e12f903cdc1622d5cd6ef135ce871de1922ccef20b8805308455fecfb423c"
+      "payloadUrl": "catalogue-payloads/external/samt-bu/model-kjerne/a19ed46948ca3b74909a69959061c68b63f3719892438a8da230ca74ba0eb917.json",
+      "payloadHash": "sha256:a19ed46948ca3b74909a69959061c68b63f3719892438a8da230ca74ba0eb917"
     },
     {
-      "payloadUrl": "catalogue-payloads/external/samt-bu/model-opplaring/840dfbf58fe283d92c9df6ead26cceb09e865700ce6f1c733e88cb48aa046410.json",
-      "payloadHash": "sha256:840dfbf58fe283d92c9df6ead26cceb09e865700ce6f1c733e88cb48aa046410"
+      "payloadUrl": "catalogue-payloads/external/samt-bu/model-opplaring/0c2718c87222674d6d6d599cea57793b3f62a8636c982a95c5670e4dfe42f03e.json",
+      "payloadHash": "sha256:0c2718c87222674d6d6d599cea57793b3f62a8636c982a95c5670e4dfe42f03e"
     },
     {
       "payloadUrl": "catalogue-payloads/external/schema-org/creative-work/9bf23b35df6ca0af4bbe16dafda9049cc5d50b845436181bac9329524fe0a6d1.json",
@@ -424,16 +424,16 @@
       "sourceArtifactHash": "sha256:0b0c5d3e90ec35b9a7d5d3ab81bbeba4ce8341fca3338449be9f8ca96d0a2355"
     },
     {
-      "sourceArtifactUrl": "catalogue-sources/external/samt-bu/all/3a4682f1b35b1c8d2384fe5785a59e2ae8d52f53b8c7c2f1d72fd7222ec32cb4.rdf",
-      "sourceArtifactHash": "sha256:3a4682f1b35b1c8d2384fe5785a59e2ae8d52f53b8c7c2f1d72fd7222ec32cb4"
+      "sourceArtifactUrl": "catalogue-sources/external/samt-bu/all/e43d7dc7d43b447fa319ba4faddd061c39adf63af736f2d3f7951043d04f0e20.rdf",
+      "sourceArtifactHash": "sha256:e43d7dc7d43b447fa319ba4faddd061c39adf63af736f2d3f7951043d04f0e20"
     },
     {
-      "sourceArtifactUrl": "catalogue-sources/external/samt-bu/model-kjerne/a956f1b533aca048db73049400e21b32ea5ee4a94d25e3f13a3b4510e4f3e73e.rdf",
-      "sourceArtifactHash": "sha256:a956f1b533aca048db73049400e21b32ea5ee4a94d25e3f13a3b4510e4f3e73e"
+      "sourceArtifactUrl": "catalogue-sources/external/samt-bu/model-kjerne/696e258cfa0339fbd666bd92b1725a0ebc1b9dd2bb0b6f4b02f07156b1da13c8.rdf",
+      "sourceArtifactHash": "sha256:696e258cfa0339fbd666bd92b1725a0ebc1b9dd2bb0b6f4b02f07156b1da13c8"
     },
     {
-      "sourceArtifactUrl": "catalogue-sources/external/samt-bu/model-opplaring/52c14fc605dfb5abcc60a71943daaefb85469eb311906a651647fb33fc9c7215.rdf",
-      "sourceArtifactHash": "sha256:52c14fc605dfb5abcc60a71943daaefb85469eb311906a651647fb33fc9c7215"
+      "sourceArtifactUrl": "catalogue-sources/external/samt-bu/model-opplaring/e64b913e8a15f25024fba5350423936c38302da18a2e09755a521251e9f82f41.rdf",
+      "sourceArtifactHash": "sha256:e64b913e8a15f25024fba5350423936c38302da18a2e09755a521251e9f82f41"
     },
     {
       "sourceArtifactUrl": "catalogue-sources/external/schema-org/creative-work/273f4e64ca279f6fa4b9929148074c4d4c3ea130f983a3b2e6c5fe17b5943a38.rdf",
